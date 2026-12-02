@@ -1,0 +1,81 @@
+{
+  "slug": "bmj-alimente-ultraprocesate-8-8-milioane-51-cohorte-opt-boli",
+  "title": "Cea mai mare meta-analiză de până acum pe alimente ultraprocesate: 51 de studii de cohortă, 8.819.894 de adulți din toată lumea — risc mai mare de boli cardiovasculare, cancer, obezitate, diabet, depresie, boli digestive și deces, dar NU de hipertensiune, iar certitudinea dovezilor e „joasă până la moderată”",
+  "seoTitle": "E adevărat că ultraprocesatele cresc riscul de opt boli?",
+  "category": "Minți luminate",
+  "tara": "Global",
+  "date": "2026-12-02",
+  "source": "Family Medicine and Community Health (BMJ) · echipă internațională (China, Singapore și alții)",
+  "url": "https://doi.org/10.1136/fmch-2026-003925",
+  "dek": "Ideea circulă constant, de la etichetele „fără E-uri” la reportaje despre dietă: alimentele ultraprocesate sunt rele pentru sănătate. O echipă condusă de Xiao Liu și Peng Yu, cu coautori de la Duke-NUS Medical School (Singapore), Sun Yat-Sen Memorial Hospital și alte instituții din China, a adunat 51 de studii de cohortă din toată lumea, cu 8.819.894 de participanți, urmăriți între 2 și 32 de ani. Publicată în Family Medicine and Community Health (grupul BMJ) pe 22 septembrie 2026, cu acces liber (CC BY-NC 4.0): consumul mai mare de ultraprocesate a fost legat de risc mai mare de boli cardiovasculare, cancer, obezitate, sindrom metabolic/diabet, depresie/anxietate, boli digestive și deces din orice cauză. Un rezultat scapă tiparului: pentru hipertensiune, legătura principală NU a fost semnificativă statistic.",
+  "mainVerdict": "Probat ce arată meta-analiza: pe 8.819.894 de adulți din 51 de cohorte, consumul mai mare de ultraprocesate a fost legat de risc mai mare pentru șapte categorii de boală (de la boli digestive, cu +31%, la cancer, cu +12%) și de deces din orice cauză (+18%), cu o relație doză-răspuns clară pentru fiecare 100 de grame consumate în plus pe zi. Contestat: pentru hipertensiune, singurul rezultat negativ al studiului, legătura principală NU a fost semnificativă statistic; toate cifrele vin din studii observaționale, cu eterogenitate statistică mare între ele, iar autorii înșiși clasifică certitudinea dovezilor ca fiind joasă sau, pentru hipertensiune, „foarte joasă”",
+  "probat": [
+    {
+      "text": "Lucrarea „Ultra-processed food consumption and risk of multiple chronic diseases among 8,819,894 adults from 51 prospective cohorts: a dose-response meta-analysis” a apărut în Family Medicine and Community Health (jurnal al grupului BMJ) pe 22 septembrie 2026, cu acces liber, sub licența Creative Commons Attribution-NonCommercial (CC BY-NC 4.0). Autor principal: Xiao Liu. Autor senior: Peng Yu, cu afiliere la Fujian University of Traditional Chinese Medicine. Coautori de la Duke-NUS Medical School (Singapore), Sun Yat-Sen Memorial Hospital (Universitatea Sun Yat-sen, Guangzhou), National University of Singapore și Institutul pentru Sănătate și Dezvoltare Globală al Universității Peking. Finanțare: granturi ale Fundației pentru Științe Naturale a Chinei și ale provinciei Jiangxi. Studiul a fost preînregistrat (PROSPERO CRD42023421092).",
+      "sources": [
+        {
+          "name": "Family Medicine and Community Health — lucrarea, acces liber (prin Europe PMC/PMC13599868)",
+          "url": "https://doi.org/10.1136/fmch-2026-003925"
+        }
+      ]
+    },
+    {
+      "text": "Ce s-a măsurat: o căutare sistematică a identificat 51 de studii de cohortă prospective, publicate până în aprilie 2026, cu 8.819.894 de adulți (peste 18 ani) din Europa (25 de cohorte), America (16), Asia (8) și Oceania (2), urmăriți între 2 și 32 de ani. Consumul de alimente ultraprocesate a fost estimat din chestionare de frecvență alimentară, rapeluri de 24 de ore sau istorice alimentare — nu dintr-o măsurare directă — și standardizat pe trei scări: procent din aportul zilnic, grame pe zi și porții pe săptămână.",
+      "sources": [
+        {
+          "name": "Family Medicine and Community Health — secțiunea Methods",
+          "url": "https://doi.org/10.1136/fmch-2026-003925"
+        }
+      ]
+    },
+    {
+      "text": "Rezultate, risc relativ (hazard ratio) pentru consum mare față de consum mic de ultraprocesate: boli digestive +31% (HR 1,31), depresie/anxietate +27% (1,27), boli cardiovasculare +24% (1,24), sindrom metabolic/diabet +24% (1,24), obezitate/supraponderalitate +23% (1,23), deces din orice cauză +18% (1,18), cancer +12% (1,12). Pe doză-răspuns, fiecare 100 de grame consumate în plus pe zi a fost legat de risc mai mare pentru boli cardiovasculare (+14%), cancer (+4%), deces (+3%) și sindrom metabolic/diabet (+2%). Pentru hipertensiune, rezultatul e diferit: analiza principală pe 8 cohorte și 118.946 de participanți NU a arătat o legătură semnificativă (risc 1,09, interval de încredere 0,99-1,20, care trece prin 1) — doar analiza doză-răspuns a găsit o legătură slabă, la limita semnificației (+11% per 100 de grame pe zi, p=0,041).",
+      "sources": [
+        {
+          "name": "Family Medicine and Community Health — secțiunea Results (abstract și tabele)",
+          "url": "https://doi.org/10.1136/fmch-2026-003925"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Hipertensiunea NU a confirmat tiparul — contrar cum a circulat știrea. Analiza principală pe hipertensiune nu e semnificativă statistic (intervalul de încredere trece prin 1,00), iar autorii clasifică certitudinea dovezii pentru hipertensiune ca „foarte joasă”, cea mai slabă categorie din toată lucrarea. Comunicatele de presă care au rezumat studiul au inclus hipertensiunea în lista de „opt boli legate de ultraprocesate”, bazându-se pe semnalul slab de doză-răspuns, nu pe rezultatul principal — o distincție care se pierde în titluri.",
+      "sources": [
+        {
+          "name": "Family Medicine and Community Health — secțiunea Results, rezultatul pentru hipertensiune",
+          "url": "https://doi.org/10.1136/fmch-2026-003925"
+        }
+      ]
+    },
+    {
+      "text": "Toate cele 51 de studii sunt observaționale: nimeni nu a dat unor oameni o dietă ultraprocesată și altora una neprocesată. Autorii scriu explicit, în secțiunea de limite, că „rămâne posibilă confuzia reziduală”, fiindcă consumul de ultraprocesate vine la pachet cu alte obiceiuri de viață dificil de ajustat complet statistic. Certitudinea dovezilor, evaluată de autorii înșiși, e „joasă sau moderată” pentru majoritatea bolilor — nu „înaltă” pentru niciuna.",
+      "sources": [
+        {
+          "name": "Family Medicine and Community Health — secțiunea Strengths and limitations",
+          "url": "https://doi.org/10.1136/fmch-2026-003925"
+        }
+      ]
+    },
+    {
+      "text": "Eterogenitate statistică mare între studii (I² de până la 81% pentru boli cardiovasculare, hipertensiune și sindrom metabolic/diabet) — studiile nu arată toate același lucru, cu aceeași forță. Consumul a fost auto-raportat, ceea ce nu distinge între tipuri de ultraprocesate foarte diferite (cereale fortificate față de mezeluri, de exemplu) și probabil subestimează legăturile reale, nu le exagerează. Majoritatea cohortelor vin din Europa și America, cu puține din Asia, iar unele cohorte mari au avut mai multe femei decât bărbați — ceea ce limitează cât de departe se pot generaliza cifrele la toată populația lumii.",
+      "sources": [
+        {
+          "name": "Family Medicine and Community Health — secțiunea Strengths and limitations",
+          "url": "https://doi.org/10.1136/fmch-2026-003925"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "8,8 milioane de oameni și 51 de studii sună ca o dovadă definitivă, iar pentru șapte din cele opt boli discutate, sugerează o legătură reală, consecventă. Dar cea mai interesantă cifră din lucrare e cea care NU confirmă tiparul: hipertensiunea. Când o meta-analiză publică și rezultatul care nu susține teza populară, nu doar pe cele care o susțin, asta e un semn bun de rigoare — exact genul de nuanță care se rătăcește într-un titlu de tip „ultraprocesatele dau opt boli”. Certitudinea rămâne joasă pentru aproape toate rezultatele, ceea ce nu înseamnă că legătura e falsă, ci că e încă prea devreme pentru verdicte ferme."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la lucrarea științifică, nu de la comunicatele de presă care au rezumat-o, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: lucrarea e licențiată CC BY-NC 4.0 (NonCommercial) — regula secțiunii permite traducere integrală doar pentru licențe CC BY simplu (fără NC, fără SA) sau pentru MIT News/Cornell Chronicle, așa că am scris un rezumat cu citate scurte, nu o traducere paragraf cu paragraf.\n\nCe s-a verificat: textul integral al lucrării (via Europe PMC/PMC13599868) — titlul, toți autorii și afilierile, data publicării (22 septembrie 2026), licența CC BY-NC 4.0, finanțarea, preînregistrarea PROSPERO, toate cifrele din abstract și din secțiunile Results și Strengths and limitations, inclusiv rezultatul (nesemnificativ) pentru hipertensiune, pe care comunicatele de presă difuzate în presă l-au trecut cu vederea.\n\nCe am adăugat noi: diferența dintre rezultatul principal pentru hipertensiune (nesemnificativ) și semnalul slab de doză-răspuns (p=0,041) pe care s-a bazat includerea ei în titlurile de tip „opt boli” — o distincție care nu apare în comunicatele de presă verificate, dar e explicită în textul integral al lucrării.",
+  "persoane": [
+    "Xiao Liu",
+    "Peng Yu"
+  ],
+  "math": null
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "oulu-finlanda-cronotip-seara-pensie-invaliditate-12-ani",
+  "title": "Universitatea din Oulu, Finlanda: cei cu „cronotip de seară” au, neajustat, un risc cu 70% mai mare de pensie de invaliditate, într-un studiu pe 12 ani pe 5.679 de finlandezi de 46 de ani — dar diferența devine nesemnificativă statistic după ajustarea pentru sănătate, stil de viață și program de lucru",
+  "seoTitle": "Cronotipul de seară și pensia de invaliditate: ce arată",
+  "category": "Minți luminate",
+  "tara": "Finlanda",
+  "date": "2026-11-30",
+  "source": "Occupational & Environmental Medicine (BMJ) · Universitatea din Oulu",
+  "url": "https://doi.org/10.1136/oemed-2026-110995",
+  "dek": "Pe internet circulă des ideea că cei care se culcă târziu „se stinge mai repede”. O echipă de la Universitatea din Oulu, condusă de Tapio Räihä, a urmărit timp de 12 ani 5.679 de finlandezi evaluați la 46 de ani, din cohorta de naștere din Nordul Finlandei 1966, și a găsit că cei cu cronotip de seară (noctambulii) au, înainte de orice ajustare, un risc cu circa 70% mai mare de a primi o pensie de invaliditate decât cei cu cronotip de dimineață. Dar, pusă la fileu cu sănătatea, stilul de viață și programul de lucru, diferența devine nesemnificativă statistic — iar la bărbați, doar 21 de cazuri susțin toată estimarea. Publicat pe 30 septembrie 2026 în Occupational & Environmental Medicine (BMJ).",
+  "mainVerdict": "Probat ce raportează studiul: 5.679 de finlandezi urmăriți 12 ani, 384 de pensii de invaliditate acordate, iar noctambulii au un risc neajustat cu circa 70% mai mare decât cei cu cronotip de dimineață. Contestat, chiar de autori: diferența devine nesemnificativă statistic după ajustarea pentru sănătate, stil de viață și program de lucru; eșantionul de bărbați-noctambuli cu pensie e de doar 21 de cazuri; studiul e observațional, nu dovedește cauzalitate, și nu s-a replicat în afara Finlandei",
+  "probat": [
+    {
+      "text": "Lucrarea „Evening chronotype and disability pensions: 12-year register-based follow up of middle-aged adults from the Northern Finland birth cohort 1966” a apărut în Occupational & Environmental Medicine (grup BMJ) pe 30 septembrie 2026. Autori: Tapio Räihä, Ilona Merikanto, Iiro Nerg, Marko Korhonen, Katri Kantojärvi, Leena Ala-Mursula și Eveliina Heikkala, de la Universitatea din Oulu. Datele vin din Cohorta de Naștere din Nordul Finlandei 1966 (NFBC1966), un studiu de populație care a cuprins 96% dintre copiii născuți în 1966 în două provincii nordice ale Finlandei.",
+      "sources": [
+        {
+          "name": "Occupational & Environmental Medicine — pagina lucrării (DOI)",
+          "url": "https://doi.org/10.1136/oemed-2026-110995"
+        },
+        {
+          "name": "BMJ Group — comunicatul de presă, 30 septembrie 2026",
+          "url": "https://bmjgroup.com/night-owls-may-struggle-to-continue-working-until-official-retirement-age/"
+        }
+      ]
+    },
+    {
+      "text": "Ce s-a măsurat: la 46 de ani, în 2012, 5.679 de persoane (2.597 bărbați, 3.082 femei) și-au declarat cronotipul — „de dimineață” (circa 46% bărbați, 44% femei), „de seară” (circa 10% bărbați, 12% femei) sau intermediar. Cercetătorii au urmărit apoi, din registrele naționale, cine a primit o primă pensie de invaliditate în următorii 12 ani: 384 de persoane în total — 135 de bărbați (5,2%) și 249 de femei (8,1%).",
+      "sources": [
+        {
+          "name": "ScienceAlert — rezumatul statisticilor din studiu",
+          "url": "https://www.sciencealert.com/?p=222759"
+        }
+      ]
+    },
+    {
+      "text": "Rezultatul-titlu: cronotipul de seară a fost legat de un risc cu circa 70% mai mare de pensie de invaliditate decât cronotipul de dimineață, la ambele sexe, înainte de orice ajustare statistică — la bărbați, 8,3% dintre noctambuli au primit pensie, față de 5% dintre cei „de dimineață”; la femei, 12,1% față de 7,2%. Peste 70% dintre noctambulii care și-au declarat programul lucrau totuși în schimbul de zi, nu de noapte.",
+      "sources": [
+        {
+          "name": "ScienceAlert — cifrele pe sexe",
+          "url": "https://www.sciencealert.com/?p=222759"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Cifra de 70% e cea NEAJUSTATĂ. Când cercetătorii au introdus în model sănătatea auto-raportată, indicele de masă corporală, fumatul, alcoolul și activitatea fizică, legătura s-a redus, devenind nesemnificativă statistic la ambele sexe; ajustarea separată pentru orele și programul de lucru a slăbit-o la fel. În modelul cu toți factorii măsurați, diferența dintre „seară” și „dimineață” a rămas mică și nesemnificativă. Cu alte cuvinte: nu cronotipul în sine prezice pensia de invaliditate, ci sănătatea și stilul de viață care tind să fie mai slabe la noctambuli — exact mecanismul pe care autorii îl propun ca explicație.",
+      "sources": [
+        {
+          "name": "ScienceAlert — secțiunea despre ajustări",
+          "url": "https://www.sciencealert.com/?p=222759"
+        }
+      ]
+    },
+    {
+      "text": "Eșantionul de bărbați pe care se bazează toată estimarea e mic: doar 21 de bărbați cu cronotip de seară au primit o pensie de invaliditate în cei 12 ani. Cu un număr așa mic de cazuri, intervalul de incertitudine al estimării pentru bărbați e larg — mărimea reală a asocierii e greu de fixat.",
+      "sources": [
+        {
+          "name": "ScienceAlert — citat din autor",
+          "url": "https://www.sciencealert.com/?p=222759"
+        }
+      ]
+    },
+    {
+      "text": "Chiar autorul principal, Tapio Räihä, spune: „Studiul nostru a fost observațional, deci nu putem dovedi o relație de cauzalitate” și adaugă că „studiul trebuie replicat în alte societăți înainte de a face generalizări largi”. Finlanda are un sistem medical și de pensii propriu, diferit de cel românesc, iar concluziile nu se transferă automat.",
+      "sources": [
+        {
+          "name": "ScienceAlert — citatele lui Tapio Räihă",
+          "url": "https://www.sciencealert.com/?p=222759"
+        }
+      ]
+    },
+    {
+      "text": "Nu e primul studiu al acestei echipe pe aceeași cohortă: un articol din 2021, cu parte din aceiași autori, pe un eșantion similar urmărit doar 4 ani, găsise un risc și mai mare — bărbații noctambuli de 3 ori mai predispuși la pensie de invaliditate decât cei „de dimineață” — asociere care, la fel, s-a redus semnificativ după ajustarea pentru somn și program de lucru. Faptul că cifra variază (3x în 2021, 1,7x în 2026) de la un eșantion la altul al aceleiași cohorte arată cât de sensibilă e estimarea la metodă și la perioada de urmărire.",
+      "sources": [
+        {
+          "name": "EurekAlert — comunicatul studiului din 2021, aceeași cohortă",
+          "url": "https://www.eurekalert.org/news-releases/746828"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Titlul care circulă ușor pe internet ar fi „cei care se culcă târziu mor sau se îmbolnăvesc mai repede” — un titlu care ia cifra de 70% și îi scapă toată a doua parte a studiului: că cifra se topește aproape complet de cum pui sănătatea și programul de lucru în ecuație. Nu înseamnă că cronotipul nu contează deloc; înseamnă că, probabil, nu cronotipul în sine te trimite mai repede la pensie medicală, ci faptul că noctambulii, în medie, dorm mai rău și lucrează pe un program care nu li se potrivește. Soluția sugerată de autori nu e „culcă-te mai devreme”, ci „dacă poți, alege un program de lucru care să-ți convină ție”."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare științifică, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: Occupational & Environmental Medicine e o revistă cu acces condiționat (nu am găsit mențiunea „Open Access”/CC BY pe pagina lucrării, iar textul complet nu s-a putut încărca pentru verificare directă); am lucrat din comunicatul BMJ Group și din relatările ScienceAlert și SciTechDaily, care citează cifre și citate din lucrare și din autorul principal.\n\nCe s-a verificat: comunicatul de presă BMJ Group din 30 septembrie 2026 (DOI, titlul exact, cifrele pe sexe), lista de autori și afilierea de la Universitatea din Oulu, și cifrele mai detaliate din relatarea ScienceAlert (ajustările, cei 21 de bărbați, citatele lui Tapio Räihă). Am adăugat comparația cu studiul din 2021 al aceleiași cohorte, ca să arătăm cât variază cifra de la o analiză la alta. Ce lipsește: n-am putut citi textul integral al lucrării (acces condiționat), deci nu avem intervalele de încredere exacte ale fiecărei ajustări, doar concluzia că devin nesemnificative.",
+  "persoane": [
+    "Tapio Räihä",
+    "Leena Ala-Mursula"
+  ],
+  "math": null,
+  "poza": {
+    "img_html": "<img src=\"../img/articole/oulu-finlanda-cronotip-seara-pensie-invaliditate-12-ani.jpg\" alt=\"University of Oulu\" loading=\"eager\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1\">",
+    "figcaption_html": "<figcaption class=\"foto-credit\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/></svg><span class=\"txt\"><span class=\"lead\"><b>Foto ilustrativă</b> — University of Oulu. Nu este o imagine de la evenimentul relatat.</span><span class=\"attrib\">„<a href=\"https://commons.wikimedia.org/wiki/File:Linnanmaa_University_of_Oulu_20200721.jpg\" rel=\"nofollow noopener\" target=\"_blank\">Linnanmaa University of Oulu 20200721</a>\" de Estormiz, via Wikimedia Commons · <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" rel=\"license nofollow noopener\" target=\"_blank\">CC0</a> · decupată</span></span></figcaption>",
+    "fisier": "img/articole/oulu-finlanda-cronotip-seara-pensie-invaliditate-12-ani.jpg",
+    "licenta": "CC0",
+    "autor": "Estormiz"
+  }
+}

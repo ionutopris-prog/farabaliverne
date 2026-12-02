@@ -1,0 +1,94 @@
+{
+  "slug": "finlanda-cronotip-seara-pensie-invaliditate-12-ani-oulu",
+  "title": "Un studiu finlandez pe 5.679 de oameni, urmăriți timp de 12 ani: cei cu cronotip de seară (care adorm și se trezesc târziu) au o probabilitate cu 70% mai mare de a primi prima pensie de invaliditate între 46 și 57 de ani, comparativ cu cei de dimineață",
+  "seoTitle": "Cronotip de seară: risc cu 70% mai mare de pensie de boală",
+  "category": "Minți luminate",
+  "tara": "Finlanda",
+  "date": "2026-12-01",
+  "source": "Occupational & Environmental Medicine (BMJ) · Universitatea din Oulu",
+  "url": "https://doi.org/10.1136/oemed-2026-110995",
+  "dek": "O echipă de la Universitatea din Oulu, condusă de Tapio Räihä, a urmărit timp de 12 ani 5.679 de participanți la cohorta de naștere din Finlanda de Nord 1966, ca să vadă dacă cronotipul (preferința de a adormi și a te trezi seara/noaptea, față de dimineața) prezice cine primește o pensie de invaliditate. În 2012, la 46 de ani, 253 de bărbați (9,7%) și 381 de femei (12,4%) s-au clasificat drept „tip de seară”, printr-un chestionar validat și cu scorul poligenic pentru „a fi matinal”. Până la 57 de ani, procentul celor care au primit prima pensie de invaliditate a fost dublu mai mare la tipul de seară: 8,3% față de 5,2% la bărbați, 12,1% față de 8,1% la femei. Riscul relativ calculat prin regresie Cox: cu 72% mai mare la bărbați și cu 73% mai mare la femei, chiar după ajustarea pentru factori socio-economici. Publicat pe 30 septembrie 2026, cu acces închis.",
+  "mainVerdict": "Probat ce arată lucrarea: eșantionul, metoda, procentele de pensionare pe caz de invaliditate și riscul relativ, mai mare la tipul de seară, la ambele sexe. Contestat: studiul e observațional, nu poate arăta că cronotipul CAUZEAZĂ sănătatea mai slabă; la bărbați intervalul de încredere e larg și aproape de 1; „pensie de invaliditate” înseamnă boală gravă, nu alegere de pensionare anticipată",
+  "probat": [
+    {
+      "text": "Lucrarea „Evening chronotype and disability pensions: 12-year register-based follow-up of middle-aged adults from the Northern Finland birth cohort 1966” a apărut în Occupational & Environmental Medicine (grupul BMJ) pe 30 septembrie 2026, online înainte de tipar. Autori: Tapio Räihä (autor corespondent), Ilona Merikanto, Iiro Nerg, Marko Korhonen, Katri Kantojärvi, Leena Ala-Mursula și Eveliina Heikkala, toți cu afilieri la Universitatea din Oulu (unii și la Universitatea Helsinki sau la serviciile de wellbeing din Ostrobothnia de Nord și Laponia); Ala-Mursula și Heikkala au contribuit în mod egal, ca autoare senioare.",
+      "sources": [
+        {
+          "name": "PubMed — rezumatul complet al lucrării (PMID 42810963)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810963/"
+        },
+        {
+          "name": "DOI-ul lucrării",
+          "url": "https://doi.org/10.1136/oemed-2026-110995"
+        }
+      ]
+    },
+    {
+      "text": "Metoda: cercetătorii au folosit cohorta de naștere din Finlanda de Nord 1966, un grup de oameni urmăriți de la naștere. În 2012, la 46 de ani, participanții nepensionați (n=5.679) au răspuns la chestionarul scurt „Morningness-Eveningness”, care clasifică oamenii drept „tip de dimineață” sau „tip de seară”. Clasificarea a fost validată statistic prin compararea cu scorul poligenic pentru a fi matinal (PGSmorn), calculat pentru 5.130 dintre ei la 31 de ani — corelația a fost semnificativă (p<0,001), deci chestionarul măsoară ceva cu bază genetică reală, nu doar o părere de moment. Cercetătorii au folosit apoi regresie Cox ca să calculeze riscul relativ (hazard ratio) de a primi prima pensie de invaliditate până la 57 de ani (2012-2023), ajustând pentru statut socio-economic, sănătate, somn și program de lucru la 46 de ani.",
+      "sources": [
+        {
+          "name": "PubMed — secțiunea METHODS a rezumatului",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810963/"
+        }
+      ]
+    },
+    {
+      "text": "Rezultate: 253 de bărbați (9,7%) și 381 de femei (12,4%) s-au clasificat drept „tip de seară”. În cei 12 ani de urmărire, 135 de bărbați (5,2%) și 249 de femei (8,1%) din întregul grup au primit prima pensie de invaliditate; la cei cu tip de seară, procentele au fost 8,3% (bărbați) și 12,1% (femei) — aproape duble. Comparativ cu tipul de dimineață, riscul relativ neajustat a fost 1,72 (interval de încredere 95%: 1,04-2,83) la bărbați și 1,73 (1,22-2,46) la femei. Ajustarea pentru factorii socio-economici nu a schimbat rezultatele. Concluzia autorilor: incidența mai mare a pensiilor de invaliditate la tipul de seară, tocmai în anii de vârf ai carierei, „reprezintă o provocare majoră pentru sustenabilitatea economiilor naționale”.",
+      "sources": [
+        {
+          "name": "PubMed — secțiunile RESULTS și CONCLUSIONS ale rezumatului",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810963/"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 E un studiu observațional, nu un experiment: arată o asociere, nu dovedește că cronotipul de seară CAUZEAZĂ sănătatea mai slabă sau pensionarea pe caz de boală. Alți factori legați de stilul de viață al tipului de seară (program de lucru, somn, obiceiuri) ar putea explica parțial legătura, chiar dacă autorii au ajustat pentru câțiva dintre ei. Autorii înșiși scriu că e nevoie de „cercetare suplimentară” pentru a înțelege mecanismul.",
+      "sources": [
+        {
+          "name": "PubMed — concluziile rezumatului",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810963/"
+        }
+      ]
+    },
+    {
+      "text": "La bărbați, intervalul de încredere al riscului relativ e larg și aproape de 1 (1,04 la 2,83) — rezultatul e statistic semnificativ, dar la limită. La femei, intervalul e mai strâns și mai departe de 1 (1,22-2,46), deci asocierea e mai solidă. Cititorul care vede doar cifra „70% mai mare risc” nu vede și cât de incert e numărul ăla la bărbați.",
+      "sources": [
+        {
+          "name": "PubMed — rezultatele numerice ale rezumatului",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810963/"
+        }
+      ]
+    },
+    {
+      "text": "„Pensie de invaliditate” nu înseamnă pensionare anticipată din proprie dorință. În Finlanda, ca și în România, o asemenea pensie se acordă doar după o deteriorare prelungită și documentată a sănătății, evaluată de autorități — nu e o opțiune la liberă alegere. Studiul nu spune nimic despre pensionarea obișnuită, de vârstă.",
+      "sources": [
+        {
+          "name": "Occupational & Environmental Medicine — definiția instituțională a pensiei de invaliditate, citată și de BMJ Group în comunicatul despre studiu",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm"
+        }
+      ]
+    },
+    {
+      "text": "Lucrarea e cu acces închis (copyright BMJ Group, fără reutilizare comercială); am citit rezumatul integral de pe PubMed, nu textul complet cu discuția detaliată a limitelor. Eșantionul e dintr-o singură țară și o singură generație (născuți în 1966) — nu se poate presupune automat că cifrele sunt identice în alte țări sau generații.",
+      "sources": [
+        {
+          "name": "PubMed — nota de copyright de la finalul rezumatului",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42810963/"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Cronotipul nu e un viciu moral — în acest studiu a fost validat statistic cu un scor genetic (PGSmorn), calculat cu 15 ani înainte de chestionar. Cine se culcă la 2 noaptea nu „nu are voință”; are, parțial, un ceas biologic diferit, într-o lume care-și organizează munca și sănătatea publică după ceasul celor matinali. Cifra care rămâne dincolo de orice nuanță statistică: la amândouă sexele, procentul celor pensionați pe caz de boală a fost aproape dublu la tipul de seară. Chiar dacă nu știm încă mecanismul exact, e un semnal pe care politicile de sănătate ocupațională n-ar trebui să-l ignore."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la lucrarea științifică, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: Occupational & Environmental Medicine (BMJ Group) e o revistă cu acces închis, cu nota explicită „No commercial re-use” pe rezumat. Am tradus și explicat rezumatul integral, publicat liber pe PubMed (cu toate cifrele, intervalele de încredere și concluziile autorilor), nu textul complet al lucrării, la care n-am avut acces.\n\nCe s-a verificat: rezumatul lucrării de pe PubMed (titlu, autori, afilieri, metodă, toate cifrele din Rezultate și Concluzii) și comunicatul BMJ Group reluat de ScienceDaily, folosit doar pentru o precizare contextuală (ce înseamnă „pensie de invaliditate” în sistemul finlandez). Ce am adăugat noi: observația că intervalul de încredere la bărbați e la limita semnificației statistice, și distincția dintre pensia de invaliditate și pensionarea obișnuită, lucruri care nu apar explicit în titlurile presei despre studiu.",
+  "persoane": [
+    "Tapio Räihä",
+    "Eveliina Heikkala"
+  ],
+  "math": null
+}

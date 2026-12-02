@@ -1,0 +1,81 @@
+{
+  "slug": "cambridge-qmul-hipertensiune-sarcina-risc-cardiovascular-etnie",
+  "title": "Tulburările hipertensive din sarcină, urmărite pe aproape 3,7 milioane de nașteri din Anglia (2001-2021): risc de hipertensiune cronică de 3,7 ori mai mare și de infarct, AVC sau insuficiență cardiacă de aproape 2 ori mai mare — dar diferența pe etnii e de la 1,8 la 2,9 ori",
+  "seoTitle": "E adevărat că tensiunea din sarcină dă infarct mai târziu?",
+  "category": "Minți luminate",
+  "tara": "Marea Britanie",
+  "date": "2026-12-02",
+  "source": "PLOS Medicine · Queen Mary University of London & Universitatea Cambridge",
+  "url": "https://doi.org/10.1371/journal.pmed.1005298",
+  "dek": "O echipă de la Queen Mary University of London, University College London și Universitatea Cambridge a urmărit 3.694.284 de femei cu prima naștere înregistrată în Anglia între 2001 și 2021, timp de o mediană de 10 ani după naștere. Cele cu tulburări hipertensive de sarcină (preeclampsie sau hipertensiune gestațională) au avut un risc de 3,7 ori mai mare de a dezvolta hipertensiune cronică și de aproape 2 ori mai mare de a avea un eveniment cardiovascular major — infarct, AVC, insuficiență cardiacă sau aritmie gravă. Publicat în PLOS Medicine pe 1 decembrie 2026, cu acces liber (CC BY 4.0). Noutatea lucrării: riscul nu e la fel pentru toate femeile — la cele sud-asiatice e aproape dublu față de cel al femeilor albe, pentru evenimentele cardiovasculare majore.",
+  "mainVerdict": "Probat ce arată studiul: pe 3.694.284 de femei urmărite în medie 10 ani, tulburările hipertensive de sarcină au fost legate de un risc de 3,7 ori mai mare de hipertensiune cronică și de 1,97 ori mai mare de eveniment cardiovascular major, cu diferențe clare pe grupuri etnice (risc de eveniment cardiovascular de 1,82 ori la femeile albe, 2,30 la cele de origine africană/caraibiană și 2,86 la cele sud-asiatice). Contestat: e un studiu observațional, fără date complete despre greutate (IMC), severitatea tensiunii sau diabet — autorii recunosc explicit că asta poate explica parțial riscul mai mare la femeile sud-asiatice; grupurile etnice au fost agregate, ceea ce poate ascunde diferențe în interiorul lor",
+  "probat": [
+    {
+      "text": "Lucrarea „Association between hypertensive disorders of pregnancy and long-term cardiovascular risk by ethnic group: A cohort study using linked electronic health records in England” a apărut în PLOS Medicine pe 1 decembrie 2026, cu acces liber, sub licența Creative Commons Attribution (CC BY 4.0). Autoare principală: Fabiola Eto, de la Wolfson Institute of Population Health, Queen Mary University of London. Autoare senioră: Jennifer E. Jardine, cu afiliere la același institut și la Department of Obstetrics and Gynaecology, Universitatea Cambridge. Coautoare: Rebecca Lissmann, Miriam Samuel, Oyinlola Oyebode, Rohini Mathur, Stamatina Iliodromiti (Queen Mary) și Julia Zöllner (UCL EGA Institute for Women's Health). Finanțare: Wellbeing of Women–BMFMS, Barts Charity și NIHR; finanțatorii nu au avut rol în design, analiză sau publicare.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — pagina lucrării, acces liber",
+          "url": "https://doi.org/10.1371/journal.pmed.1005298"
+        }
+      ]
+    },
+    {
+      "text": "Ce s-a măsurat: 3.694.284 de femei cu prima naștere înregistrată între 2001 și 2021, din dosare medicale electronice legate (Hospital Episode Statistics, CPRD Aurum — cabinete care acoperă circa 30% din populația Angliei — date de mortalitate ONS). Au fost excluse femeile sub 16 sau peste 55 de ani, cele cu hipertensiune sau eveniment cardiac major înainte de sarcină și cele fără etnie înregistrată. 286.629 de femei (7,8%) au avut o tulburare hipertensivă de sarcină: 136.451 preeclampsie, 150.178 hipertensiune gestațională. Urmărirea mediană a fost de 10,1 ani. „Eveniment cardiovascular major” a însemnat infarct miocardic, sindrom coronarian acut, insuficiență cardiacă, AVC, angină sau aritmie gravă, înregistrate la cel puțin 6 săptămâni după naștere.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — secțiunea Methods a lucrării",
+          "url": "https://doi.org/10.1371/journal.pmed.1005298"
+        }
+      ]
+    },
+    {
+      "text": "Rezultate, cu riscuri ajustate (hazard ratio) pentru vârstă și sarcini ulterioare: femeile cu tulburare hipertensivă de sarcină au avut risc de hipertensiune cronică de 3,70 ori mai mare (interval de încredere 95%: 3,65-3,76), de eveniment cardiovascular major de 1,97 ori mai mare (1,85-2,10) și de mortalitate cardiovasculară de 1,38 ori mai mare (1,23-1,55), față de femeile fără această tulburare. Pe etnii, riscul de eveniment cardiovascular major a fost de 1,82 ori la femeile albe, 2,30 la cele de origine africană/caraibiană și 2,86 la cele sud-asiatice; testele statistice arată că etnia modifică real efectul (p<0,001 pentru hipertensiune și pentru evenimente cardiovasculare). Femeile de origine africană/caraibiană au avut tulburări hipertensive de sarcină mai frecvent decât cele albe (10,4% față de 7,8%).",
+      "sources": [
+        {
+          "name": "PLOS Medicine — secțiunea Results, tabelele cu riscuri pe etnie",
+          "url": "https://doi.org/10.1371/journal.pmed.1005298"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Studiu observațional: arată o legătură, nu demonstrează un mecanism unic. Autorii enumeră explicit, în secțiunea de limite, ce NU au putut măsura: date incomplete despre indicele de masă corporală, nicio informație despre severitatea tensiunii arteriale în sarcină și imposibilitatea de a ajusta pentru diabet — mai frecvent la femeile sud-asiatice — care ar putea explica parțial riscul lor mai mare. Rămâne loc pentru confuzie reziduală: factori de sănătate, sociali sau comportamentali nemăsurați, inclusiv fumat și istoric familial.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — secțiunea Limitations a discuției",
+          "url": "https://doi.org/10.1371/journal.pmed.1005298"
+        }
+      ]
+    },
+    {
+      "text": "Grupurile etnice agregate pot ascunde diferențe în interior. „Sud-asiatice” cuprinde femei cu origini indiene, pakistaneze, bangladeze și din Sri Lanka; „Black” cuprinde origini africane și caraibiene — categorii largi, folosite fiindcă cohorta nu permitea o împărțire mai fină. Autorii recunosc că asta poate masca diferențe reale între subgrupuri. Riscurile pentru femeile din categoriile „Mixed” și „Other” nu sunt raportate separat în text, din cauza numărului mic de cazuri.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — secțiunea Discussion, despre agregarea etniilor",
+          "url": "https://doi.org/10.1371/journal.pmed.1005298"
+        }
+      ]
+    },
+    {
+      "text": "Codificarea spitalicească a tulburărilor hipertensive de sarcină poate fi incompletă, ceea ce ar duce la SUBESTIMAREA legăturilor găsite, nu la exagerarea lor. CPRD Aurum nu acoperă toată populația Angliei, deși e considerat reprezentativ pe regiune și etnie. Nu a existat un plan de analiză înregistrat înainte de începerea studiului (nu e preînregistrat), iar hipotezele modelului statistic (proporționalitatea riscurilor) nu au fost respectate complet pentru hipertensiune și evenimente cardiovasculare — autorii au făcut analize separate de sensibilitate ca să verifice că rezultatul ține.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — secțiunea Methods și Limitations",
+          "url": "https://doi.org/10.1371/journal.pmed.1005298"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Tulburările hipertensive de sarcină trec, de obicei, în cap drept un episod care se închide odată cu nașterea. Cifrele astea — 3,7 milioane de femei, un deceniu de urmărire — arată că pentru multe nu se închide: rămâne un risc măsurabil de boală de inimă ani mai târziu, și nu la fel pentru toate. Partea utilă a studiului nu e „sarcina cu tensiune crescută e periculoasă” — se știa deja. E că identifică cine are nevoie de monitorizare mai atentă în anii de după naștere, nu doar în cei nouă luni cât durează sarcina."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la lucrarea științifică, nu de la un comunicat de presă, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: lucrarea e un articol tehnic de epidemiologie, cu modele statistice Cox și tabele de riscuri pe subgrupuri — am tradus metoda, cifrele și limitele, nu paragraf cu paragraf. Comunicatul de presă al Universității Cambridge despre acest studiu e licențiat CC BY-NC-SA, care nu permite traducere integrală oricum; lucrarea însăși, din PLOS Medicine, e CC BY, dar rezumatul a rămas tratamentul potrivit pentru un text de acest tip.\n\nCe s-a verificat: pagina lucrării din PLOS Medicine (titlul, toți autorii și afilierile, data publicării — 1 decembrie 2026, licența CC BY 4.0, designul cohortei, toate cifrele din rezumat și din secțiunile Results, Discussion și Limitations ale textului integral, inclusiv limitele recunoscute explicit de autori).\n\nCe am adăugat noi: distincția dintre riscul general (dublu) și riscul pe etnii (de la 1,8 la 2,9 ori), care e exact nuanța care se pierde când titlul se reduce la „tensiunea în sarcină dă infarct” — rezultatul mediu ascunde o variație mare, pe care autorii o discută explicit, dar explicațiile pentru ea rămân incomplete.",
+  "persoane": [
+    "Fabiola Eto",
+    "Jennifer E. Jardine"
+  ],
+  "math": null
+}
