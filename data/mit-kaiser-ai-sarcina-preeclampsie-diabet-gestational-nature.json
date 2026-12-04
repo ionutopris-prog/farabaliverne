@@ -1,0 +1,114 @@
+{
+  "slug": "mit-kaiser-ai-sarcina-preeclampsie-diabet-gestational-nature",
+  "title": "MIT și Kaiser Permanente: un model de inteligență artificială antrenat pe peste 400.000 de sarcini a încercat să prezică preeclampsia, diabetul gestațional și alte complicații — dar subestimează riscul la femeile de culoare și nu e gata de cabinetul medicului",
+  "seoTitle": "AI pentru complicații în sarcină: ce arată studiul MIT",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-04",
+  "source": "MIT News · Nature Communications Health",
+  "url": "https://doi.org/10.1038/s44528-026-00051-0",
+  "dek": "SUA are cea mai mare rată a mortalității materne dintre țările bogate, mai mare încă în grupurile marginalizate. O echipă de la MIT Jameel Clinic și Kaiser Permanente Northern California a antrenat modele de învățare automată pe date din peste 400.000 de sarcini, din 10 ani, ca să vadă dacă pot prezice din timp șapte tipuri de complicații — preeclampsie, hipertensiune gestațională, diabet gestațional, naștere prematură, moarte fetală, dezlipire de placentă și greutate mică la naștere. Rezultatul: diabetul gestațional, preeclampsia și hipertensiunea gestațională par previzibile în mod util și ieftin de implementat; prezicerea rezultatelor nașterii, mai puțin. Lucrarea, publicată pe 11 noiembrie 2026 în Nature Communications Health, cu acces liber (CC BY-NC-ND 4.0), spune clar: modelul nu e gata pentru cabinetul medicului și subestimează riscul la femeile de culoare.",
+  "mainVerdict": "Probat ce arată MIT: metodologia (peste 400.000 de sarcini, 10 ani, validare pe setul „All of Us” al NIH), cele șapte categorii de risc urmărite, concluzia că monitorizarea constantă a tensiunii arteriale ajută predicția, și limita recunoscută de autori — modelul subestimează hipertensiunea gestațională la femeile de culoare. Contestat: textul MIT nu publică nicio cifră de acuratețe (AUC, sensibilitate) a modelului; lucrarea completă e cu licență CC BY-NC-ND, care nu permite reproducerea ei; iar autorii spun explicit că modelul nu e gata de folosit în clinică și că nu există încă niciun studiu clinic care să arate că ar îmbunătăți vreun rezultat real",
+  "probat": [
+    {
+      "text": "Lucrarea „Evaluation of machine learning-based prediction of pregnancy complications and adverse birth outcomes using routine data” a apărut în Nature Communications Health pe 11 noiembrie 2026, cu acces liber, licență Creative Commons BY-NC-ND 4.0 (necomercial, fără lucrări derivate) — verificat direct în înregistrarea Crossref a lucrării. Autori: Cassandra Parent (prima autoare, doctorandă în laboratorul Ghassemi la MIT), Charikleia Moraitaki, Amanda Ngo, Mara B. Greenberg, Yeyi Zhu (autoare senioră, Kaiser Permanente Northern California) și Marzyeh Ghassemi (autoare senioră, profesoară asociată de inginerie electrică și informatică la MIT, MIT Jameel Clinic).",
+      "sources": [
+        {
+          "name": "Nature Communications Health — DOI 10.1038/s44528-026-00051-0, licență CC BY-NC-ND 4.0 (Crossref)",
+          "url": "https://doi.org/10.1038/s44528-026-00051-0"
+        },
+        {
+          "name": "MIT News — articolul din 3 decembrie 2026 (tradus integral mai jos)",
+          "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+        }
+      ]
+    },
+    {
+      "text": "Metoda: echipa a trecut mai întâi în revistă peste 800 de lucrări deja publicate despre AI aplicată complicațiilor din sarcină, constatând că multe foloseau date prea specializate sau criterii de includere stricte, care făceau modelele să funcționeze prost pe pacienți diferiți de cei din antrenament. Apoi au antrenat propriile modele pe date anonimizate din peste 400.000 de sarcini, pe 10 ani, de la Kaiser Permanente Northern California, și le-au validat pe un set separat, mai mic, din „All of Us” — proiectul de cercetare biomedicală cu acces liber al Institutelor Naționale de Sănătate (NIH) din SUA.",
+      "sources": [
+        {
+          "name": "MIT News — paragrafele despre revizuirea literaturii și despre seturile de date",
+          "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+        }
+      ]
+    },
+    {
+      "text": "Rezultatul principal: din cele șapte complicații urmărite (preeclampsie, hipertensiune gestațională, diabet gestațional, naștere prematură, moarte fetală intrauterină, dezlipire de placentă, greutate mică la naștere), diabetul gestațional, preeclampsia și hipertensiunea gestațională par să aibă impact clinic util chiar și cu informațiile de azi, fiind și ieftin de implementat — spre deosebire de predicția rezultatelor nașterii. Monitorizarea constantă a tensiunii arteriale, inclusiv cu tensiometre de acasă, a crescut semnificativ precizia predicției.",
+      "sources": [
+        {
+          "name": "MIT News — citatele Cassandrei Parent și Marzyeh Ghassemi",
+          "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Niciun procent de acuratețe. Nici articolul MIT, nici rezumatul public al lucrării nu dau o cifră de performanță a modelului (acuratețe, AUC, sensibilitate). Am citit textul MIT News și metadatele publice ale lucrării (Crossref); lucrarea completă are licență CC BY-NC-ND, care interzice reproducerea sau adaptarea ei — am citat doar ce a confirmat chiar MIT despre conținutul ei.",
+      "sources": [
+        {
+          "name": "Nature Communications Health — pagina lucrării și licența (Crossref)",
+          "url": "https://doi.org/10.1038/s44528-026-00051-0"
+        }
+      ]
+    },
+    {
+      "text": "Autorii spun explicit: „acest model incipient nu e încă pregătit de implementare în cabinetele medicilor”. Nu există niciun studiu clinic care să arate că folosirea lui ar îmbunătăți vreun rezultat real pentru mame sau copii — asta rămâne o întrebare deschisă, spusă chiar de echipă.",
+      "sources": [
+        {
+          "name": "MIT News — citatul lui Yeyi Zhu",
+          "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+        }
+      ]
+    },
+    {
+      "text": "Limita cea mai importantă o recunosc chiar autorii: modelul SUBESTIMEAZĂ unele complicații pentru anumite grupuri, exemplul dat fiind hipertensiunea gestațională la femeile de culoare — exact grupul cu cea mai mare mortalitate maternă în SUA, menționată chiar la începutul articolului. Un model care greșește mai des acolo unde miza e mai mare nu e gata de folosit fără verificări suplimentare pe subgrupuri.",
+      "sources": [
+        {
+          "name": "MIT News — paragraful despre robustețea pe subgrupuri demografice",
+          "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "E un studiu onest tocmai prin ce NU promite: nu spune „am rezolvat mortalitatea maternă cu AI”, spune „iată ce s-ar putea prezice ieftin de azi (diabet, preeclampsie, hipertensiune) și ce nu încă (rezultatele nașterii)”, și adaugă singur limita cea mai incomodă — că modelul funcționează mai prost exact la femeile de culoare, grupul cu cel mai mare risc real. Dacă mâine cineva anunță un „test AI care prezice complicațiile din sarcină”, întrebarea de pus e simplă: funcționează la fel pentru toate pacientele, sau doar pentru cele ca cele din setul de antrenament?"
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la cercetarea unei universități, tradusă integral în română, cu link către original.\n\nDe unde vine: MIT News, redacția Institutului de Tehnologie din Massachusetts, articol semnat de Lucie McCormick (Abdul Latif Jameel Clinic for Machine Learning in Health), publicat pe 3 decembrie 2026. Republicat conform politicii lor oficiale de reprint, care cere titlul, subtitlul, semnătura autorului și mențiunea „MIT News” cu link la original în capul textului, plus „Reprinted with permission of MIT News” la final. Fotografiile lor NU sunt preluate.\n\n🔴 Important: lucrarea științifică din spate (Nature Communications Health, DOI 10.1038/s44528-026-00051-0) are licență CC BY-NC-ND 4.0, verificată în înregistrarea Crossref — adică acces liber la citire, dar FĂRĂ voie de reproducere sau adaptare. De-aia n-am tradus sau citat din lucrare direct, ci doar din articolul MIT News, care are propria permisiune de republicare, și din metadatele publice ale lucrării (titlu, autori, dată, licență).\n\nCe s-a verificat: existența lucrării, DOI-ul, licența (Crossref), autorii și afilierile lor, textul integral al articolului MIT News. Ce am adăugat noi: că nu apare nicio cifră de acuratețe a modelului și că limita privind subestimarea riscului la femeile de culoare, menționată de autori, privește exact grupul cu cea mai mare mortalitate maternă din SUA — o legătură pe care textul MIT n-o face explicit, dar reiese direct din ce scrie chiar MIT la început și la coadă.",
+  "persoane": [
+    "Cassandra Parent",
+    "Marzyeh Ghassemi",
+    "Yeyi Zhu"
+  ],
+  "math": null,
+  "traducere": {
+    "titlu": "Could AI be used to predict pregnancy complications?",
+    "publicatie": "MIT News",
+    "autor": "Lucie McCormick, Abdul Latif Jameel Clinic for Machine Learning in Health",
+    "data": "3 decembrie 2026",
+    "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+    "nota_sus": "Titlul în română: „Ar putea AI să prezică complicațiile din sarcină?”. Subtitlul original: „Folosind date adunate de rutină la vizitele medicale, cercetătorii MIT au testat dacă AI poate ajuta la prezicerea complicațiilor din sarcină și a rezultatelor nefavorabile ale nașterii.”",
+    "nota_jos": "Reprinted with permission of MIT News (http://news.mit.edu/). Traducerea în limba română aparține redacției Fără Baliverne.",
+    "paragrafe": [
+      "Statele Unite au cea mai mare rată a mortalității materne dintre țările cu venituri mari. Cifra e și mai mare în grupurile marginalizate din SUA.",
+      "Acum, pe măsură ce instrumentele de inteligență artificială sunt introduse în spitalele din toată țara pentru sarcini precum notarea vizitelor sau sugerarea tratamentelor, cercetătorii se întreabă dacă s-ar putea construi modele care să analizeze și să detecteze riscul.",
+      "O echipă de cercetători de la Abdul Latif Jameel Clinic for Machine Learning in Health al MIT (MIT Jameel Clinic) și de la Kaiser Permanente Northern California a explorat recent dacă AI ar putea detecta mai precis riscurile pentru mame în timpul sarcinii.",
+      "„Există o dorință destul de constantă, atât în rândul publicului american, cât și la nivel global, de a sprijini sarcini sănătoase”, spune Marzyeh Ghassemi, profesoară asociată de inginerie electrică și informatică, co-investigatoare principală a echipei, cu afilieri la MIT Jameel Clinic și la Laboratorul de Sisteme de Informații și Decizie (LIDS).",
+      "Într-o lucrare cu acces liber publicată în Nature Communications Health, autoarea senioră Ghassemi, împreună cu cealaltă autoare senioră, Yeyi Zhu — cercetătoare la Kaiser Permanente Northern California și profesoară la Kaiser Permanente Bernard J. Tyson School of Medicine —, au prezentat rezultatele inițiale.",
+      "Echipa MIT, condusă de Ghassemi, a conceput un model AI antrenat pe un set de date oferit de Kaiser Permanente Northern California, cu informații din peste 400.000 de sarcini, pe o perioadă de 10 ani. Lucrarea a urmărit șapte categorii de risc pentru sarcină și pentru rezultatele nașterii: preeclampsie, hipertensiune gestațională, diabet gestațional, naștere prematură, moarte fetală intrauterină, dezlipire de placentă (abruptio placentae) și greutate mică la naștere pentru vârsta gestațională.",
+      "Mai întâi, echipa a trecut în revistă peste 800 de lucrări publicate despre învățarea automată (ML) aplicată complicațiilor din sarcină. Au constatat că multe lucrări anterioare foloseau date specializate sau criterii de includere stricte care limitau cât de general se putea aplica modelul — altfel spus, modelele funcționau prost când erau testate pe pacienți diferiți de cei pe care fuseseră antrenate. Mai mult, multe studii nu preziceau complicații viitoare, ci se concentrau pe identificarea sau evoluția unei boli deja existente.",
+      "Ca să creeze modele mai generale, cercetătorii au folosit seturi de date anonimizate de la Kaiser Permanente Northern California, apoi au validat rezultatele testându-le pe un alt set de date, mai mic, din „All of Us”, un proiect de cercetare biomedicală cu acces liber al Institutelor Naționale de Sănătate (NIH) din SUA.",
+      "Datele fiecărei paciente includeau vârsta, sexul, rasa și etnia, educația și vulnerabilitatea socială, plus valori de laborator și semne vitale colectate de rutină în timpul sarcinii. Aceste date au fost folosite pentru a construi modele ML care prezic apariția viitoare a complicațiilor din sarcină și rezultatele nașterii, pe baza datelor din trecut.",
+      "Unul dintre lucrurile pe care cercetătorii au vrut să le afle e dacă există măsurători esențiale pe care spitalele le-ar putea face și care ar face aceste predicții mai precise.",
+      "„Un obiectiv important al studiului a fost să aflăm ce s-ar putea schimba chiar de azi dacă am implementa unul dintre aceste sisteme, față de ce ar mai avea nevoie de informații suplimentare”, spune Cassandra Parent, doctorandă în laboratorul lui Ghassemi și prima autoare a lucrării. „Am constatat că diabetul [gestațional], preeclampsia, hipertensiunea gestațională... astea ar putea avea impact clinic, rămânând în același timp opțiuni viabile din punct de vedere economic, în timp ce predicția rezultatelor nașterii s-ar putea să nu fie.”",
+      "Parent spune că viitoarele variante ale cercetării ar putea include în model mai multe informații din vizitele la medic, cum ar fi notele clinice sau imaginile ecografice, ca să vadă dacă se schimbă precizia predicției.",
+      "Autorii au mai constatat că monitorizarea constantă a tensiunii arteriale poate crește semnificativ capacitatea de predicție. Ghassemi a explicat că, pe măsură ce sarcina avansează, măsurătorile tensiunii devin foarte importante pentru a stabili lucruri precum preeclampsia sau nașterea prematură. O modalitate relativ ieftină de a îmbunătăți predicțiile unui model țintit ar putea fi distribuirea unor tensiometre de acasă persoanelor marcate cu risc mai mare de complicații.",
+      "Deși acest model incipient nu e încă pregătit de implementare în cabinetele medicilor, cercetarea ridică întrebări despre ce informații ar putea colecta medicii pentru a îmbunătăți predicția timpurie a mortalității materne, iar echipa speră ca lucrarea lor să ducă la mici ajustări în practica clinică, ajustări care ar putea salva vieți.",
+      "„Rezultatele noastre arată că datele medicale colectate de rutină pot ajuta la identificarea, încă de la începutul sarcinii, a persoanelor cu risc crescut pentru anumite complicații, dar prezicerea riscului e doar primul pas”, spune Zhu. „Mai trebuie să stabilim dacă aceste modele oferă informații utile dincolo de evaluările clinice existente, cum s-ar putea integra în îngrijirea prenatală de rutină și, mai ales, dacă folosirea lor chiar ar îmbunătăți sănătatea mamei și a copilului.”",
+      "Ghassemi speră ca următoarea rundă a cercetării să includă un studiu clinic într-un sistem spitalicesc, ca să se verifice dacă estimările funcționează bine în practică. Ea crede, de asemenea, că munca lor inițială poate servi drept cadru pentru felul în care alți cercetători gândesc eficacitatea predicțiilor medicale. Echipa ei a constatat că unele dintre datele analizate subestimau complicațiile din sarcină pentru anumite subgrupuri ale populației, cum ar fi hipertensiunea gestațională la femeile de culoare. Ea subliniază că, la construirea acestor modele, e important să le testezi robustețea pe diferite grupe de vârstă și factori demografici diferiți.",
+      "„Ne-am dori o schimbare în cercetarea de învățare automată din sănătate, în care lucrările să nu mai vizeze doar predicția unui rezultat. În schimb, ar trebui să vizăm predicții care contează, pentru că pot fi legate de prevenirea, gestionarea și recuperarea unei afecțiuni”, spune Ghassemi."
+    ]
+  }
+}
