@@ -1,0 +1,81 @@
+{
+  "slug": "linnaeus-suedia-renovare-termica-pod-chirie-amortizare-25-ani",
+  "title": "Trei cercetători de la Universitatea Linnaeus din Suedia au comparat, pe aceeași casă unifamilială din anii 1970, trei feluri de renovare: doar izolație și panouri solare, transformarea podului nefolosit într-un apartament de închiriat, și o extindere alipită. După 25 de ani, doar varianta cu chirie și-a scos banii investiți",
+  "seoTitle": "E adevărat că izolarea termică nu se amortizează?",
+  "category": "Minți luminate",
+  "tara": "Suedia",
+  "date": "2026-12-06",
+  "source": "Energy and Buildings (Elsevier)",
+  "url": "https://doi.org/10.1016/j.enbuild.2026.118603",
+  "dek": "Migena Sula, Krushna Mahapatra și Brijesh Mainali, de la Universitatea Linnaeus din Suedia, au luat o casă unifamilială suedeză tipică din anii 1970 și au testat trei scenarii de renovare, toate cu aceleași măsuri de eficiență energetică și regenerabile la bază: una care doar izolează și eficientizează (SC1), una care împarte podul nefolosit într-o locuință separată de închiriat (SC2), și una cu o extensie alipită, locuită de familie (SC3). Fiecare a fost testată și cu izolarea completă a fațadei, și fără ea. Rezultatul, publicat pe 1 decembrie 2026, cu acces liber (CC BY 4.0): renovarea „doar eficiență” nu-și recuperează investiția în 25 de ani; cea cu chirie, da — nu prin energia economisită, ci prin banii din chirie.",
+  "mainVerdict": "Probat ce arată studiul, pe o singură casă-model, cu simulare calibrată: procentele de reducere a consumului pe fiecare scenariu, cine își amortizează investiția în 25 de ani și cine nu, și faptul că izolarea completă a fațadei a costat mai mult decât a economisit. Contestat/de nuanțat: e UN studiu de caz suedez, nu o regulă universală — depinde de prețul energiei, de piața chiriilor și de reglementările locale, toate diferite în România",
+  "probat": [
+    {
+      "text": "Lucrarea „Beyond efficiency: Energy and economic implications of spatial sufficiency in single-family housing renovation” a apărut în Energy and Buildings (Elsevier) pe 1 decembrie 2026, cu acces liber, licență Creative Commons Attribution (CC BY 4.0). Autori: Migena Sula, Krushna Mahapatra și Brijesh Mainali, de la Universitatea Linnaeus, Suedia.",
+      "sources": [
+        {
+          "name": "Energy and Buildings — pagina lucrării, acces liber",
+          "url": "https://doi.org/10.1016/j.enbuild.2026.118603"
+        }
+      ]
+    },
+    {
+      "text": "Metoda: autorii au pornit de la o casă unifamilială suedeză reală din anii 1970 și au construit trei scenarii de renovare, toate cu aceleași măsuri de eficiență energetică și regenerabile ca bază: SC1 — renovare „doar eficiență”, fără schimbare de spațiu; SC2 — subdivizare internă, podul nefolosit devine o locuință separată, de închiriat; SC3 — o anexă alipită casei, locuită tot de familia extinsă. Fiecare scenariu a fost testat în două variante de anvelopă: cu izolarea completă a fațadei de cărămidă de la parter (EEM complet) și fără ea, păstrând fațada existentă (EEM parțial). Scenariile au fost construite și prin focus-grupuri cu proprietari de case și verificare a reglementărilor, nu doar pe hârtie. Performanța energetică a fost măsurată prin simulare dinamică calibrată, iar cea economică printr-un cost pe ciclu de viață (LCC) de 25 de ani, cu analiză de sensibilitate.",
+      "sources": [
+        {
+          "name": "Lucrarea — rezumatul (OpenAlex / Energy and Buildings)",
+          "url": "https://doi.org/10.1016/j.enbuild.2026.118603"
+        }
+      ]
+    },
+    {
+      "text": "Cifrele de energie, cu izolare completă (EEM complet) față de situația inițială: consumul final total a scăzut cu 41,1% la renovarea „doar eficiență” (SC1), cu 29,2% la subdivizarea podului (SC2) și cu 14,3% la extensie (SC3). Dar SC2 și SC3 găzduiesc mai mulți oameni (4 și, respectiv, 5 locatari, față de 2 la SC1) — calculat pe cap de locuitor, SC2 reduce consumul cu încă 39,9%, iar SC3 cu încă 41,8%, față de ce arată procentul brut. Concluzia autorilor: un indicator bazat doar pe suprafață nu surprinde efectul folosirii mai intense a spațiului.",
+      "sources": [
+        {
+          "name": "Lucrarea — rezumatul, cifrele de reducere a consumului",
+          "url": "https://doi.org/10.1016/j.enbuild.2026.118603"
+        }
+      ]
+    },
+    {
+      "text": "Cifrele economice, pe 25 de ani: renovarea „doar eficiență” (SC1) NU și-a recuperat investiția în acest interval. Subdivizarea internă (SC2) a avut cel mai bun rezultat economic, datorită venitului din chirie. Extensia alipită (SC3) a rămas nefavorabilă, din cauza costurilor de investiție mai mari. Și, în toate scenariile, varianta cu izolare parțială (fără izolarea completă a fațadei) a avut costuri pe ciclu de viață mai mici decât varianta cu izolare completă — economiile suplimentare de energie aduse de izolarea fațadei nu au acoperit costul suplimentar al investiției.",
+      "sources": [
+        {
+          "name": "Lucrarea — rezumatul, concluziile economice",
+          "url": "https://doi.org/10.1016/j.enbuild.2026.118603"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 E un studiu de caz pe O SINGURĂ casă-model suedeză, nu un sondaj pe mii de case. Rezultatele depind de prețul energiei și de piața chiriilor din Suedia la momentul calculului, de reglementările suedeze de construcție și de costurile locale ale materialelor — toate diferite în România, unde prețul energiei, subvențiile de renovare (de tipul celor din PNRR) și piața chiriilor au alte cifre. Concluzia „izolarea nu se amortizează” nu se transferă automat la orice casă din orice țară.",
+      "sources": [
+        {
+          "name": "Lucrarea — secțiunea de metodă (studiu de caz unic)",
+          "url": "https://doi.org/10.1016/j.enbuild.2026.118603"
+        }
+      ]
+    },
+    {
+      "text": "Am citit rezumatul lucrării (OpenAlex și pagina Energy and Buildings); textul integral, cu toate cifrele detaliate pe scenarii și cu analiza de sensibilitate, e în articol, dar pagina lui de descărcare a fost blocată automat la verificare. Autorii înșiși spun că a existat „un decalaj între potențialul teoretic de suficiență spațială și ce e fezabil și acceptabil în practică” — planul casei, reglementările și preferințele proprietarilor au limitat intervențiile posibile, deci variantele testate nu sunt neapărat cele mai bune matematic posibile, ci cele realiste.",
+      "sources": [
+        {
+          "name": "Lucrarea — rezumatul, ultima parte",
+          "url": "https://doi.org/10.1016/j.enbuild.2026.118603"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Intuiția comună spune că „dacă izolezi casa, îți scoți banii din factura mai mică”. Studiul suedez arată că, pe casa lor-model, asta nu s-a întâmplat în 25 de ani — dar transformarea unui pod nefolosit într-o garsonieră de închiriat, DA, și nu fiindcă ar consuma mai puțină energie pe m², ci fiindcă aduce chirie în fiecare lună. E o distincție pe care discuția românească despre „renovare termică” aproape n-o face: nu orice intervenție care reduce factura se și amortizează, iar cea care se amortizează cel mai repede poate fi cea care pune la treabă spațiul, nu cea care pune mai multă vată pe perete."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la cercetarea unei universități, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: deși lucrarea are licență CC BY 4.0, care ar permite traducerea, e un articol academic de inginerie a clădirilor, cu simulări, tabele și analiză de sensibilitate — nu o știre de presă scrisă pentru public. Am rezumat rezumatul oficial al lucrării (disponibil integral prin OpenAlex și pagina editurii); textul integral al articolului nu a putut fi descărcat la verificare (pagina editurii a respins accesul automat), așa că nu am citit secțiunile de discuție și concluzii detaliate, doar rezumatul.\n\nCe s-a verificat: pagina lucrării (autorii, afilierea Linnaeus, data, licența CC BY, DOI) și rezumatul oficial, cu toate cifrele citate aici. Ce am adăugat noi: analogia cu renovarea termică din România și avertismentul că rezultatele sunt dintr-un studiu de caz suedez, nu o regulă generală — lucru pe care titlurile de tip „studiu arată că izolarea nu merită” l-ar putea pierde.",
+  "persoane": [
+    "Migena Sula",
+    "Krushna Mahapatra"
+  ],
+  "math": null
+}
