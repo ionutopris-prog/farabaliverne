@@ -1,0 +1,81 @@
+{
+  "slug": "brasov-panouri-solare-rezidentiale-3-ani-productie-scazuta",
+  "title": "Un singur panou fotovoltaic dintr-o casă din Brașov, urmărit 3 ani: producția a scăzut cu aproape 10%, iar vremea nu explică tot",
+  "seoTitle": "Panouri solare la casă: producția scade în timp, arată Brașov",
+  "category": "Minți luminate",
+  "tara": "România",
+  "date": "2026-12-09",
+  "source": "Discover Sustainability (Springer Nature) · Universitatea Transilvania din Brașov",
+  "url": "https://doi.org/10.1007/s43621-026-05580-w",
+  "dek": "România are peste 330.000 de instalații fotovoltaice casnice conectate la rețea, dar există puține măsurători reale, pe mai mulți ani, despre cât produc efectiv. Doi cercetători de la Universitatea Transilvania din Brașov au urmărit, lună de lună, timp de 3 ani (ianuarie 2023 – ianuarie 2026), o instalație de 3 kWp de pe o casă din Cristian, județul Brașov. Rezultatul: producția a scăzut de la 3.195 kWh în 2023 la 2.884 kWh în 2025, cu 9,7% mai puțin, deși soarele de la noi nu a fost mai slab ca de obicei. Publicat în Discover Sustainability pe 7 decembrie 2026, cu acces liber.",
+  "mainVerdict": "Probat ce arată măsurătorile: producția anuală a scăzut constant, iar scăderea din 2025 trece peste variația normală de la un an la altul. Contestat: autorii înșiși spun că nu pot explica scăderea din timpul verii doar prin vreme, nu pot confirma dacă panoul s-a degradat fizic, iar datele vin de la o platformă cloud pe care nu au putut să le verifice independent — e un singur sistem, nu un tablou al tuturor prosumatorilor din România",
+  "probat": [
+    {
+      "text": "Lucrarea „Field performance and seasonal energy yield of a residential photovoltaic prosumer in Romania over 3 years” a apărut în Discover Sustainability (Springer Nature) pe 7 decembrie 2026, cu acces liber (Creative Commons BY 4.0). Autori: George-Andrei Beșchea și Beatrice-Georgiana Vuțoiu (autoare corespondentă), de la Laboratorul de Instalații pentru Construcții, Institutul de Inginerie Civilă, Universitatea Transilvania din Brașov.",
+      "sources": [
+        {
+          "name": "Discover Sustainability — pagina lucrării, acces liber",
+          "url": "https://doi.org/10.1007/s43621-026-05580-w"
+        }
+      ]
+    },
+    {
+      "text": "Ce au măsurat: 37 de citiri lunare de producție (ianuarie 2023 – ianuarie 2026) de la o instalație fotovoltaică de 3,0 kWp (8 module de 375 W), montată pe o casă din Cristian, județul Brașov, conectată la rețea. Pentru analiza pe ani complet, au folosit cele 36 de luni din 2023–2025: producția a fost de 3.195,0 kWh în 2023, 3.171,3 kWh în 2024 și 2.883,7 kWh în 2025 — randamente specifice de 1.065, 1.057 și, respectiv, 961 kWh/kWp, și factori de capacitate de 12,2%, 12,0% și 11,0%. Producția din 2025 a fost cu 9,7% mai mică decât în 2023, o diferență pe care autorii o descriu ca fiind peste variabilitatea normală de la un an la altul.",
+      "sources": [
+        {
+          "name": "Discover Sustainability — rezumatul și rezultatele lucrării",
+          "url": "https://doi.org/10.1007/s43621-026-05580-w"
+        }
+      ]
+    },
+    {
+      "text": "Ca să vadă dacă scăderea vine de la vreme, autorii au comparat cu reanaliza ERA5 (un set de date climatice bazat pe măsurători și modele): radiația solară anuală din 2025 a fost aproape identică cu media climatologică 1991–2020 (+1,1%), iar radiația din vară a fost chiar peste normal. Totuși, producția instalației raportată de platforma cloud, normalizată la radiație, a scăzut cu 11,6% între 2023 și 2025. Cu alte cuvinte: iarna explică un surplus, mai-ul și toamna explică un deficit — dar scăderea din timpul verii nu se explică prin lipsă de soare.",
+      "sources": [
+        {
+          "name": "Discover Sustainability — discuția rezultatelor",
+          "url": "https://doi.org/10.1007/s43621-026-05580-w"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Autorii nu pot spune DE CE a scăzut producția de vară. Testul statistic folosit (Kendall sezonier) nu a găsit o tendință clară de scădere, constantă în timp (p = 0,291) — dar spun explicit că 3 ani sunt prea puțini pentru a exclude degradarea fizică a panourilor ca explicație. Nu e nici confirmare, nici infirmare; e „nu putem să știm din cât avem”.",
+      "sources": [
+        {
+          "name": "Discover Sustainability — testul Kendall sezonier și discuția",
+          "url": "https://doi.org/10.1007/s43621-026-05580-w"
+        }
+      ]
+    },
+    {
+      "text": "Datele de producție vin de la platforma cloud a invertorului, nu de la un contor independent verificat de cercetători, iar schimbul de energie cu rețeaua (cât din curent a fost consumat în casă și cât a fost livrat în rețea) nu a putut fi verificat. De-aia autorii NU fac nicio afirmație despre autoconsum — doar despre producția brută raportată.",
+      "sources": [
+        {
+          "name": "Discover Sustainability — secțiunea de metodă și limitări",
+          "url": "https://doi.org/10.1007/s43621-026-05580-w"
+        }
+      ]
+    },
+    {
+      "text": "E un singur sistem, de pe o singură casă. România are peste 330.000 de instalații similare, iar studiul nu pretinde să fie reprezentativ pentru toate — e un studiu de caz, cu datele lui exacte, nu un sondaj. Alte instalații, cu alte module, alte unghiuri de montare sau alte platforme de monitorizare, pot arăta alt tipar.",
+      "sources": [
+        {
+          "name": "Discover Sustainability — cadrul studiului",
+          "url": "https://doi.org/10.1007/s43621-026-05580-w"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Panourile solare de pe casă au ajuns să fie vândute aproape ca un electrocasnic care „se amortizează în X ani și apoi produce gratis”. Studiul ăsta e un memento util: un sistem real, monitorizat corect, a produs cu aproape 10% mai puțin în al treilea an decât în primul, și cei doi care l-au urmărit nu știu exact de ce — nu din lene, ci fiindcă datele pe care le au nu permit un răspuns sigur. Cine instalează panouri ar trebui să-și pună aceeași întrebare an de an, nu doar să presupună că producția rămâne constantă."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare științifică, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: lucrarea are acces liber (CC BY 4.0), dar e o lucrare tehnică, cu metode statistice (testul Kendall sezonier) și tabele de date lunare; am tradus rezumatul și rezultatele principale și am explicat termenii, nu am tradus integral secțiunile de metodă.\n\nCe s-a verificat: pagina lucrării din Discover Sustainability (titlul, autorii, afilierea la Universitatea Transilvania din Brașov, data de 7 decembrie 2026, licența CC BY 4.0, rezumatul cu toate cifrele citate: producția pe cei trei ani, randamentele specifice, factorii de capacitate, comparația cu ERA5, p-ul testului Kendall). Ce am adăugat noi: că e un singur sistem, nu un tablou al tuturor instalațiilor din România, și că autorii înșiși nu pot exclude degradarea panourilor cu doar 3 ani de date.",
+  "persoane": [
+    "Beatrice-Georgiana Vuțoiu",
+    "George-Andrei Beșchea"
+  ],
+  "math": null
+}
