@@ -1,0 +1,93 @@
+{
+  "slug": "hku-cutremur-declansare-distanta-presiune-fluide-falie-science-advances",
+  "title": "Universitatea din Hong Kong: o simulare arată cum un cutremur mare poate lăsa o falie aflată la mii de kilometri distanță mai slabă timp îndelungat, prin presiunea fluidelor din interiorul ei — posibilă explicație pentru cutremurele „întârziate”",
+  "seoTitle": "E adevărat că un cutremur declanșează altul la distanță?",
+  "category": "Minți luminate",
+  "tara": "Hong Kong",
+  "date": "2026-12-10",
+  "source": "Science Advances · Universitatea din Hong Kong",
+  "url": "https://doi.org/10.1126/sciadv.aec4754",
+  "dek": "De decenii se știe că un cutremur mare poate „declanșa de la distanță” cutremure la mii de kilometri, dar rămăseseră nerezolvate două mistere: de ce unele cutremure declanșate așa apar abia DUPĂ ce undele seismice au trecut, cu întârziere, și de ce undele Rayleigh declanșează mai eficient decât undele Love, cu toate că teoretic produc o forfecare mai mică. Chao Huang, doctorand, și profesorul Jun Yang, de la Departamentul de Inginerie Civilă al Universității din Hong Kong, propun un mecanism unificator: undele seismice, chiar slabe, cresc treptat presiunea fluidelor dintr-un strat de rocă măcinată din interiorul faliei (gouge), slăbind falia fără s-o rupă direct. Presiunea scade încet, deci slăbiciunea rămâne mult timp după ce undele au trecut. Publicat în Science Advances, cu acces liber.",
+  "mainVerdict": "Probat ca mecanism propus printr-un model matematic și simulări: cum presiunea fluidelor dintr-o falie poate crește la trecerea undelor seismice și poate rămâne ridicată mult timp, slăbind falia fără ruptură imediată, și de ce undele de compresie (Rayleigh) ar fi mai eficiente la asta decât cele de forfecare (Love). Contestat: e o simulare teoretică, pe un model matematic al rocii din falie, NU o măsurătoare directă într-o falie reală; lucrarea nu identifică niciun cutremur concret declanșat exact prin acest mecanism și nu prezice vreun cutremur viitor",
+  "probat": [
+    {
+      "text": "Lucrarea „What triggers seismicity thousands of kilometers away from a mainshock?” a apărut în Science Advances în 2026, cu acces liber (CC BY 4.0). Autori: Chao Huang (doctorand) și Jun Yang, profesor la Departamentul de Inginerie Civilă, Facultatea de Inginerie, Universitatea din Hong Kong (HKU), care a condus cercetarea.",
+      "sources": [
+        {
+          "name": "Science Advances — lucrarea, acces liber",
+          "url": "https://doi.org/10.1126/sciadv.aec4754"
+        },
+        {
+          "name": "ScienceDaily — comunicatul HKU, 9 decembrie 2026",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+        }
+      ]
+    },
+    {
+      "text": "Ce arată simularea: undele seismice care trec printr-o falie exercită forțe foarte mici, dar echipa a construit un model matematic al „gouge”-ului (materialul porós, din particule fine, care umple o falie) bazat pe mecanica solurilor în „stare critică”. În acest model, presiunea fluidului din pori crește de câteva ori mai mult decât forța exercitată de undă, iar creșterea aceasta reduce presiunea efectivă care ține falia „lipită”, slăbind-o progresiv — un mecanism diferit de modelul clasic Coulomb, unde falia trebuie împinsă direct peste limita de rupere.",
+      "sources": [
+        {
+          "name": "ScienceDaily — secțiunea „How Seismic Waves Weaken Distant Faults”",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+        },
+        {
+          "name": "Science Advances — rezumatul lucrării",
+          "url": "https://doi.org/10.1126/sciadv.aec4754"
+        }
+      ]
+    },
+    {
+      "text": "De ce explică „întârzierea”: presiunea fluidului NU scade imediat după ce unda a trecut, fiindcă se disipă lent într-un material cu permeabilitate scăzută. Falia rămâne slăbită mult timp, deci un cutremur „declanșat” poate apărea cu întârziere față de momentul undei care l-a pornit. Simularea arată și de ce componenta de compresie a undelor (prezentă în undele Rayleigh) crește presiunea fluidului mult mai eficient decât componenta de forfecare (dominantă în undele Love) — explicând de ce, în observațiile de teren, undele Rayleigh declanșează mai des cutremure decât undele Love, deși teoretic Love produce forfecare mai mare.",
+      "sources": [
+        {
+          "name": "ScienceDaily — secțiunea „Solving the Mystery of Delayed Earthquakes”",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+        },
+        {
+          "name": "Science Advances — rezumatul lucrării (abstract)",
+          "url": "https://doi.org/10.1126/sciadv.aec4754"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 E un model matematic și o simulare pe calculator, nu o măsurătoare directă într-o falie reală. Lucrarea „propune” și „sugerează” un mecanism, cu cuvintele autorilor: arată CE S-AR PUTEA întâmpla în interiorul unei falii, pe baza unor ecuații din mecanica solurilor, nu CE S-A ÎNTÂMPLAT, confirmat prin instrumente îngropate la adâncimea unei falii reale — tehnologie care, pentru fluide la kilometri sub suprafață, nu există azi la scară largă.",
+      "sources": [
+        {
+          "name": "Science Advances — rezumatul lucrării, formulările „propose”, „suggest”",
+          "url": "https://doi.org/10.1126/sciadv.aec4754"
+        }
+      ]
+    },
+    {
+      "text": "Lucrarea NU identifică niciun cutremur concret, din istorie, declanșat dovedit prin acest mecanism anume, și nu prezice nimic despre un cutremur viitor, nicăieri. Fenomenul de „declanșare de la distanță” (remote triggering) e el însuși observat și documentat de seismologi de decenii — asta nu e nou — dar explicația PRIN PRESIUNEA FLUIDELOR e ipoteza nouă a acestei lucrări, care trebuie testată și de alte echipe, cu alte metode, înainte să fie considerată stabilită.",
+      "sources": [
+        {
+          "name": "ScienceDaily — comunicatul HKU",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+        }
+      ]
+    },
+    {
+      "text": "Lucrarea originală din Science Advances nu a putut fi citită integral de redacție (acces blocat la verificare); conținutul de mai sus se bazează pe rezumatul public al lucrării (abstract, cu acces liber) și pe comunicatul de presă al Universității din Hong Kong, nu pe metodologia completă, cu toate ecuațiile și parametrii modelului.",
+      "sources": [
+        {
+          "name": "Science Advances — pagina lucrării",
+          "url": "https://doi.org/10.1126/sciadv.aec4754"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Întrebarea „poate un cutremur mare să provoace cutremure în altă parte a lumii?” circulă de fiecare dată când se zguduie o zonă seismică mare — și răspunsul scurt e da, fenomenul e cunoscut și documentat. Ce aduce nou lucrarea asta nu e fenomenul, ci un „de ce”: nu falia e împinsă direct peste limită, ci apa (sau alt fluid) prinsă în rocă e stoarsă încet, ca un burete, iar slăbiciunea rămâne mult după ce unda a trecut. E o idee elegantă, testată azi doar pe hârtie și în calculator — exact genul de rezultat care merită urmărit în anii următori, nu crezut pe loc ca adevăr stabilit."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare științifică, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: lucrarea are acces liber (CC BY 4.0), dar pagina integrală a lucrării pe science.org nu s-a putut încărca la verificare (acces blocat automat); am lucrat din rezumatul public (abstract) al lucrării, cu acces liber, și din comunicatul de presă al Universității din Hong Kong, redistribuit de ScienceDaily. Niciun paragraf nu e tradus integral dintr-o sursă care ar permite asta.\n\nCe s-a verificat: rezumatul lucrării pe pagina Science Advances (titlul, autorii, afilierea la Universitatea din Hong Kong, licența CC BY 4.0, textul abstractului) și comunicatul ScienceDaily/HKU din 9 decembrie 2026. Ce am adăugat noi: distincția clară între „fenomenul e cunoscut de decenii” și „mecanismul propus aici e o ipoteză nouă, netestată direct pe teren”, și faptul că e un model matematic, nu o măsurătoare — lucru care nu reiese din titlurile scurte care circulă despre „misterul rezolvat”.",
+  "persoane": [
+    "Jun Yang",
+    "Chao Huang"
+  ],
+  "math": null
+}
