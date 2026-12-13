@@ -1,0 +1,129 @@
+{
+  "slug": "mit-senzor-ai-respiratie-somn-detecteaza-antidepresive-aderenta",
+  "title": "MIT: un senzor fără contact, pus în dormitor, ghicește din respirația din somn dacă un pacient a luat sau nu antidepresivul, cu acuratețe de 84-87% pe 62.606 de nopți de la peste 20.000 de oameni",
+  "seoTitle": "AI din somn detectează dacă ai luat antidepresivul",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-13",
+  "source": "MIT News · Nature Biomedical Engineering",
+  "url": "https://doi.org/10.1038/s41551-026-01830-4",
+  "dek": "Jumătate dintre oamenii cu depresie majoră nu mai iau tratamentul exact cum a fost prescris la șase luni de la începerea lui, iar o întrerupere nedetectată poate duce la recădere. Cercetători de la MIT CSAIL au antrenat un model AI care deduce activitatea cerebrală din respirația înregistrată noaptea de un senzor fără contact din dormitor, și din asta ghicește dacă persoana a luat un antidepresiv. Testat pe 62.606 de nopți de somn, de la 20.552 de oameni, din șase seturi de date diferite, modelul distinge corect o noapte cu antidepresiv de una fără în 84% din cazuri, 87% pe date pe care nu le-a văzut la antrenare. Lucrarea a apărut cu acces liber pe 1 decembrie 2026 în Nature Biomedical Engineering; textul de mai jos e tradus integral din MIT News, cu permisiunea lor de republicare.",
+  "mainVerdict": "Probat ce arată studiul: metoda (model care reconstruiește activitatea cerebrală din respirație, apoi detectează medicamentul), acuratețea pe eșantionul testat și faptul că performanța crește cu doza și diferă pe clase de medicament. Contestat: studiul e retrospectiv, pe date deja existente; consumul de medicamente a fost în mare parte auto-raportat de participanți; și un medic neimplicat în cercetare spune direct că instrumentul «nu e pregătit pentru aplicare în lumea reală»",
+  "probat": [
+    {
+      "text": "Lucrarea „Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring” a apărut cu acces liber în Nature Biomedical Engineering pe 1 decembrie 2026, sub licență Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (CC BY-NC-ND) — permite citirea și distribuirea gratuită, dar nu reproducerea ei modificată. Autor principal: Ali Mirzazadeh, doctorand la MIT în inginerie electrică și informatică, afiliat CSAIL. Autoare senior: Dina Katabi, profesoară la MIT (catedra „Thuan (1990) and Nicole Pham”), cercetător principal la CSAIL. Coautori: Kaiwen Zha și Chao Li (doctoranzi CSAIL), Simon Cadavid (The Aerospace Corporation, fost cercetător vizitator CSAIL), Sultan Alzahrani și Manar Alawajy (King Abdulaziz City for Science and Technology, Arabia Saudită), Joshua Korzenik (Mass General Brigham), Kreshnik Hoti (Universitatea din Priștina, Kosovo), Charles Reynolds (Universitatea Pittsburgh), David Mischoulon, John Winkelman și Maurizio Fava (clinicieni la Massachusetts General Hospital, profesori la Harvard Medical School). Finanțare: Panasonic, KACST, Wistron.",
+      "sources": [
+        {
+          "name": "Nature Biomedical Engineering — pagina lucrării, acces liber",
+          "url": "https://doi.org/10.1038/s41551-026-01830-4"
+        },
+        {
+          "name": "MIT News — articolul din 9 decembrie 2026 (tradus integral mai jos)",
+          "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+        }
+      ]
+    },
+    {
+      "text": "Ce s-a făcut: un senzor fără contact din dormitor, care foloseste unde radio pentru a urmări mișcarea cutiei toracice, înregistrează respirația în timpul somnului. Modelul a fost antrenat mai întâi să prezică activitatea cerebrală (măsurată de obicei prin EEG, impractic de pus acasă în fiecare noapte) din respirație; apoi un al doilea component a învățat să detecteze din acel semnal dacă persoana ia un antidepresiv. Odată antrenat, modelul are nevoie doar de respirație.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunile despre metodă",
+          "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+        }
+      ]
+    },
+    {
+      "text": "Ce a ieșit: pe 62.606 nopți de somn, de la 20.552 de persoane, din șase seturi de date, inclusiv circa 1.800 de persoane care luau antidepresive, modelul a distins corect o noapte cu antidepresiv de una fără în circa 84% din cazuri, 87% pe un set de date nevăzut la antrenare. Performanța a fost cea mai bună pentru SSRI (sertralină, fluoxetină, ~90%) și SNRI (venlafaxină, ~95%), mai slabă pentru triciclicele mai vechi și cea mai slabă pentru medicamente atipice precum bupropionul. Semnalul a crescut cu doza și nu a fost păcălit de alte medicamente psihiatrice (benzodiazepine, antipsihotice, anticonvulsivante), de apneea de somn, de greutatea corporală sau de depresia în sine.",
+      "sources": [
+        {
+          "name": "Nature Biomedical Engineering — abstractul lucrării (AUROC 0,84)",
+          "url": "https://doi.org/10.1038/s41551-026-01830-4"
+        },
+        {
+          "name": "MIT News — cifrele de acuratețe pe clase de medicament",
+          "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Studiul e retrospectiv, pe date de somn deja existente, nu un experiment în care cercetătorii au controlat cine a luat sau n-a luat medicamentul. Consumul de antidepresive a fost în mare parte auto-raportat de participanți în seturile de date originale, nu verificat independent prin analize de sânge. Chiar autorul principal spune: «ca să poți susține o relație cauzală, ai nevoie de un studiu prospectiv» — adică unul făcut de la zero, cu control, care încă nu există.",
+      "sources": [
+        {
+          "name": "MIT News — paragraful despre limitele studiului și citatul lui Mirzazadeh",
+          "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+        }
+      ]
+    },
+    {
+      "text": "Un medic neimplicat în cercetare, Roy Perlis (Massachusetts General Hospital), citat chiar în articolul MIT, spune clar: sistemul «nu e pregătit pentru aplicare în lumea reală», deși arată «potențialul metodelor standard de machine learning aplicate pe senzori pasivi». Nu e un instrument de diagnostic, e o cercetare de etapă.",
+      "sources": [
+        {
+          "name": "MIT News — citatul lui Roy Perlis",
+          "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+        }
+      ]
+    },
+    {
+      "text": "Pentru că sistemul deduce o informație medicală sensibilă (ce medicament psihiatric ia o persoană) dintr-un senzor pus în cameră, echipa însăși insistă că folosirea lui are sens doar cu consimțământul explicit al pacientului, ca semnal de sprijin pentru discuția cu medicul — nu ca instrument de supraveghere fără știrea persoanei.",
+      "sources": [
+        {
+          "name": "MIT News — paragraful despre consimțământ și garanții împotriva abuzului",
+          "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Ideea de bază e simplă, chiar dacă execuția nu e: antidepresivele schimbă cum dormim, iar cum dormim se vede în cum respirăm. Partea cu adevărat utilă nu e procentul de acuratețe, e ce rezolvă: astăzi, „aderența la tratament” înseamnă să întrebi pacientul sau să-l pui să bifeze o cutie de pastile, două metode care spun doar că cutia s-a deschis, nu că pastila a fost înghițită. Un senzor care nu cere nimic de la pacient, dar care poate și greși la medicamentele mai rare (bupropion) și nu poate (încă) dovedi cauzalitate, e exact genul de rezultat care merită urmărit în doi-trei ani, nu crezut pe loc."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la cercetarea unei universități, tradusă integral în română, cu link către original.\n\nDe unde vine: MIT News, redacția Institutului de Tehnologie din Massachusetts, articol semnat de Rachel Gordon, publicat pe 9 decembrie 2026. Republicat conform politicii lor oficiale de reproducere (news.mit.edu/terms-of-use), care cere titlul, subtitlul, semnătura autoarei și mențiunea „MIT News” cu link la original în capul textului, plus „Reprinted with permission of MIT News” la final. Lucrarea științifică de dedesubt (Nature Biomedical Engineering) e sub licență CC BY-NC-ND — nu permite derivate ale ei direct, de-aia traducerea e a textului MIT News, nu a lucrării; cifrele tehnice sunt verificate și în abstractul lucrării, cu acces liber.\n\n🔴 Ce trebuie știut: textul e al biroului de presă MIT despre propria cercetare, nu lucrarea tehnică citită integral de noi. Limitele (eșantion auto-raportat, fără cauzalitate dovedită) sunt chiar în textul MIT, nu ascunse.\n\nCe s-a verificat: că lucrarea există în Nature Biomedical Engineering cu titlul citat, autorii, afilierile, licența CC BY-NC-ND și abstractul (AUROC 0,84, 62.606 nopți, 20.013-20.552 participanți — cifra variază ușor între abstract și textul MIT, am păstrat-o pe cea din textul tradus). Ce am adăugat noi: că studiul e retrospectiv și autoraportat, și citatul explicit al unui medic extern care spune că instrumentul nu e pregătit pentru lumea reală — lucruri care sunt în textul MIT, dar nu în titlurile care circulă.",
+  "persoane": [
+    "Ali Mirzazadeh",
+    "Dina Katabi"
+  ],
+  "math": null,
+  "traducere": {
+    "titlu": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+    "publicatie": "MIT News",
+    "autor": "Rachel Gordon, MIT CSAIL",
+    "data": "9 decembrie 2026",
+    "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+    "nota_sus": "Titlul în română: „Un senzor AI poate ghici din aer dacă o persoană își ia antidepresivul”. Subtitlul original: „Un nou model AI poate detecta folosirea antidepresivului dintr-o singură noapte de date despre respirație. Ar putea permite, în viitor, o monitorizare pasivă, de acasă, care să semnaleze o doză ratată înainte ca simptomele să revină.”",
+    "nota_jos": "Reprinted with permission of MIT News (http://news.mit.edu/). Traducerea în limba română aparține redacției Fără Baliverne.",
+    "paragrafe": [
+      "A lua o pastilă în fiecare zi sună simplu. Pentru cineva care trăiește cu depresie, poate fi orice altceva decât simplu. Boala poate seca motivația, poate perturba memoria și poate face rutinele zilnice dificile — inclusiv rutina menită să-l ajute să se recupereze.",
+      "Aproximativ jumătate dintre persoanele cu depresie majoră nu mai iau medicația exact cum le-a fost prescrisă la șase luni de la începerea tratamentului. Unii se luptă cu efectele secundare; alții se simt mai bine și se întreabă dacă tratamentul mai e necesar. Oprirea prematură poate crește riscul de recădere, iar o revenire severă a depresiei poate aduce simptome debilitante și chiar gânduri suicidare. Totuși, recunoașterea unei întreruperi depinde de obicei de pacienți care își amintesc și raportează exact rutina cu care se luptă să rămână consecvenți.",
+      "Acum, cercetători de la Laboratorul de Informatică și Inteligență Artificială al MIT (CSAIL) au dezvoltat un model AI care ar putea ajuta la închiderea acestei breșe. Într-o lucrare cu acces liber, publicată pe 1 decembrie în Nature Biomedical Engineering, aceștia raportează că sistemul lor poate detecta semne ale consumului de antidepresive din respirația din timpul somnului, ceea ce ar putea ajuta clinicienii să observe schimbări în tratament fără să adauge o sarcină suplimentară în ziua pacientului. Respirația e înregistrată de un senzor fără contact, amplasat în dormitor, care folosește semnale radio fără fir pentru a monitoriza respirația în timpul somnului. Pacientul nu trebuie să noteze nimic, să deschidă vreo aplicație sau să-și amintească să facă absolut nimic.",
+      "Noua abordare se bazează pe o observație bine cunoscută: antidepresivele schimbă modul în care dorm oamenii, inclusiv tiparele de activitate cerebrală și momentul în care intră în somnul REM (rapid eye movement), stadiul somnului în care apar visele. Acele schimbări sunt de obicei măsurate cu EEG, care înregistrează activitatea cerebrală prin electrozi pe scalp — impractic de purtat acasă, noapte după noapte. Așa că echipa și-a antrenat modelul să facă ceva mai ambițios: să reconstruiască tiparele de activitate cerebrală doar din respirație.",
+      "În timpul antrenării, modelul a primit înregistrări de respirație și EEG colectate simultan, și a învățat să prezică activitatea cerebrală din respirație. Cercetătorii au antrenat apoi un al doilea component care să folosească ce învățase modelul pentru a detecta consumul de antidepresive. Odată antrenat, modelul nu mai are nevoie decât de respirație, pe care senzorul fără contact o captează urmărind ridicarea și căderea subtilă a pieptului unei persoane, prin unde radio.",
+      "Cercetătorii au pus apoi modelul la test, examinând dacă respirația, de una singură, poate dezvălui schimbări în consumul de antidepresive. În setul de date „la domiciliu” al echipei, în care unii participanți au fost monitorizați în fiecare noapte timp de un an sau mai mult, modelul a urmărit schimbări reale ale tratamentului în timp.",
+      "„Am rulat modelul pe fiecare noapte în parte și am putut vedea un tipar foarte clar”, spune Ali Mirzazadeh, doctorand la MIT în inginerie electrică și informatică, afiliat CSAIL și autor principal al proiectului. „Cineva care începea un antidepresiv trecea de la un scor mic la unul mare. Cineva care se oprea arăta o reducere graduală. Cineva care nu-și lua medicamentul constant creștea și scădea. Pentru un participant cu înregistrări detaliate ale dozelor, au fost suficiente circa patru nopți consecutive de date pentru a detecta fiabil o schimbare de doză.”",
+      "Echipa a testat modelul pe 62.606 de nopți de somn, de la 20.552 de persoane, din șase seturi de date, inclusiv circa 1.800 de persoane care luau antidepresive. Având de ales între două nopți de somn, una cu consum de antidepresiv și una fără, modelul le distinge corect în circa 84% din cazuri. Pe un set de date separat, pe care nu l-a văzut niciodată la antrenare, cifra a crescut la 87%.",
+      "Performanța a fost cea mai bună pentru cele mai prescrise antidepresive. Pentru inhibitorii selectivi ai recaptării serotoninei (SSRI), cum sunt sertralina și fluoxetina, a fost de circa 90%, iar pentru inhibitorii recaptării serotoninei și norepinefrinei (SNRI), cum e venlafaxina, de circa 95%. A fost mai mică pentru antidepresivele triciclice, mai vechi, și cea mai mică pentru medicamentele atipice, cum e bupropionul. Acele medicamente funcționează prin mecanisme diferite și au fost mai rare în date.",
+      "Echipa a mai rulat o serie de verificări pentru a se asigura că modelul detectează specific antidepresivele, nu altceva care tinde să le „acompanieze”. Nu a fost păcălit de alte medicamente psihiatrice, cum sunt benzodiazepinele, antipsihoticele sau anticonvulsivantele, și nici de apneea de somn, de greutatea corporală sau de depresia în sine. Semnalul a crescut și el pe măsură ce dozele au fost mai mari, indicând că modelul captează efectul real al medicamentului asupra corpului, nu doar faptul că există o prescripție.",
+      "Astăzi, monitorizarea aderenței la tratament se reduce în mare parte la a întreba pacienții. Alternativele au, fiecare, dezavantaje. Numărarea pastilelor și evidențele de la farmacie arată că medicamentul a fost ridicat, nu că a fost luat. Flacoanele inteligente de pastile înregistrează doar că un capac a fost deschis. Analizele de sânge și imagistica cerebrală pot confirma prezența unui medicament, dar sunt costisitoare și înseamnă multe vizite la clinică.",
+      "„Chiar acum, întrebi pacientul, sau, în cel mai bun caz, folosești o cutie de pastile care numără de câte ori a fost deschisă”, spune Mirzazadeh. „Astea sunt toate proxy-uri, și fiecare are propriul set de probleme.”",
+      "Atunci, ce putem face, exact, cu această informație? Cercetătorii văd două utilizări pe termen scurt. În îngrijirea clinică, un psihiatru ar putea primi un semnal timpuriu că un pacient și-a oprit posibil medicamentul, declanșând o intervenție înainte de o recădere. În studiile clinice, unde pacienții care se opresc în tăcere din tratament pot face ca un medicament să pară mai puțin eficient decât e, instrumentul ar putea oferi o verificare obiectivă a cine îl ia, de fapt.",
+      "Mirzazadeh mai indică și o posibilitate pe termen mai lung. Găsirea antidepresivului potrivit implică de obicei luni de încercare și eroare, pentru că durează săptămâni până se poate spune dacă un medicament funcționează. O viitoare versiune care ar putea ajuta la evaluarea cât de puternic afectează un medicament o persoană ar putea scurta acest proces. Asta ar necesita studii suplimentare.",
+      "Cercetătorii notează că acest studiu a fost retrospectiv, bazat pe date de somn deja existente, și că consumul de medicamente din acele seturi de date a fost în mare parte auto-raportat.",
+      "„Ca să poți susține o relație cauzală, ai nevoie de un studiu prospectiv”, spune Mirzazadeh.",
+      "Echipa mai insistă că, pentru că sistemul deduce informații medicale sensibile, ar trebui folosit doar cu consimțământul explicit și informat al pacienților, ca un semnal de sprijin pentru o conversație cu medicul sau farmacistul lor, și cu garanții împotriva folosirii abuzive.",
+      "„Somnul oferă o fereastră către cum răspund corpurile noastre la boală și la tratament. Scopul nostru e să transformăm această informație în măsurători utile de sănătate, care pot fi colectate acasă, fără să adauge o sarcină suplimentară în ziua unui pacient”, spune Dina Katabi, profesoară „Thuan (1990) and Nicole Pham” la Departamentul de Inginerie Electrică și Informatică al MIT, cercetător principal la CSAIL și autoare senior a lucrării.",
+      "„Din păcate, deși au existat multe eforturi de a îmbunătăți aderența la antidepresive, acestea au tins să necesite strategii mai costisitoare sau mai intrusive”, spune Roy Perlis, șef adjunct de cercetare în Departamentul de Psihiatrie și director al Centrului pentru Sănătate Cantitativă la Massachusetts General Hospital (MGH), care nu a fost implicat în cercetare. „Acest studiu folosește într-un mod inteligent tehnologia de fitness pentru consumatori, ca să estimeze dacă oamenii își iau antidepresivele. Deși nu e pregătit pentru aplicare în lumea reală, arată promisiunea potențială a metodelor standard de machine learning aplicate pe senzori pasivi, pentru a îmbunătăți sănătatea.”",
+      "„În psihiatrie, de multe ori ne lipsesc informații obiective despre consumul și experiența medicamentoasă a pacienților noștri. Măsurarea nivelurilor din sânge ale medicamentelor psihotrope e invazivă, costisitoare și nu mereu disponibilă”, adaugă Dost Öngür, medic la Mass General Brigham, care de asemenea nu a fost implicat în lucrare. „Noua publicație a lui Mirzazadeh și colegilor abordează această provocare folosind o tehnologie neinvazivă și facil de implementat, care oferă un biomarker puternic al efectelor medicamentoase. Deschide oportunități pentru cercetări viitoare privind urmărirea aderenței și efectelor medicamentelor și, în cele din urmă, pentru folosirea de rutină în psihiatria clinică.”",
+      "Mirzazadeh și Katabi au scris lucrarea alături de doi colegi de la MIT CSAIL: doctoranzii Kaiwen Zha (SM '22) și Chao Li (SM '24). Coautorii lor sunt Simon Cadavid, inginer la The Aerospace Corp. și fost cercetător vizitator la CSAIL; Sultan Alzahrani și Manar Alawajy, oameni de știință la King Abdulaziz City Science and Technology (KACST) din Arabia Saudită; Joshua Korzenik, medic la Mass General Brigham; Kreshnik Hoti, medic la Universitatea din Priștina, Kosovo; Charles Reynolds, medic la Universitatea Pittsburgh; și David Mischoulon, John Winkelman și Maurizio Fava, clinicieni la MGH și profesori la Harvard Medical School.",
+      "Lucrarea a fost susținută de Panasonic, KACST și Wistron."
+    ]
+  },
+  "poza": {
+    "img_html": "<img src=\"../img/articole/mit-senzor-ai-respiratie-somn-detecteaza-antidepresive-aderenta.jpg\" alt=\"MIT Stata Center\" loading=\"eager\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1\">",
+    "figcaption_html": "<figcaption class=\"foto-credit\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/></svg><span class=\"txt\"><span class=\"lead\"><b>Foto ilustrativă</b> — MIT Stata Center. Nu este o imagine de la evenimentul relatat.</span><span class=\"attrib\">„<a href=\"https://commons.wikimedia.org/wiki/File:MIT_Stata_Center_in_Snow_20220107.png\" rel=\"nofollow noopener\" target=\"_blank\">MIT Stata Center in Snow 20220107</a>\" de Peacearth, via Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" rel=\"license nofollow noopener\" target=\"_blank\">CC BY-SA 4.0</a> · decupată</span></span></figcaption>",
+    "fisier": "img/articole/mit-senzor-ai-respiratie-somn-detecteaza-antidepresive-aderenta.jpg",
+    "licenta": "CC BY-SA 4.0",
+    "autor": "Peacearth"
+  }
+}
