@@ -1,0 +1,103 @@
+{
+  "slug": "harvard-tum-tirzepatide-mounjaro-infectii-infarct-avc-bmj",
+  "title": "Tirzepatide (Mounjaro), medicamentul din familia Ozempic folosit și pentru diabet, a redus cu o treime riscul de infarct, AVC sau deces și cu peste jumătate riscul de deces prin infecție, într-un studiu Harvard/TUM pe aproape 53.000 de pacienți cu diabet tip 2 și boală cardiovasculară deja existentă",
+  "seoTitle": "Tirzepatide (Mounjaro): 36% mai puține infecții grave",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-14",
+  "source": "The BMJ · Harvard Medical School / Technical University of Munich",
+  "url": "https://doi.org/10.1136/bmj-2026-100011",
+  "dek": "Tirzepatide (vândut ca Mounjaro pentru diabet) face parte din aceeași familie de medicamente ca Ozempic și Wegovy. O echipă de la Harvard Medical School și Spitalul Brigham and Women's, cu un coautor de la Universitatea Tehnică din München, a comparat, pe date din două baze de asigurări americane, aproape 53.000 de pacienți cu diabet de tip 2 și boală cardiovasculară deja existentă, care au început fie tirzepatide, fie sitagliptin (un medicament mai vechi, considerat neutru pentru inimă, folosit ca termen de comparație). După un an, riscul de infarct, AVC sau deces a fost 2,9% la cei cu tirzepatide față de 4,4% la cei cu sitagliptin — o reducere relativă de 32%. Pacienții cu tirzepatide au avut și cu 36% mai puține spitalizări pentru infecții și cu 60% mai puține decese prin infecție. Publicat în The BMJ pe 5 august 2026, cu acces liber (CC BY).",
+  "mainVerdict": "Probat ce arată studiul, cu cifrele lui: pe aproape 53.000 de pacienți cu diabet tip 2 și boală cardiovasculară, tirzepatide a scăzut riscul de infarct/AVC/deces cu 32% și riscul de deces prin infecție cu 60%, față de sitagliptin, în primul an. Contestat: e un studiu observațional pe date de asigurări, nu un trial clinic randomizat, pe o populație anume (peste 40 de ani, cu boală cardiovasculară deja prezentă), iar mecanismul din spatele scăderii infecțiilor nu e cunoscut — autorii spun doar că „sugerează” alte mecanisme biologice",
+  "probat": [
+    {
+      "text": "Lucrarea „Tirzepatide and the risk of atherosclerotic cardiovascular events: population based cohort study” a apărut în The BMJ pe 5 august 2026, cu acces liber (Creative Commons BY). Autori: Nils Krüger (Spitalul Brigham and Women's și Harvard Medical School, cu afiliere secundară la Deutsches Herzzentrum München / Universitatea Tehnică din München), Sebastian Schneeweiß și Shirley V. Wang (ambii Brigham and Women's / Harvard Medical School). Studiul a fost înregistrat în prealabil pe ClinicalTrials.gov (NCT07203677), cu metoda stabilită înainte de a vedea rezultatele — ca să nu fie ajustată metoda după cum ies cifrele.",
+      "sources": [
+        {
+          "name": "The BMJ — lucrarea, cu acces liber (CC BY)",
+          "url": "https://doi.org/10.1136/bmj-2026-100011"
+        },
+        {
+          "name": "OpenAlex — fișa lucrării, cu rezumatul complet și afilierile",
+          "url": "https://openalex.org/works/W7172525916"
+        }
+      ]
+    },
+    {
+      "text": "Ce s-a comparat: 52.971 de pacienți americani, cu vârsta de cel puțin 40 de ani, cu diabet de tip 2 și boală cardiovasculară aterosclerotică deja diagnosticată, din două baze naționale de date de asigurări (mai 2022 – mai 2025). Dintre ei, 35.353 au început tratament cu tirzepatide (vândut ca Mounjaro, din aceeași clasă de medicamente — agoniști GLP-1/GIP — ca Ozempic și Wegovy), iar 17.618 au început sitagliptin, un medicament mai vechi pentru diabet, considerat „neutru” pentru inimă, folosit aici ca termen de comparație, nu ca placebo propriu-zis. Grupurile au fost echilibrate statistic (prin ponderare după scorul de propensitate) pe caracteristicile de bază.",
+      "sources": [
+        {
+          "name": "The BMJ — secțiunile Design și Participants din lucrare",
+          "url": "https://doi.org/10.1136/bmj-2026-100011"
+        }
+      ]
+    },
+    {
+      "text": "Rezultatul principal, la un an: riscul combinat de infarct miocardic, AVC sau deces din orice cauză (indicatorul numit MACE) a fost 2,9% la grupul cu tirzepatide față de 4,4% la grupul cu sitagliptin — o diferență de risc de 1,4 puncte procentuale, adică un raport de risc (hazard ratio) de 0,68, cu interval de încredere de 95% între 0,58 și 0,80. Separat pe componente: riscul de infarct a scăzut cu 33% (hazard ratio 0,67), iar riscul de AVC ischemic nu s-a schimbat vizibil (hazard ratio 0,91, interval care include 1, deci fără diferență sigură statistic).",
+      "sources": [
+        {
+          "name": "The BMJ — secțiunea Results, rezultatul principal (MACE)",
+          "url": "https://doi.org/10.1136/bmj-2026-100011"
+        }
+      ]
+    },
+    {
+      "text": "Rezultatul „surprinzător”, în cuvintele primului autor: spitalizările pentru infecții grave au fost cu 36% mai puține la grupul cu tirzepatide (hazard ratio 0,64), decesele cauzate de infecții cu 60% mai puține (hazard ratio 0,40) și decesele din orice cauză cu 45% mai puține (hazard ratio 0,55). Ca verificare metodologică, autorii au testat și două „rezultate de control negativ” — radiculopatie lombară și hernie abdominală, afecțiuni care n-ar trebui să aibă legătură cu tratamentul — și n-au găsit nicio diferență între grupuri la acestea, semn că diferența nu vine dintr-o eroare sistematică ascunsă în metodă.",
+      "sources": [
+        {
+          "name": "The BMJ — secțiunea Results, rezultatele de siguranță și controalele negative",
+          "url": "https://doi.org/10.1136/bmj-2026-100011"
+        },
+        {
+          "name": "ScienceDaily — citatul lui Nils Krüger despre rezultatul pe infecții",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Nu e un trial clinic randomizat, ci un studiu observațional pe date administrative de asigurări — pacienții și medicii lor au ales ce tratament încep, nu a fost tras la sorți. Autorii au folosit o metodă (ponderare după scorul de propensitate) verificată anterior să dea rezultate apropiate de trialurile randomizate pe alte medicamente, dar o diferență între grupuri, oricât de bine echilibrată statistic, nu e aceeași garanție ca randomizarea reală. Populația e și ea îngustă: doar oameni de peste 40 de ani, cu diabet de tip 2 ȘI boală cardiovasculară deja diagnosticată — nu spune nimic direct despre cineva tânăr și sănătos care ia tirzepatide doar ca să slăbească.",
+      "sources": [
+        {
+          "name": "The BMJ — secțiunile Design și Participants",
+          "url": "https://doi.org/10.1136/bmj-2026-100011"
+        }
+      ]
+    },
+    {
+      "text": "Mecanismul din spatele scăderii infecțiilor nu e cunoscut. Autorii scriu explicit, în concluzie, că reducerile legate de infecții „sugerează” că ar putea fi implicate mecanisme biologice mai largi, nu doar efectul asupra inimii — adică presupun, nu demonstrează, de ce se întâmplă asta. O explicație propusă de autori (nedovedită aici): excesul de grăsime corporală întreține o inflamație cronică ce poate slăbi apărarea imună, iar scăderea în greutate ar putea ameliora acest efect. Nu s-a măsurat dacă beneficiul ar apărea și fără scădere în greutate.",
+      "sources": [
+        {
+          "name": "The BMJ — secțiunea Conclusions",
+          "url": "https://doi.org/10.1136/bmj-2026-100011"
+        },
+        {
+          "name": "ScienceDaily — explicația propusă de Nils Krüger",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
+        }
+      ]
+    },
+    {
+      "text": "Urmărirea a durat doar un an, nu se știe ce se întâmplă pe termen lung. Iar comparația e cu sitagliptin, nu cu niciun tratament — nu răspunde la întrebarea cât de mult din beneficiu vine din scăderea zahărului din sânge față de efectele specifice ale tirzepatide.",
+      "sources": [
+        {
+          "name": "The BMJ — secțiunea Design (perioada de urmărire, până la un an)",
+          "url": "https://doi.org/10.1136/bmj-2026-100011"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Cifra care rămâne e NNT — „numărul necesar de tratat” — pe care autorii îl dau chiar ei: 70 de pacienți trebuie tratați cu tirzepatide în loc de sitagliptin, timp de un an, ca să fie evitat un eveniment cardiovascular major; pentru infecții fatale, 200. Sunt cifre mari, nu mici — arată că beneficiul e real, dar departe de „toată lumea care îl ia scapă de un infarct”. Vestea bună pentru un medicament deja folosit de milioane de oameni pentru diabet și obezitate e exact genul de rezultat care merită verificat cu un trial randomizat adevărat, nu doar crezut pe cuvânt dintr-un titlu care spune „60% mai puține morți”."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la lucrarea științifică, cu link către original (DOI).\n\nDe ce e REZUMAT, nu traducere integrală: deși lucrarea are acces liber (CC BY), e un studiu tehnic de epidemiologie, cu metodologie statistică (ponderare după scorul de propensitate, rapoarte de risc, intervale de încredere); am tradus și explicat rezultatele și limitele, nu am tradus cuvânt cu cuvânt textul tehnic.\n\nCe s-a verificat: pagina lucrării pe doi.org și fișa de pe OpenAlex (titlul, autorii, afilierile, data de 5 august 2026, licența CC BY, rezumatul complet cu toate cifrele citate aici — numărul de participanți, rapoartele de risc, intervalele de încredere, NNT). Citatele lui Nils Krüger vin dintr-un articol ScienceDaily despre studiu, folosite doar ca citat, nu ca sursă pentru cifre.\n\n🔴 Ce trebuie știut: e un studiu observațional, nu un trial randomizat — autorii înșiși scriu că metoda a fost „benchmark-uită” pe trialuri randomizate ca să se apropie de acuratețea lor, dar nu e același lucru. Populația studiată e îngustă (peste 40 de ani, cu diabet tip 2 și boală cardiovasculară deja existentă), iar mecanismul din spatele scăderii infecțiilor rămâne, în cuvintele autorilor, o ipoteză.",
+  "persoane": [
+    "Nils Krüger",
+    "Sebastian Schneeweiß",
+    "Shirley V. Wang"
+  ],
+  "math": null
+}
