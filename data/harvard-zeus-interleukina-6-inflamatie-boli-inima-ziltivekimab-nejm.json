@@ -1,0 +1,80 @@
+{
+  "slug": "harvard-zeus-interleukina-6-inflamatie-boli-inima-ziltivekimab-nejm",
+  "title": "Un medicament care blochează interleukina-6, testat pe 6.376 de bolnavi de inimă și rinichi: inflamația a scăzut cu peste 70%, dar infarctul, AVC-ul și moartea cardiovasculară au rămas la fel ca la placebo. Cercetătorul de la Harvard care a lansat ipoteza inflamației explică de ce nu renunță la ea",
+  "seoTitle": "E adevărat că inflamația nu cauzează bolile de inimă?",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-15",
+  "source": "New England Journal of Medicine · Harvard Gazette",
+  "url": "https://doi.org/10.1056/NEJMoa2612126",
+  "dek": "De ani de zile circulă ideea, uneori ca argument „inflamația, nu colesterolul, dă bolile de inimă”, alteori ca argument invers, „ipoteza inflamației a picat”. Studiul ZEUS, publicat pe 7 noiembrie 2026 în New England Journal of Medicine, a testat exact asta pe teren: a dat la 3.184 de bolnavi cu ateroscleroză și boală cronică de rinichi un anticorp, ziltivekimab, care blochează interleukina-6, o moleculă-cheie a inflamației, și a comparat cu placebo la alți 3.192. Rezultatul, după 33 de luni: inflamația a scăzut cu 64-76%, dar infarctul, AVC-ul și moartea cardiovasculară au apărut la fel de des în ambele grupuri — 17,6% față de 17,7%. Paul Ridker, de la Harvard Medical School, cel care a lansat ipoteza inflamației acum două decenii, a explicat pentru Harvard Gazette de ce consideră rezultatul „o dezamăgire”, nu o infirmare.",
+  "mainVerdict": "Probat: la acest grup de bolnavi (ateroscleroză avansată plus boală cronică de rinichi), blocarea interleukinei-6 cu ziltivekimab a scăzut inflamația, dar NU a redus infarctul, AVC-ul sau moartea cardiovasculară, față de placebo. Contestat: că acest rezultat ar răsturna ipoteza „inflamația dă boli de inimă” în general — alte trialuri cu altă moleculă (interleukina-1), la alți bolnavi, au arătat scăderi reale ale evenimentelor cardiovasculare, iar explicația cea mai probabilă pentru ZEUS e că boala era deja prea avansată ca să mai poată fi oprită la acel stadiu",
+  "probat": [
+    {
+      "text": "Lucrarea „Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease” a apărut în New England Journal of Medicine pe 7 noiembrie 2026. Trialul ZEUS (NCT05021835), multinațional, dublu-orb, randomizat, cu placebo, a inclus 6.376 de adulți cu ateroscleroză documentată, boală cronică de rinichi și inflamație cardiovasculară (proteină C-reactivă de înaltă sensibilitate ≥2 mg/l). Vârsta medie: 69,4 ani; 27,5% femei. 3.184 au primit ziltivekimab (15 mg, o injecție pe lună), 3.192 placebo. Autor principal: Paul M. Ridker, profesor la Harvard Medical School (catedra „Eugene Braunwald”) și cardiolog la Brigham and Women's Hospital; peste 30 de coautori, din SUA, Europa, Asia și Africa de Sud. Finanțare: Novo Nordisk (Danemarca), compania care a dezvoltat ziltivekimab — fapt declarat în articol.",
+      "sources": [
+        {
+          "name": "New England Journal of Medicine — lucrarea ZEUS",
+          "url": "https://doi.org/10.1056/NEJMoa2612126"
+        }
+      ]
+    },
+    {
+      "text": "Ce a scăzut și ce nu: la 24 de luni, ziltivekimab a scăzut cu 76 de puncte procentuale interleukina-6 liberă și cu 64 de puncte procentuale proteina C-reactivă, față de placebo — adică a făcut exact ce trebuia să facă asupra inflamației. Dar evenimentul principal urmărit (moarte cardiovasculară, infarct non-fatal sau AVC non-fatal) a apărut la 561 de pacienți (17,6%) din grupul cu medicament și la 565 (17,7%) din grupul placebo, pe o urmărire medie de 33 de luni — risc relativ 0,99 (interval de încredere 95%: 0,88-1,11; p=0,84). Diferența e statistic nulă.",
+      "sources": [
+        {
+          "name": "New England Journal of Medicine — rezultatele din rezumat",
+          "url": "https://doi.org/10.1056/NEJMoa2612126"
+        }
+      ]
+    },
+    {
+      "text": "Paul Ridker, pentru Harvard Gazette: ipoteza inflamației nu se bazează doar pe ZEUS. În 2017, trialul său CANTOS a arătat că un alt medicament, canakinumab (blochează interleukina-1), a redus infarcturile și AVC-urile la bolnavi cu ateroscleroză stabilă. Două trialuri separate cu colchicina, un antiinflamator ieftin și vechi, au dat rezultate pozitive. O trecere în revistă din NEJM despre genetica bolilor de inimă leagă multe dintre variantele genetice asociate cu ateroscleroza de căi ale inflamației. Explicația lui Ridker pentru ZEUS: pacienții, care aveau și boală cronică de rinichi avansată, erau probabil într-un stadiu prea înaintat ca intervenția să mai poată schimba cursul bolii — la fel cum statinele funcționează slab la boala renală severă.",
+      "sources": [
+        {
+          "name": "Harvard Gazette — „So inflammation doesn't cause heart disease? Not so fast.” (10 decembrie 2026)",
+          "url": "https://news.harvard.edu/gazette/story/2026/12/so-inflammation-doesnt-cause-heart-disease-not-so-fast/"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 ZEUS e un rezultat neutru, nu o infirmare a ipotezei inflamației, dar nici dovada că ipoteza se confirmă aici. Diferența contează: „n-a funcționat la ACEȘTI bolnavi, cu ACEST medicament” nu e totuna cu „inflamația n-are legătură cu bolile de inimă” și nici cu „blocarea interleukinei-6 nu va funcționa niciodată, la nimeni”. Cine citește titlul fără restul articolului poate trage oricare dintre cele două concluzii greșite.",
+      "sources": [
+        {
+          "name": "New England Journal of Medicine — concluziile lucrării",
+          "url": "https://doi.org/10.1056/NEJMoa2612126"
+        }
+      ]
+    },
+    {
+      "text": "Trialul a fost finanțat integral de Novo Nordisk, compania care deține ziltivekimab — nu e un motiv să respingi rezultatul (un rezultat negativ nu avantajează compania), dar explică de ce există și un trial separat, ARTEMIS, tot cu ziltivekimab, în desfășurare, la pacienți testați mai devreme în boală, imediat după un infarct recent; rezultatele sunt așteptate anul viitor, spune Ridker. Deocamdată nu există.",
+      "sources": [
+        {
+          "name": "Harvard Gazette — secțiunea despre ARTEMIS",
+          "url": "https://news.harvard.edu/gazette/story/2026/12/so-inflammation-doesnt-cause-heart-disease-not-so-fast/"
+        }
+      ]
+    },
+    {
+      "text": "Blocarea inflamației nu a fost gratuită: evenimente adverse grave au apărut la 54,6% dintre pacienții cu ziltivekimab și 54,8% dintre cei cu placebo (similar), dar infecții grave au apărut mai des la cei cu medicament — 20,4% față de 17,9%. E prețul așteptat al suprimării unei părți din sistemul imunitar, spune chiar Ridker, și motivul pentru care următorul pas caută forme mai țintite (inhibitori direcți ai inflamazomului NLRP3, sub formă de pastile), nu doar „mai mult din aceeași moleculă”.",
+      "sources": [
+        {
+          "name": "New England Journal of Medicine — evenimentele adverse",
+          "url": "https://doi.org/10.1056/NEJMoa2612126"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "E genul de rezultat pe care titlurile de presă nu știu cum să-l prindă: nici „medicamentul miracol”, nici „s-a dovedit că era o minciună”. Un cercetător care și-a dedicat douăzeci de ani unei idei anunță public, în propria universitate, că cel mai mare test al ideii lui a ieșit nul — și explică de ce crede în continuare în ea, cu alte trei trialuri pozitive la bază și unul în desfășurare. Asta înseamnă să urmezi dovada, nu să ții cu o tabără. Cine caută azi „inflamația cauzează boli de inimă: mit sau adevăr” nu va primi un răspuns simplu, pentru că nu există unul — depinde la ce pacienți, la ce stadiu al bolii, cu ce moleculă."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la lucrarea științifică publicată în New England Journal of Medicine, cu link către original; contextul și citatele vin dintr-un interviu publicat de Harvard Gazette, care NU permite traducerea integrală — am rezumat.\n\nCe s-a verificat: că trialul ZEUS există, cu numărul NCT05021835, cu cifrele de mai sus (6.376 de pacienți, scăderea biomarkerilor, riscul relativ 0,99, evenimentele adverse) — direct din rezumatul lucrării, nu din comunicat. Că Paul Ridker e autorul lucrării și, separat, al trialului CANTOS din 2017, citat ca precedent pozitiv.\n\n🔴 Ce lipsește: textul integral al lucrării e cu abonament; am citit rezumatul (disponibil liber) și interviul din Harvard Gazette. Nu știm încă rezultatul trialului ARTEMIS, care ar putea schimba concluzia — Ridker însuși spune asta.\n\nDe ce nu decretăm nimic: afirmația „inflamația cauzează bolile de inimă” nu e nici probată, nici infirmată de un singur trial, la o singură populație de bolnavi. Ce se poate spune cu certitudine e doar ce arată ZEUS: la bolnavii cu ateroscleroză ȘI boală renală cronică avansată, blocarea interleukinei-6 cu acest medicament nu a scăzut infarctul, AVC-ul sau moartea cardiovasculară, deși a scăzut inflamația.",
+  "persoane": [
+    "Paul Ridker"
+  ],
+  "math": null
+}
