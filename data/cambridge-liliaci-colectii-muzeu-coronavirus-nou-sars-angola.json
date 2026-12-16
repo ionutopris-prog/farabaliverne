@@ -1,0 +1,89 @@
+{
+  "slug": "cambridge-liliaci-colectii-muzeu-coronavirus-nou-sars-angola",
+  "title": "Cambridge: un model de învățare automată a arătat ce liliac congelat, din care colecție de muzeu, merită testat pentru coronavirus — și a scos la iveală 16 virusuri noi, printre care unul înrudit cu SARS-CoV-2, la un liliac prins în Angola în 2019",
+  "seoTitle": "Coronavirus nou la lilieci, găsit în muzeu: ce înseamnă",
+  "category": "Minți luminate",
+  "tara": "Marea Britanie",
+  "date": "2026-12-16",
+  "source": "Nature Communications · Universitatea Cambridge",
+  "url": "https://doi.org/10.1038/s41467-026-78789-y",
+  "dek": "O echipă condusă de Maya M. Juman, de la Universitatea Cambridge, împreună cu colegi de la Field Museum din Chicago, Cary Institute, Yale, Universitatea din Oklahoma și universități din Congo, Angola și Portugalia, a folosit modele de învățare automată ca să ghicească ce specii de lilieci sunt probabil gazde de coronavirusuri sau paramixovirusuri — și apoi a testat exact acele specii în țesuturi păstrate la congelator în colecții de istorie naturală, nu pe teren. Din 1.330 de țesuturi (102 specii de lilieci, 10 țări din Africa, Asia și America de Sud, colectate între 1986 și 2023) au ieșit 16 secvențe de coronavirus; opt dintre ele, necunoscute până acum. Una, dintr-un liliac Rhinolophus denti prins în Angola în iunie 2019, se grupează genetic alături de SARS-CoV și SARS-CoV-2. Lucrarea a apărut în Nature Communications pe 4 decembrie 2026, cu acces liber.",
+  "mainVerdict": "Probat ce descrie lucrarea: căutarea ghidată de model, numărul de țesuturi testate, cele 16 secvențe de coronavirus găsite și gruparea genetică a uneia dintre ele alături de SARS-CoV-2. Contestat: nu e un focar nou și nu s-a transmis la niciun om — e supraveghere într-o colecție de muzeu, pe țesuturi vechi de până la trei ani; modelul care a ales ce specii să testeze pentru coronavirus n-a trecut pragul de semnificație statistică (p=0,39), iar clasificarea „înrudit cu SARS” se bazează pe o singură genă, nu pe genomul complet",
+  "probat": [
+    {
+      "text": "Lucrarea „Model-guided discovery of bat coronaviruses and paramyxoviruses in contemporary natural history collections” a apărut în Nature Communications pe 4 decembrie 2026, cu acces liber (Creative Commons Attribution 4.0 — CC BY). Autoare corespondentă: Maya M. Juman, Departamentul de Medicină Veterinară, Universitatea Cambridge. Coautori: Molly M. McDonough (Chicago State University și Field Museum din Chicago), Adam W. Ferguson (Field Museum), Barbara A. Han (Cary Institute of Ecosystem Studies), Frank Bapeamoni Andemwana (Universitatea din Kisangani, R.D. Congo), Bertin Murhabale Cisirika și Charles Kahindo (Universitatea Oficială din Bukavu, R.D. Congo), Luis M. P. Ceríaco (Universitatea din Porto, Portugalia), Steven M. Goodman și Bruce D. Patterson (Field Museum), Gregory F. Albery (Universitatea Yale), Colin J. Carlson (Universitatea Yale) și Daniel J. Becker (Universitatea din Oklahoma). Finanțare: o bursă Verena (NSF), o bursă Gates Cambridge, un grant NSF CAREER, premii ale Societății Americane de Mamalogie și ale Field Museum, Centrul Cambridge pentru Descoperire bazată pe Date (finanțat de Schmidt Futures), un grant al National Geographic Society pentru expediția din Angola și Fondul de Acces Liber al Bibliotecilor Universității din Oklahoma. Autorii declară că nu au conflicte de interese.",
+      "sources": [
+        {
+          "name": "Nature Communications — lucrarea, cu acces liber",
+          "url": "https://doi.org/10.1038/s41467-026-78789-y"
+        }
+      ]
+    },
+    {
+      "text": "Metoda: echipa a antrenat modele separate de învățare automată care estimează, pe baza trăsăturilor speciei (zona geografică, mărimea corpului, cât de des apare specia în literatura științifică etc.), ce specii de lilieci sunt probabil gazde de coronavirus sau de paramixovirus, chiar dacă n-au fost testate încă. Pentru coronavirus au pornit de la un model publicat anterior (Becker și colab. 2022), care estimase 412 specii de lilieci drept candidate. Pentru paramixovirus au construit un model nou (arbori de regresie amplificați — „boosted regression trees”), cu o acuratețe de clasificare de 92%. Apoi au căutat, în colecțiile de țesuturi congelate ale Field Museum din Chicago, exemplare EXACT din acele specii prezise — în loc să testeze la întâmplare sau să organizeze o expediție nouă pe teren.",
+      "sources": [
+        {
+          "name": "Nature Communications — secțiunea Methods și Results",
+          "url": "https://doi.org/10.1038/s41467-026-78789-y"
+        }
+      ]
+    },
+    {
+      "text": "Cifrele screeningului: pentru coronavirus au testat 1.330 de țesuturi (sânge, ficat, colon, mușchi etc.) de la 102 specii de lilieci din 56 de genuri și nouă familii, colectate în zece țări din Africa, Asia și America de Sud, între 1986 și 2023, în cel puțin 38 de expediții. Au ieșit pozitive 16 secvențe de coronavirus; opt dintre cele 16 (50%) au sub 90% similaritate cu orice secvență cunoscută din bazele de date internaționale, deci sunt coronavirusuri necaracterizate până acum. Pentru paramixovirus au testat separat 491 de țesuturi și au găsit trei secvențe noi.",
+      "sources": [
+        {
+          "name": "Nature Communications — rezultatele screeningului, cu numărul exact de probe pe țesut și pe metodă de conservare",
+          "url": "https://doi.org/10.1038/s41467-026-78789-y"
+        }
+      ]
+    },
+    {
+      "text": "Virusul care a atras atenția: o secvență de betacoronavirus dintr-un liliac Rhinolophus denti, prins în provincia Bié din Angola în iunie 2019, lângă o zonă agro-pastorală aproape de comunități umane, se grupează filogenetic alături de sarbecovirusuri — grupul din care fac parte SARS-CoV și SARS-CoV-2. Din același sit și de la același R. denti a ieșit pozitiv și un orthoparamixovirus, înrudit genetic cu genul Jeilongvirus, aceeași subfamilie din care fac parte henipavirusurile Hendra și Nipah (cunoscute ca zoonotice, adică transmisibile la om), dar virusul găsit aici NU e el însuși un henipavirus cunoscut ca zoonotic.",
+      "sources": [
+        {
+          "name": "Nature Communications — secțiunea Discussion, paragraful despre specimenul din Angola",
+          "url": "https://doi.org/10.1038/s41467-026-78789-y"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Nu e un focar nou și nu există niciun caz uman. Toate cele 16 secvențe de coronavirus vin din țesuturi congelate, colectate în patru expediții între 2019 și 2023 și păstrate de atunci în colecția Field Museum — nu dintr-un eveniment recent sau dintr-o epidemie în desfășurare. Lucrarea nu raportează nicio transmitere la om, nicio persoană bolnavă și niciun caz de „spillover” (trecere de la animal la om) documentat pentru paramixovirusuri în Africa subsahariană; autorii menționează doar dovezi serologice indirecte, dintr-un studiu anterior din Camerun, care SUGEREAZĂ o posibilă expunere umană la henipavirusuri, nu o confirmă.",
+      "sources": [
+        {
+          "name": "Nature Communications — secțiunea Discussion",
+          "url": "https://doi.org/10.1038/s41467-026-78789-y"
+        }
+      ]
+    },
+    {
+      "text": "🔴 Modelul care a ales ce specii să testeze pentru coronavirus n-a trecut testul statistic. Autorii raportează explicit că legătura dintre scorul de probabilitate prezis de model și rezultatul real pozitiv a fost doar „slab mai probabilă” (β = 3,40) și NESEMNIFICATIVĂ statistic (p = 0,39). Ei înșiși scriu că studiul „nu a fost conceput ca test al performanței modelului”, ci ca o demonstrație de concept, și că eșantioanele de specii „probabile” față de „improbabile” au fost dezechilibrate numeric — adică nu se poate spune încă, din aceste date, dacă modelul chiar funcționează mai bine decât o alegere la întâmplare a speciilor de testat.",
+      "sources": [
+        {
+          "name": "Nature Communications — secțiunea Discussion, paragraful despre modelul GLM",
+          "url": "https://doi.org/10.1038/s41467-026-78789-y"
+        }
+      ]
+    },
+    {
+      "text": "Clasificarea „înrudit cu SARS” se bazează pe o singură genă (RdRp), nu pe genomul complet al virusului. Autorii spun clar că „secvențierea genomică completă a acestor probe pozitive la PCR din muzeu va lămuri mai departe înrudirea lor filogenetică cu agenți patogeni îngrijorători” — cu alte cuvinte, cât de aproape e cu adevărat de SARS-CoV-2 nu se știe încă din acest studiu. În plus, marea majoritate a celor 1.330 de țesuturi testate au ieșit negative, iar autorii atribuie asta parțial ARN-ului degradat în probe păstrate decenii pentru alte scopuri de cercetare, nu neapărat absenței reale a virusurilor — deci metoda probabil SUBESTIMEAZĂ prevalența reală, comparativ cu un test pe teren, pe animale proaspăt prinse.",
+      "sources": [
+        {
+          "name": "Nature Communications — secțiunea Discussion, paragrafele despre limitele metodei",
+          "url": "https://doi.org/10.1038/s41467-026-78789-y"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Titlul ușor de scris din povestea asta e „cercetătorii găsesc coronavirus nou, rudă cu SARS, la lilieci din Africa” — și ar fi, din punct de vedere tehnic, adevărat. Dar lucrarea descrie altceva, mai puțin alarmant și mai interesant: că poți face supraveghere virală fără să mai prinzi niciun liliac, scotocind prin congelatoarele unui muzeu cu ajutorul unui algoritm care-ți spune ce sertar să deschizi mai întâi. Specimenul din Angola are șapte ani vechime, n-a îmbolnăvit pe nimeni, iar modelul care l-a „ghicit” încă n-a demonstrat statistic că ghicește mai bine decât zarurile. Ce rămâne solid, dincolo de titlu: colecțiile de istorie naturală, scrise de mult ca „muzee prăfuite”, sunt un depozit de date biologice pe care nimeni nu-l folosise așa până acum."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la lucrarea științifică, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: lucrarea e cu acces liber (CC BY 4.0), ceea ce ar permite traducerea integrală, dar e un articol tehnic de genomică virală și ecologie a bolilor, de peste zece pagini, cu modele statistice și filogenie — am tradus și explicat rezumatul, rezultatele și discuția, nu tot textul, cum s-a procedat și la articolul despre cutremurele din Gorj.\n\nCe s-a verificat: pagina lucrării pe Nature Communications (titlul exact, cei 13 autori și afilierile lor, data de 4 decembrie 2026, licența CC BY 4.0, finanțarea), secțiunile Abstract, Results și Discussion, inclusiv cifrele exacte de eșantionare și rezultatul testului statistic al modelului (p = 0,39).\n\n🔴 Ce am adăugat noi, ca atenționare: că „înrudit cu SARS” e pe bază de o singură genă, nu genom complet; că testul statistic al modelului n-a ieșit semnificativ; și că nu există niciun caz uman sau focar — lucruri care sunt explicit în textul lucrării, dar care lipsesc aproape sigur din orice titlu scurt care va circula pe tema asta.",
+  "persoane": [
+    "Maya M. Juman"
+  ],
+  "math": null
+}
