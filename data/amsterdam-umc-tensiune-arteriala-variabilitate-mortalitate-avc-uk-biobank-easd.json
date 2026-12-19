@@ -1,0 +1,71 @@
+{
+  "slug": "amsterdam-umc-tensiune-arteriala-variabilitate-mortalitate-avc-uk-biobank-easd",
+  "title": "Nu doar cât de mare e tensiunea, ci cât de mult sare de la o vizită medicală la alta: la 57.611 oameni din UK Biobank, urmăriți 5 ani, variația tensiunii s-a legat de un risc mai mare de deces și de accident vascular cerebral, independent de valoarea medie a tensiunii",
+  "seoTitle": "E adevărat că tensiunea care variază mult e un risc?",
+  "category": "Minți luminate",
+  "tara": "Olanda/Marea Britanie",
+  "date": "2026-12-19",
+  "source": "Congresul EASD 2026 (Milano) · Amsterdam University Medical Center",
+  "url": "https://www.eurekalert.org/news-releases/1145494",
+  "dek": "Se știe de mult că o tensiune arterială mare, constant, e un risc. O echipă condusă de Fariba Ahmadizar, de la Amsterdam University Medical Center, a pus o întrebare diferită: contează și CÂT de mult sare tensiunea de la o vizită la alta, chiar dacă media rămâne normală? Pe 57.611 participanți din UK Biobank, cu cel puțin două măsurători de tensiune, urmăriți 5,1 ani în medie, răspunsul a fost da: fiecare creștere cu o abatere standard a variației tensiunii sistolice s-a legat de un risc cu 11% mai mare de deces, iar variația celei diastolice, de un risc cu 12% mai mare de accident vascular cerebral — legături care au rămas după ce cercetătorii au scos din calcul tensiunea medie și nivelul glicemiei. Rezultatele au fost prezentate la congresul anual al Asociației Europene pentru Studiul Diabetului (EASD), la Milano, pe 28 septembrie 2026; NU sunt încă publicate într-o revistă științifică, cu recenzie a altor cercetători (peer review).",
+  "mainVerdict": "Probat ce s-a prezentat: eșantionul (57.611 oameni din UK Biobank), legătura dintre variația tensiunii și riscul de deces și de AVC, independentă de tensiunea medie. Contestat: e un studiu observațional, nu arată cauzalitate; NU a fost încă publicat într-o revistă cu recenzie externă; procentele nu se pot traduce direct în milimetri de mercur; iar pentru diabet, riscul combină variația tensiunii CU glicemia, deci nu poate fi atribuit doar variației",
+  "probat": [
+    {
+      "text": "Studiul a fost prezentat de Fariba Ahmadizar (Amsterdam University Medical Center, Departamentul de Medicină de Familie) la congresul anual al Asociației Europene pentru Studiul Diabetului (EASD), la Milano, Italia, 28 septembrie – 2 octombrie 2026. Eșantion: 57.611 participanți din UK Biobank cu cel puțin două măsurători de tensiune arterială la vizite diferite; vârsta medie 55,4 ani, 52% femei. La momentul inițial: 50.744 aveau glicemie normală, 5.397 prediabet, 1.470 diabet de tip 2. Urmărire: 5,1 ani în medie; 1.460 decese, 571 accidente vasculare cerebrale, 319 cazuri de demență.",
+      "sources": [
+        {
+          "name": "EurekAlert — comunicatul oficial EASD",
+          "url": "https://www.eurekalert.org/news-releases/1145494"
+        }
+      ]
+    },
+    {
+      "text": "Ce s-a măsurat: variabilitatea tensiunii (cât de mult diferă valorile între vizite, ajustat pentru timpul dintre măsurători), pe patru indicatori — sistolică, diastolică, presiunea arterială medie și presiunea pulsului. Rezultate, per o abatere standard de creștere a variabilității: sistolica, +11% risc de deces; diastolica, +8% risc de deces și +12% risc de AVC; presiunea arterială medie, +10% risc de AVC. Legăturile cu decesul au rămas după ajustarea pentru tensiunea medie și pentru statusul glicemiei.",
+      "sources": [
+        {
+          "name": "EurekAlert — comunicatul oficial EASD",
+          "url": "https://www.eurekalert.org/news-releases/1145494"
+        }
+      ]
+    },
+    {
+      "text": "La persoanele cu diabet de tip 2 și variabilitate sistolică mare, riscul de deces a fost de 2,8 ori mai mare decât la cele cu glicemie normală și variabilitate mică; la prediabet cu variabilitate mare, riscul a fost cu 62% mai mare. Riscul estimat de deces la 10 ani: circa 1,0% pentru glicemie normală cu variabilitate mică, față de circa 2,9% pentru diabet de tip 2 cu variabilitate mare. NU s-a găsit o legătură semnificativă statistic cu demența (319 cazuri).",
+      "sources": [
+        {
+          "name": "EurekAlert — comunicatul oficial EASD",
+          "url": "https://www.eurekalert.org/news-releases/1145494"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Rezultatele au fost PREZENTATE la un congres, nu publicate încă într-o revistă științifică cu recenzie a altor cercetători (peer review). Asta nu înseamnă că sunt greșite, dar înseamnă că n-au trecut încă prin verificarea independentă standard înainte de publicare — tratați cifrele ca preliminare, nu ca definitive.",
+      "sources": [
+        {
+          "name": "EurekAlert — comunicatul oficial EASD",
+          "url": "https://www.eurekalert.org/news-releases/1145494"
+        }
+      ]
+    },
+    {
+      "text": "Chiar autoarea studiului spune că e nevoie de mai multă cercetare înainte ca variabilitatea tensiunii să poată fi recomandată în practica medicală de rutină. Studiul e observațional (arată o asociere, nu o cauză); procentele de risc per abatere standard NU se pot traduce direct în câți milimetri de mercur contează; iar pentru diabet, cifra de „2,8 ori” combină efectul variabilității CU cel al glicemiei, deci nu poate fi pus doar pe seama variației tensiunii. Nu se știe nici dacă variabilitatea tensiunii POATE fi redusă prin tratament, și nici dacă, dacă ar fi redusă, ar scădea și riscul de AVC sau de deces.",
+      "sources": [
+        {
+          "name": "EurekAlert — comunicatul oficial EASD, citatul autoarei",
+          "url": "https://www.eurekalert.org/news-releases/1145494"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Majoritatea oamenilor care își verifică tensiunea se uită la o singură cifră, într-o singură zi, și o compară cu un prag fix. Ce sugerează acest studiu — încă neconfirmat de o recenzie externă — e că și felul în care sare tensiunea de la o lună la alta ar putea conta, nu doar nivelul ei. E un motiv să ținem o evidență în timp, nu un motiv de panică la o singură măsurătoare mai mare; iar „mai multă cercetare e necesară” nu e o formulă de politețe aici, e chiar concluzia autoarei."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare de cercetare — aici, o prezentare la un congres științific —, cu link către comunicatul oficial.\n\nDe ce e REZUMAT: studiul e prezentat la congresul EASD, fără o lucrare publicată încă într-o revistă (deci fără DOI de citat); am rezumat comunicatul oficial, cu cifrele și limitele exact cum le-a declarat autoarea.\n\nCe s-a verificat: comunicatul oficial EurekAlert al EASD (eșantionul, cifrele de risc, citatul autoarei, lipsa legăturii cu demența). Ce am adăugat noi: subliniem explicit că rezultatele n-au trecut încă prin recenzie externă — un detaliu ușor de pierdut în titlurile care preiau doar procentele. Nu decretăm că „tensiunea variabilă ucide”; arătăm ce arată, pentru moment, datele.",
+  "persoane": [
+    "Fariba Ahmadizar"
+  ],
+  "math": null
+}
