@@ -1,0 +1,85 @@
+{
+  "slug": "nyu-lshtm-imperial-vaccin-covid-rentabilitate-809-dolari-plos-medicine",
+  "title": "Cât au adus, în bani, vaccinurile anti-COVID în primul an: un model economic global, condus de cercetători de la Londra și New York, pune față în față 79,4 miliarde de dolari cheltuiți și beneficii estimate între 6.430 și 64.300 de miliarde de dolari",
+  "seoTitle": "E adevărat că vaccinurile COVID n-au meritat banii?",
+  "category": "Minți luminate",
+  "tara": "Marea Britanie/SUA",
+  "date": "2026-12-19",
+  "source": "PLOS Medicine · London School of Hygiene & Tropical Medicine, Imperial College London, NYU School of Global Public Health",
+  "url": "https://doi.org/10.1371/journal.pmed.1004772",
+  "dek": "Pe rețelele de socializare circulă des ideea că vaccinurile anti-COVID au fost „o afacere” profitabilă doar pentru producători, nu și pentru oameni. Patru cercetători de la London School of Hygiene & Tropical Medicine, Imperial College London și NYU au construit un model economic pentru 173 de țări, pentru primul an al campaniei de vaccinare (8 decembrie 2020 – 8 decembrie 2021), și au pus față în față costul (79,4 miliarde de dolari pentru dezvoltare, producție și livrare) cu beneficiile (extra ani de viață, spitalizări și decese evitate, productivitate păstrată): între 6.430 și 64.300 de miliarde de dolari, adică un randament de 59,7 până la 809 de dolari pentru fiecare dolar investit. Lucrarea a apărut în PLOS Medicine pe 5 noiembrie 2026, cu acces liber (CC BY 4.0).",
+  "mainVerdict": "Probat, cu cifrele modelului: costul total (79,4 miliarde de dolari), infecțiile evitate (1,50 miliarde) și spitalizările evitate (51,5 milioane) în primul an, și un randament pozitiv în toate scenariile testate, între 59,7 și 809 de dolari pentru fiecare dolar cheltuit. Contestat: beneficiile depind de un model anterior de contrafactual, cu asumpții simplificatoare; țările bogate au câștigat mult mai mult decât cele sărace, care au primit vaccinul mai târziu; iar cifra de 14-20 de milioane de decese evitate, citată des, vine dintr-un ALT studiu, nu din acesta",
+  "probat": [
+    {
+      "text": "Lucrarea „Global return-on-investment of COVID-19 vaccines in the first year of the vaccination programme: A model-based economic evaluation” a apărut în PLOS Medicine (vol. 23, nr. 11, e1004772) pe 5 noiembrie 2026, cu licență Creative Commons Attribution (CC BY 4.0). Autori: Hallie Benjamin (Facultatea de Sănătate Publică și Politici, London School of Hygiene & Tropical Medicine — LSHTM), Gregory Barnsley (Departamentul de Epidemiologia Bolilor Infecțioase, LSHTM), Oliver J. Watson (Centrul MRC pentru Analiza Globală a Bolilor Infecțioase, Imperial College London) și Mark Jit (LSHTM și NYU School of Global Public Health, New York). Finanțare: NIHR (prin unitatea de modelare și economia sănătății, grant NIHR200908), Imperial College, bursa Schmidt AI in Science, Medical Research Council și Community Jameel. Finanțatorii nu au avut niciun rol în proiectarea studiului, analiză sau decizia de publicare.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — lucrarea, acces liber",
+          "url": "https://doi.org/10.1371/journal.pmed.1004772"
+        }
+      ]
+    },
+    {
+      "text": "Ce au calculat: pentru 173 de țări, în primul an al vaccinării (8 decembrie 2020 – 8 decembrie 2021), costul total de dezvoltare, producție și livrare a fost de 79,4 miliarde de dolari. Beneficiile — ani de viață câștigați, calitatea vieții (mai puține spitalizări și decese), productivitate păstrată și cheltuieli medicale evitate — au fost estimate, prin două metode diferite, între 6.430 și 64.300 de miliarde de dolari. Rezultă un randament de 59,7 până la 809 de dolari pentru fiecare dolar investit (în analiza de sensibilitate probabilistică, 60,3-753 de dolari). Modelul mai arată 1,50 miliarde de infecții și 51,5 milioane de spitalizări evitate în acel an.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — rezultatele lucrării",
+          "url": "https://doi.org/10.1371/journal.pmed.1004772"
+        }
+      ]
+    },
+    {
+      "text": "Randamentul nu a fost egal între țări: țările bogate au câștigat proporțional mai mult, fiindcă au primit vaccinul mai devreme, pe când multe țări cu venituri mici și medii l-au primit abia târziu în 2021, după ce mulți oameni se infectaseră deja pe cont propriu — ceea ce reduce beneficiul suplimentar al vaccinării calculat de model pentru acele țări.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — discuția despre inechitate",
+          "url": "https://doi.org/10.1371/journal.pmed.1004772"
+        },
+        {
+          "name": "London School of Hygiene & Tropical Medicine — comunicat despre studiu",
+          "url": "https://www.lshtm.ac.uk/newsevents/news/2026/covid-19-vaccinations-generated-trillions-dollars-worth-economic-and-health"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Beneficiile nu sunt o măsurătoare directă, ci rezultatul unui model care pornește de la un ALT studiu de modelare (contrafactual: ce s-ar fi întâmplat fără vaccin), cu asumpții simplificatoare — printre altele, că restricțiile de sănătate publică, variantele și comportamentul oamenilor ar fi rămas neschimbate. Autorii spun explicit că asta probabil SUBESTIMEAZĂ beneficiile, fiindcă restricțiile non-farmaceutice au fost ținute la nivelul observat, nu relaxate.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — limitele studiului",
+          "url": "https://doi.org/10.1371/journal.pmed.1004772"
+        }
+      ]
+    },
+    {
+      "text": "Cifra de „14-20 de milioane de decese evitate”, care circulă des legată de acest studiu, NU vine din el — vine dintr-un studiu de modelare separat, citat doar ca context în introducere. Acest studiu nu calculează un număr propriu de decese evitate; calculează bani.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — secțiunea de context (Background)",
+          "url": "https://doi.org/10.1371/journal.pmed.1004772"
+        }
+      ]
+    },
+    {
+      "text": "Analiza acoperă DOAR primul an al vaccinării (2020-2021) — nu rapelurile ulterioare, nu valul Omicron, nu long COVID de după acel an. Costul de livrare per persoană e o singură estimare medie, derivată din țări cu venituri mici și medii, și poate fi mai mic decât costul real din țările bogate. Iar „valoarea statistică a unei vieți”, folosită în calcul, e o metodă contestată pentru un risc de mortalitate atât de mare și de concentrat în timp cum a fost 2021.",
+      "sources": [
+        {
+          "name": "PLOS Medicine — limitele studiului",
+          "url": "https://doi.org/10.1371/journal.pmed.1004772"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Întrebarea „a meritat?” circulă des ca o certitudine, în ambele direcții — fie că vaccinul a fost inutil, fie că a salvat civilizația. Ce arată acest studiu e mai îngust și mai verificabil: un calcul economic, cu asumpții explicite, care iese pozitiv în toate scenariile testate, chiar și în cel mai conservator. Partea onestă a poveștii e inegalitatea: modelul confirmă, cu cifre, ceva ce s-a văzut și cu ochiul liber în 2021 — cine a primit vaccinul mai devreme a câștigat mai mult, iar asta nu ține de virus, ține de distribuție."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare științifică cu acces liber, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: deși lucrarea e CC BY 4.0, e un studiu de evaluare economică, cu metodologie și tabele de sensibilitate, nu un text narativ de popularizare — ca la studiul despre cutremurele din Gorj, am tradus și explicat cifrele și limitele, nu paragraf cu paragraf.\n\nCe s-a verificat: pagina lucrării din PLOS Medicine (titlul, autorii, afilierile, data de 5 noiembrie 2026, licența CC BY 4.0, finanțarea, cifrele din rezumat și din rezultate) și comunicatul London School of Hygiene & Tropical Medicine. Ce am adăugat noi: că cifra „14-20 de milioane de decese evitate” care circulă vine dintr-un alt studiu, nu din acesta, și că analiza acoperă un singur an. Nu decretăm „a meritat” sau „n-a meritat” — arătăm ce a calculat modelul și ce nu.",
+  "persoane": [
+    "Hallie Benjamin",
+    "Mark Jit"
+  ],
+  "math": null
+}
