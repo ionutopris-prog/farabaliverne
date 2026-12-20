@@ -1,0 +1,93 @@
+{
+  "slug": "harvard-zeus-interleukina6-inflamatie-inima-rinichi-cronic-nejm",
+  "title": "Trialul ZEUS, condus de la Harvard: la 6.376 de pacienți cu boală cardiovasculară aterosclerotică și boală renală cronică, un medicament care a redus markerii de inflamație cu 64-76% nu a scăzut deloc rata de infarct, AVC sau deces cardiovascular",
+  "seoTitle": "E adevărat că inflamația dă infarct? Studiul ZEUS",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-20",
+  "source": "Harvard Gazette · New England Journal of Medicine (trialul ZEUS)",
+  "url": "https://doi.org/10.1056/NEJMoa2612126",
+  "dek": "Ideea că inflamația, nu doar colesterolul, hrănește bolile de inimă a câștigat teren mai ales după trialul CANTOS din 2017, condus tot de cardiologul Paul Ridker de la Harvard Medical School și Brigham and Women's Hospital. Trialul ZEUS, publicat în New England Journal of Medicine și comentat de Ridker într-un interviu pentru Harvard Gazette pe 10 decembrie 2026, a testat următorul pas: un anticorp numit ziltivekimab, care blochează o altă moleculă a inflamației (interleukina-6), la 6.376 de pacienți cu ateroscleroză și boală renală cronică avansată. Medicamentul a redus markerii de inflamație din sânge cu 64-76%, dar rata de infarct, AVC sau deces cardiovascular a ieșit identică la cei tratați și la cei cu placebo: 17,6% față de 17,7%. Trialul e finanțat de Novo Nordisk, compania care face medicamentul.",
+  "mainVerdict": "Probat, din lucrarea publicată în NEJM: la 6.376 de pacienți cu ateroscleroză și boală renală cronică, ziltivekimab a scăzut interleukina-6 liberă cu 76 de puncte procentuale și proteina C-reactivă cu 64, față de placebo, dar evenimentul compus (infarct, AVC sau deces cardiovascular) a apărut la procente aproape identice (17,6% vs. 17,7%; risc relativ 0,99; p=0,84) — fără beneficiu măsurabil. Contestat: ideea că asta ar infirma „ipoteza inflamației” în general. Trei trialuri anterioare, inclusiv CANTOS (2017), al aceluiași autor principal, cu altă moleculă țintă (interleukina-1) și alți pacienți, au arătat beneficiu; autorul spune că ZEUS a ales un grup de pacienți prea bolnavi ca să mai răspundă la tratament, nu că teoria ar fi greșită. E o explicație plauzibilă, dar încă neconfirmată de alt trial — ea însăși e o afirmație de verificat în continuare, nu un fapt stabilit.",
+  "probat": [
+    {
+      "text": "Lucrarea „Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease” a apărut în New England Journal of Medicine în 2026. Autor principal: Paul M. Ridker, profesor „Eugene Braunwald” de medicină la Harvard Medical School și la Brigham and Women's Hospital; coautori din multe țări, sub numele ZEUS Investigators. Trialul a fost multinațional, dublu-orb, randomizat, controlat cu placebo, înregistrat la ClinicalTrials.gov cu numărul NCT05021835, și finanțat de Novo Nordisk, compania care produce ziltivekimab.",
+      "sources": [
+        {
+          "name": "New England Journal of Medicine — lucrarea (DOI, acces cu abonament; rezumatul e public)",
+          "url": "https://doi.org/10.1056/NEJMoa2612126"
+        },
+        {
+          "name": "Europe PMC — rezumatul complet al lucrării, public",
+          "url": "https://europepmc.org/article/MED/43001751"
+        }
+      ]
+    },
+    {
+      "text": "Cine a fost inclus: 6.376 de adulți cu boală cardiovasculară aterosclerotică deja diagnosticată, plus boală renală cronică, plus un semn de inflamație cardiovasculară (proteină C-reactivă de înaltă sensibilitate ≥2 mg/l). Vârsta medie, 69,4 ani; 27,5% femei. Au primit, lunar, fie o injecție subcutanată de ziltivekimab (15 mg), fie placebo — 3.184 față de 3.192 de pacienți. Urmărirea medie: 33 de luni.",
+      "sources": [
+        {
+          "name": "New England Journal of Medicine — secțiunea „Methods” și „Results” a rezumatului",
+          "url": "https://doi.org/10.1056/NEJMoa2612126"
+        }
+      ]
+    },
+    {
+      "text": "Ce a ieșit: la 24 de luni, ziltivekimab a redus interleukina-6 liberă cu 76 de puncte procentuale și proteina C-reactivă cu 64, față de placebo — markerii de inflamație au scăzut puternic, exact cum era prevăzut. Dar evenimentul principal urmărit (deces cardiovascular, infarct non-fatal sau AVC non-fatal) a apărut la 561 de pacienți (17,6%) din grupul cu medicament și la 565 (17,7%) din grupul placebo — risc relativ 0,99, interval de încredere 95% între 0,88 și 1,11, p=0,84. Concluzia autorilor, citată direct: „printre pacienții cu boală cardiovasculară aterosclerotică, boală renală cronică și inflamație cardiovasculară, o strategie de scădere a interleukinei-6 cu ziltivekimab nu a dus la un risc mai mic de evenimente cardiovasculare decât placebo”.",
+      "sources": [
+        {
+          "name": "New England Journal of Medicine — secțiunile „Results” și „Conclusions” ale rezumatului",
+          "url": "https://doi.org/10.1056/NEJMoa2612126"
+        }
+      ]
+    },
+    {
+      "text": "Context: trei trialuri anterioare, printre care CANTOS (2017) — condus tot de Paul Ridker, cu canakinumab, un medicament care blochează interleukina-1, nu interleukina-6 — arătaseră că scăderea inflamației pe acea cale reduce rata de infarct și AVC la pacienți cu ateroscleroză stabilă. Ridker, în interviul pentru Harvard Gazette: „ZEUS a fost o încercare de a merge mai departe, cu un medicament nou care țintește interleukina-6, în aval, și cu un grup de pacienți nou, cu risc excepțional de mare. [...] Probabil am mers după un grup de pacienți pentru care e prea târziu, cu boală care nu mai poate fi modificată”.",
+      "sources": [
+        {
+          "name": "Harvard Gazette — interviul cu Paul Ridker, 10 decembrie 2026",
+          "url": "https://news.harvard.edu/gazette/story/2026/12/so-inflammation-doesnt-cause-heart-disease-not-so-fast/"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Medicamentul a suprimat și imunitatea: infecții serioase au apărut la 20,4% din pacienții cu ziltivekimab, față de 17,9% din cei cu placebo — un cost real al blocării inflamației, fără beneficiul așteptat. Evenimentele adverse serioase, în ansamblu, au fost aproape egale (54,6% față de 54,8%), dar diferența la infecții e exact ce ar prezice mecanismul: interleukina-6 face parte din apărarea imună, nu doar din inflamația care deteriorează vasele.",
+      "sources": [
+        {
+          "name": "New England Journal of Medicine — secțiunea „Results” a rezumatului, datele despre evenimente adverse",
+          "url": "https://doi.org/10.1056/NEJMoa2612126"
+        }
+      ]
+    },
+    {
+      "text": "Interes financiar direct: trialul e finanțat integral de Novo Nordisk, producătorul ziltivekimab-ului, iar compania continuă să investească în alte trialuri cu același medicament (ARTEMIS, la pacienți cu infarct recent) și un alt trial anunțat de Novartis cu un inhibitor diferit de interleukină-6, la pacienți cu risc mai mic. Nu înseamnă că datele ar fi falsificate — publicarea rezultatului „neutru”, nefavorabil medicamentului, e un semn de bună-credință — dar explică de ce industria continuă să caute populația de pacienți „potrivită” pentru acest mecanism, chiar după un eșec.",
+      "sources": [
+        {
+          "name": "Harvard Gazette — interviul cu Paul Ridker, secțiunea despre trialurile ARTEMIS și Novartis",
+          "url": "https://news.harvard.edu/gazette/story/2026/12/so-inflammation-doesnt-cause-heart-disease-not-so-fast/"
+        }
+      ]
+    },
+    {
+      "text": "Explicația lui Ridker — că pacienții din ZEUS aveau boală „prea avansată” ca să mai răspundă la scăderea inflamației — e plauzibilă și coerentă cu faptul că și statinele, eficiente la majoritatea pacienților, funcționează slab exact la cei cu boală renală severă. Dar e tot explicația autorului principal al teoriei pe care tocmai a testat-o și n-a confirmat-o, oferită înainte ca trialurile următoare (ARTEMIS, cu pacienți cu infarct recent, așteptat anul viitor) să existe. Nu e un fapt verificat, e o ipoteză de lucru pentru pasul următor.",
+      "sources": [
+        {
+          "name": "Harvard Gazette — interviul cu Paul Ridker, 10 decembrie 2026",
+          "url": "https://news.harvard.edu/gazette/story/2026/12/so-inflammation-doesnt-cause-heart-disease-not-so-fast/"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Cea mai utilă lecție din ZEUS nu e despre inimă, e despre cum citim studiile: un medicament poate să facă exact ce promite pe hârtie — aici, să scadă doi markeri de inflamație cu 64-76% — și tot să nu aducă niciun beneficiu pe lucrul care contează cu adevărat, numărul de infarcte și de AVC-uri. Un marker de laborator care se mișcă în direcția „bună” nu e dovada unui beneficiu clinic; e doar un indiciu, care trebuie testat separat, cu trialuri mari, așa cum a făcut-o Harvard aici, public, inclusiv cu rezultatul nefavorabil. Asta separă cercetarea serioasă de orice „supliment care scade inflamația”, vândut pe baza unui test de sânge, fără un trial în spate."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare științifică publicată, cu link către original; e REZUMAT, nu traducere integrală.\n\nDe ce rezumat, nu traducere: lucrarea din New England Journal of Medicine e cu abonament — am citit rezumatul ei complet, public, de pe Europe PMC/PubMed, și l-am tradus în citate scurte, nu integral. Interviul din Harvard Gazette cu autorul principal, Paul Ridker, e util ca material de context, dar Harvard Gazette interzice explicit traducerea/republicarea integrală a articolelor lor — am folosit doar fragmente scurte, traduse și citate, cu link la original.\n\nCe s-a verificat: pagina lucrării din NEJM (titlul, autorii, numărul NCT05021835, finanțarea Novo Nordisk) prin rezumatul public de pe Europe PMC, cu toate cifrele (6.376 pacienți, reducerile de 64-76% ale markerilor, ratele de 17,6%/17,7%, riscul relativ 0,99, p=0,84, infecțiile 20,4%/17,9%), plus interviul Harvard Gazette cu Ridker, verificat la sursă. Ce am adăugat noi: finanțarea trialului de către producătorul medicamentului și observația că explicația lui Ridker pentru eșec e, deocamdată, o ipoteză nu încă testată, nu un fapt stabilit.",
+  "persoane": [
+    "Paul Ridker"
+  ],
+  "math": null
+}
