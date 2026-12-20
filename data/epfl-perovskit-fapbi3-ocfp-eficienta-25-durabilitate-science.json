@@ -1,0 +1,86 @@
+{
+  "slug": "epfl-perovskit-fapbi3-ocfp-eficienta-25-durabilitate-science",
+  "title": "O echipă EPFL a construit o celulă solară cu perovskit care trece de 25% eficiență și și-a păstrat 97-98% din performanță după luni de testare la 75-85°C și opt luni pe un acoperiș din Berlin, cu o rețetă nouă de cristalizare care rezolvă slăbiciunea cronică a acestei tehnologii: durabilitatea",
+  "seoTitle": "Panouri solare perovskit mai rezistente: ce înseamnă",
+  "category": "Minți luminate",
+  "tara": "Elveția",
+  "date": "2026-12-20",
+  "source": "EPFL (actu.epfl.ch) · Science",
+  "url": "https://doi.org/10.1126/science.aee1827",
+  "dek": "Perovskiții sunt cristale subțiri care transformă lumina în electricitate la fel de bine ca siliciul clasic, mai ieftin de fabricat, dar cu o problemă veche: se degradează repede la căldură și umiditate. O echipă de la EPFL (Laboratorul de fotovoltaice și electronică în strat subțire, condus de Christophe Ballif), publicată în Science pe 11 decembrie 2026, a găsit o moleculă — octafluoronaftalina — care ghidează formarea unui cristal mai pur și mai stabil, fără să intre ea însăși în structura lui. Rezultatul: celule cu peste 25% eficiență care au păstrat 97% din performanță după trei luni la 85°C fără nicio protecție, module mai mari care au pierdut sub 4% în două luni la 75°C, și trei celule instalate pe un acoperiș din Berlin care au funcționat opt luni cu doar 2% pierdere. Echipa a depus deja un brevet.",
+  "mainVerdict": "Probat ce descrie EPFL: o rețetă nouă de cristalizare (folosind octafluoronaftalina, OCFP, ca ghid, nu ca ingredient al cristalului) a produs celule de perovskit cu peste 25% eficiență și durabilitate net peste tehnologiile anterioare, pe trei seturi de teste — laborator la căldură mare, module la scară industrială și expunere reală pe acoperiș la Berlin timp de opt luni. Contestat: testele de laborator (85°C, câteva luni) sunt o aproximare accelerată a îmbătrânirii, nu dovada unor ani de funcționare reală; echipa are deja un brevet depus, deci interes comercial direct în rezultat; iar eficiența de peste 30%, anunțată pentru viitoarele celule tandem cu siliciu, e un obiectiv declarat, nu un rezultat măsurat în acest studiu.",
+  "probat": [
+    {
+      "text": "Lucrarea „Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics”, semnată de Mostafa Othman și colegii din Laboratorul de fotovoltaice și electronică în strat subțire (PV-lab) al EPFL, condus de Christophe Ballif, cu echipa lui Christian Wolff, a apărut în Science pe 11 decembrie 2026. Finanțare: o bursă Marie Skłodowska-Curie, Consiliul European pentru Cercetare (ERC Synergy Grant), Oficiul Federal Elvețian al Energiei, Fondul Național Elvețian pentru Știință și alte granturi elvețiene și internaționale.",
+      "sources": [
+        {
+          "name": "EPFL — pagina de știri, cu referința completă a lucrării (CC BY-SA 4.0)",
+          "url": "https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3/"
+        },
+        {
+          "name": "Science — lucrarea (DOI)",
+          "url": "https://doi.org/10.1126/science.aee1827"
+        }
+      ]
+    },
+    {
+      "text": "Problema de bază: cristalele de perovskit (formamidinium lead iodide, FAPbI₃) se stabilizează de obicei adăugând ioni pozitivi amestecați în rețea — dar aceștia nu se distribuie niciodată perfect uniform, iar neregularitățile mici devin, cu timpul, puncte de pornire pentru degradare. Echipa EPFL a folosit, în schimb, octafluoronaftalina (OCFP): o moleculă mai mare, care ghidează o cristalizare mai lentă și mai stabilă din exterior, fără să se integreze ea însăși în rețeaua cristalină.",
+      "sources": [
+        {
+          "name": "EPFL — secțiunea despre mecanismul OCFP",
+          "url": "https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3/"
+        }
+      ]
+    },
+    {
+      "text": "Rezultatele, pe trei scări: (1) celule mici de laborator (0,1 cm²), neprotejate, au atins peste 25% eficiență de conversie și au păstrat 97% din performanța inițială după mai mult de trei luni la 85°C; (2) module mai mari (4 cm²), încapsulate, realizate împreună cu CSEM, au pierdut sub 4% din eficiență după peste două luni la 75°C; (3) trei celule încapsulate, instalate pe un acoperiș din Berlin, au funcționat opt luni, cu 98% din puterea așteptată păstrată, în condiții meteo reale. Prim-autorul, Mostafa Othman, citat de EPFL: „acest rezultat se numără printre cele mai mari stabilități raportate până acum pentru dispozitive și minimodule de perovskit cu o singură joncțiune”.",
+      "sources": [
+        {
+          "name": "EPFL — secțiunea „Eight months of stable rooftop performance”",
+          "url": "https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3/"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Testele la 75-85°C, timp de două-trei luni, sunt teste accelerate de îmbătrânire, gândite să simuleze stresul termic acumulat în ani de expunere reală — nu sunt ele însele ani de funcționare. Singurul test în condiții reale, pe acoperiș la Berlin, a durat opt luni, nu ani; perovskiții au mai arătat, în trecut, degradări care apar abia după sezoane repetate de umiditate și variații de temperatură, pe care un test de opt luni nu le acoperă complet.",
+      "sources": [
+        {
+          "name": "EPFL — descrierea protocoalelor de testare (laborator vs. acoperiș)",
+          "url": "https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3/"
+        }
+      ]
+    },
+    {
+      "text": "Interes comercial declarat: „autorii au depus un brevet pentru inovația lor”, scrie chiar EPFL. Nu înseamnă că rezultatul e fals, dar explică de ce echipa are un motiv direct să prezinte cifrele cât mai favorabil, și de ce confirmarea independentă, de către alte laboratoare, fără interes în brevet, contează mai mult decât de obicei.",
+      "sources": [
+        {
+          "name": "EPFL — ultimul paragraf, înaintea secțiunii de finanțare",
+          "url": "https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3/"
+        }
+      ]
+    },
+    {
+      "text": "Cifra de „peste 30% eficiență”, menționată pentru viitoare celule tandem (perovskit plus siliciu), nu a fost măsurată în acest studiu — e un obiectiv pe care autorii spun că îl „explorează”, folosind metoda lor de stabilizare. Eficiența confirmată aici e de peste 25%, pe celule simple de perovskit, nu pe tandem.",
+      "sources": [
+        {
+          "name": "EPFL — ultimul paragraf înainte de citatul lui Christian Wolff",
+          "url": "https://actu.epfl.ch/news/a-perovskite-solar-cell-built-to-last-3/"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "De un deceniu, perovskiții promit să fie panoul solar al viitorului — ieftin, eficient, ușor de fabricat — și de un deceniu, durabilitatea e motivul pentru care nu au ajuns încă pe acoperișurile noastre, alături de siliciu. Vestea bună aici nu e eficiența (25% e deja aproape de siliciul comercial), ci faptul că cineva a măsurat, cu cifre și cu luni de testare reală pe un acoperiș, exact ce s-a schimbat la durabilitate. Tot rămâne drum lung până la „ani de garanție”, dar e drumul corect: nu un anunț de laborator, ci o cifră care se poate verifica și replica."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare științifică, cu link către original; e REZUMAT, nu traducere integrală.\n\nDe ce rezumat, nu traducere: comunicatul EPFL e sub licență CC BY-SA 4.0, dar secțiunea noastră tratează articolele universitare „rezumat, cu citate scurte din lucrare”, nu traducere integrală, cu excepția MIT News și Cornell Chronicle. Lucrarea din Science, la DOI, e separat accesibilă doar cu abonament; am folosit rezumatul și cifrele publicate de EPFL, verificate față de referința bibliografică exactă dată de instituție.\n\nCe s-a verificat: pagina EPFL (titlul lucrării, autorii, afilierile, data de 11 decembrie 2026, licența CC BY-SA 4.0, finanțarea, toate cifrele citate — 25% eficiență, 97% după trei luni la 85°C, sub 4% pierdere la 75°C, 98% păstrat opt luni la Berlin). Ce am adăugat noi: diferența dintre test accelerat și funcționare reală, și faptul că echipa are deja un brevet depus pentru metodă.",
+  "persoane": [
+    "Mostafa Othman",
+    "Christian Wolff",
+    "Christophe Ballif"
+  ],
+  "math": null
+}
