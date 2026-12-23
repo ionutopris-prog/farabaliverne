@@ -1,0 +1,131 @@
+{
+  "slug": "mit-subventii-asigurare-inundatii-sua-fema-qje",
+  "title": "MIT: reducerea în 2021 a subvenției la asigurarea de inundații din SUA n-a economisit bani statului — a dus la plăți FEMA de zece ori mai mari decât ce s-a „economisit”, arată un studiu din Quarterly Journal of Economics",
+  "seoTitle": "Asigurare inundații SUA: subvenția mai mică, costuri mai mari",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-23",
+  "source": "MIT News · Quarterly Journal of Economics",
+  "url": "https://doi.org/10.1093/qje/qjag051",
+  "dek": "În 2021, autoritățile americane au scumpit asigurarea federală de inundații (NFIP), ca oamenii să nu se mai construiască în zone cu risc sau să-și înalțe casele deja construite. Un studiu al economiștilor Jonathan Gruber (MIT) și Adam Solomon (New York University), publicat în Quarterly Journal of Economics, arată că efectul a fost opus: când prima crește, cei mai mulți oameni nu se mută și nu-și înalță casa — pur și simplu renunță la asigurare. Iar când vine inundația, agenția federală FEMA plătește din buzunarul statului reparațiile celor neasigurați. Rezultat: costurile reformei din 2021 sunt de aproximativ zece ori mai mari decât beneficiile ei, iar subvenția optimă calculată de autori e de 52%, aproape de nivelul dinainte de reformă. Articolul MIT News despre studiu a apărut pe 22 decembrie 2026.",
+  "mainVerdict": "Probat ce arată studiul: scumpirea asigurării din 2021 a redus numărul polițelor mai mult decât a redus expunerea reală la risc, iar costul mutat către FEMA a depășit cu mult economia la subvenții. Contestat/de reținut: calculele depind de scenarii climatice proiectate până în 2070, lucrarea e despre sistemul american (NFIP) și e cu acces plătit în QJE — am citit textul MIT News despre ea, nu lucrarea integrală",
+  "probat": [
+    {
+      "text": "Lucrarea „Optimal Flood Insurance in a Second-Best World: Fiscal Spillovers, Reclassification Risk, and Moral Hazard” apare online în Quarterly Journal of Economics. Autori: Jonathan Gruber, profesor „Ford” de economie la MIT, și Adam Solomon, doctorat MIT din 2025, acum profesor asistent de finanțe la Stern School of Business (New York University). Studiul analizează programul federal de asigurare împotriva inundațiilor (NFIP), administrat de FEMA din 1968, cu 4,7 milioane de polițe, plafon de 250.000 de dolari pentru locuință și 100.000 pentru bunuri.",
+      "sources": [
+        {
+          "name": "MIT News — articolul din 22 decembrie 2026 (tradus integral mai jos)",
+          "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+        },
+        {
+          "name": "Quarterly Journal of Economics — pagina lucrării (acces plătit)",
+          "url": "https://doi.org/10.1093/qje/qjag051"
+        }
+      ]
+    },
+    {
+      "text": "Ce s-a schimbat în 2021: statul subvenționa de decenii circa jumătate din costul primei la NFIP; în 2021 s-a trecut la prețuri „actuarial corecte”, iar ponderea plătită de proprietari a urcat la circa trei sferturi din primă. Logica declarată: o asigurare mai scumpă descurajează construcția în zone cu risc și împinge oamenii să-și consolideze sau să-și înalțe casele.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunea „Before the flood”",
+          "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+        }
+      ]
+    },
+    {
+      "text": "Ce arată cifrele: o creștere de 10% a primei a dus la circa 3% mai puține polițe. Pentru fiecare 1% în plus de case asigurate într-un comitat mediu, plățile FEMA după inundații scad cu 173-216 dolari per casă. Prima mai scumpă a făcut doar circa 0,77% din proprietarii din zone cu risc mare să se mute, și a determinat 7-11% dintre ei să-și înalțe casa — efecte mici, nu proporționale cu costul politicii. Concluzia autorilor: subvenția optimă e de circa 52%, iar costurile reformei din 2021 sunt de aproximativ 10 ori beneficiile ei. Doar riscul de „reclasificare” (zone care devin brusc mai expuse pe măsură ce clima se schimbă, calculat pe scenarii până în 2070) ar justifica, singur, o subvenție de circa 15%.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunile cu cifrele studiului",
+          "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+        }
+      ]
+    },
+    {
+      "text": "În zonele cu risc mare de inundații din SUA (6-7% din toate casele), asigurarea e obligatorie prin ipotecile garantate federal — dar doar la semnarea creditului: peste 90% dintre proprietari se conformează atunci, însă la reînnoire procentul scade la 50-80%. Nimeni nu mai verifică după ce s-a semnat ipoteca, spune Solomon, de aici și efectul contraintuitiv al scumpirii.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunea cu procentele de conformare",
+          "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Am citit textul MIT News despre studiu, nu lucrarea din Quarterly Journal of Economics, care e cu acces plătit (Oxford University Press). Nu știm din articol metodologia exactă din spatele cifrelor de 173-216 dolari per casă sau a subvenției „optime” de 52% — autorii spun că au „măsurat tot”, dar detaliile statistice sunt în lucrare.",
+      "sources": [
+        {
+          "name": "Quarterly Journal of Economics — pagina lucrării (acces plătit)",
+          "url": "https://doi.org/10.1093/qje/qjag051"
+        }
+      ]
+    },
+    {
+      "text": "Estimarea subvenției justificate de „riscul de reclasificare” (circa 15%) depinde de scenarii climatice proiectate până în 2070, construite cu ajutorul unor climatologi de la MIT — sunt proiecții, nu observații. Iar studiul e despre sistemul american NFIP, cu reguli, plafoane și o piață ipotecară proprii; nu se poate transpune automat la alt sistem de asigurare obligatorie împotriva dezastrelor, din altă țară, cu alte reguli.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunea „Reversing the tide”",
+          "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+        }
+      ]
+    },
+    {
+      "text": "Chiar Gruber spune că politica dinainte de 2021 „n-a fost perfectă” — concluzia nu e că subvenția trebuie maximizată, ci că reforma din 2021 a mutat costul de la buget la FEMA, fără să reducă real expunerea la risc.",
+      "sources": [
+        {
+          "name": "MIT News — citatul lui Gruber",
+          "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Mecanismul descris aici nu e specific american: orice asigurare obligatorie împotriva unui dezastru (inundație, cutremur) pe care statul o subvenționează parțial — și România are una, PAID, pentru cutremur și inundații — se lovește de aceeași întrebare pe care o pune studiul: dacă scumpești prima ca să descurajezi riscul, oamenii chiar renunță la risc, sau renunță doar la asigurare și lasă statul să plătească oricum, mai târziu, prin ajutoare de urgență? Studiul lui Gruber și Solomon nu spune nimic despre România sau despre PAID — asta ar fi o cercetare separată, cu datele de aici —, dar arată de ce răspunsul „scumpește-o și lumea se va comporta rațional” nu e automat adevărat nicăieri. Rețineți cifra: zece ori mai mult cost decât beneficiu."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la cercetarea unei universități, tradusă integral în română, cu link către original.\n\nDe unde vine: MIT News, redacția Institutului de Tehnologie din Massachusetts, articol semnat de Peter Dizikes, publicat pe 22 decembrie 2026. Republicat conform politicii lor oficiale, care cere titlul, subtitlul, semnătura autorului și mențiunea „MIT News” cu link la original în capul textului, plus „Reprinted with permission of MIT News” la final. Fotografiile lor NU sunt preluate.\n\n🔴 Ce trebuie știut: e textul instituției despre propria cercetare, nu lucrarea, care e cu acces plătit la Oxford University Press. Detaliile de metodologie din spatele cifrelor citate rămân în lucrare, nu în articolul MIT.\n\nCe s-a verificat: că lucrarea există în Quarterly Journal of Economics, cu titlul citat, autorii și afilierile, și că cifrele din articolul MIT (52%, raportul de 10 la 1, 173-216 dolari, 0,77%, 7-11%, 15%) corespund textului publicat de MIT News. Ce am adăugat noi: observația, pusă explicit la „opinie”, nu la „probat”, că mecanismul descris se aplică și unui sistem de asigurare subvenționată contra dezastrelor dintr-o altă țară — fără să afirmăm că studiul spune ceva despre România.",
+  "persoane": [
+    "Jonathan Gruber",
+    "Adam Solomon"
+  ],
+  "math": null,
+  "traducere": {
+    "titlu": "Study: Raising flood insurance subsidies for homeowners would save the government money",
+    "publicatie": "MIT News",
+    "autor": "Peter Dizikes, MIT News",
+    "data": "22 decembrie 2026",
+    "url": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222",
+    "nota_sus": "Titlul în română: „Studiu: creșterea subvențiilor la asigurarea de inundații pentru proprietari ar economisi bani statului”. Subtitlul original: „Mutarea ar reduce plățile FEMA de după inundații, spun economiștii.”",
+    "nota_jos": "Reprinted with permission of MIT News (http://news.mit.edu/). Traducerea în limba română aparține redacției Fără Baliverne.",
+    "paragrafe": [
+      "Un nou studiu, co-semnat de un economist de la MIT, arată că guvernul federal al SUA ar economisi bani dacă și-ar mări subvențiile la asigurarea de inundații pentru proprietari — adică dacă ar reveni asupra unei schimbări de politică din 2021, menită să descurajeze oamenii să locuiască în zone expuse la inundații.",
+      "Descoperirile empirice sunt o provocare pentru factorii de decizie, și poate pentru economiști, fiindcă merg împotriva unor așteptări despre comportamentul proprietarilor de case.",
+      "Timp de decenii, guvernul american a subvenționat circa 50% din costul asigurării de inundații. Acum cinci ani, oficialii au redus subvenția, scumpind asigurarea pentru proprietari. Ideea: dacă asigurarea costă mai mult, ar reduce supraconstrucția în zone cu risc și i-ar încuraja pe oameni să-și înalțe casele deja construite.",
+      "Dar mai există o parte a ecuației. Când se produc dezastre precum inundațiile, Agenția Federală pentru Managementul Urgențelor (FEMA) ajută adesea la compensarea proprietarilor. Iar, așa cum arată noul studiu, reducerea subvențiilor duce de fapt la plăți FEMA mai mari. În cele din urmă, nivelul optim al subvenției e de 52%, spun cercetătorii.",
+      "„Argumentul teoretic e clar, dar ce facem noi în lucrarea asta e să mergem și să măsurăm totul”, spune economistul MIT Jonathan Gruber, co-autor al lucrării care detaliază descoperirile. „Și ce găsim este că economia pentru FEMA e uriașă.” Într-adevăr, costurile noii politici sunt de circa 10 ori beneficiile ei. Asta se datorează parțial unei particularități a comportamentului uman. Când proprietarii se confruntă cu o asigurare de inundații mai scumpă, nu se mută în masă în locuri mai sigure; în schimb, mulți renunță pur și simplu la asigurare, chiar și acolo unde e aparent obligatorie. Asta ajută la plăți FEMA mai mari după o inundație.",
+      "„Când crești prețul asigurării de inundații, rișți ca oamenii să renunțe pur și simplu la ea”, explică Gruber. „Și când oamenii renunță, asta are un cost suplimentar pentru guvern, fiindcă atunci când li se inundă casa, îi scoatem din impas prin FEMA. Deci nu e doar că am economisit bani renunțând la subvențiile astea. Am adăugat bani noi, fiindcă asta mărește factura FEMA.”",
+      "Lucrarea, „Optimal Flood Insurance in a Second-Best World: Fiscal Spillovers, Reclassification Risk, and Moral Hazard”, apare online în Quarterly Journal of Economics. Autorii sunt Gruber, profesor „Ford” de economie în Departamentul de Economie al MIT, și Adam Solomon, doctorat MIT din 2025, profesor asistent de finanțe la Stern School of Business a New York University.",
+      "„Să-i taxezi pe oameni cu costul integral al riscului lor de inundație sună ca economie de manual, dar ignoră ce se întâmplă după inundație”, observă Solomon. „Când primele cresc, mulți oameni nu se mută și nu-și înalță casele. Pur și simplu renunță la asigurare, iar apoi guvernul ajunge oricum să plătească cea mai mare parte a pagubei, prin FEMA.”",
+      "ÎNAINTE DE INUNDAȚIE. Din 1968, guvernul federal american administrează Programul Național de Asigurare împotriva Inundațiilor (NFIP), parte din FEMA. Acesta cuprinde 4,7 milioane de polițe, cu un plafon de acoperire de 250.000 de dolari per locuință și 100.000 de dolari pentru bunuri personale. Până în 2021, însă, factorii de decizie au adoptat prețuri „actuarial corecte” pentru NFIP, făcându-i pe proprietari responsabili pentru circa trei sferturi din costul primelor, nu jumătate.",
+      "Gruber și Solomon au examinat empiric rezultatele schimbării de politică. Studiul lor e o analiză cuprinzătoare a tiparelor de cumpărare și a plăților din NFIP, a proiecțiilor de risc de inundație, a plăților de ajutor post-inundație ale FEMA și a altor surse.",
+      "Un punct-cheie e că proprietarii adesea nu au asigurare de inundații nici atunci când pare obligatorie. În zonele din SUA cu risc mare de inundații, unde se află circa 6-7% din toate locuințele, ipotecile cu garanție federală trebuie să includă asigurare de inundații — cel puțin la semnare. Peste 90% dintre proprietari se conformează atunci, dar procentele scad când polițele trebuie reînnoite: doar 50-80% dintre case păstrează asigurarea de inundații pe toată durata ipotecii.",
+      "Ca urmare, reducerea subvenției la asigurarea de inundații, care scumpește asigurarea pentru proprietari, are un efect relativ modest asupra comportamentului proprietarilor la nivel agregat — fiindcă mai puțini oameni au asigurare de inundații deloc. La rândul lor, costurile de reparație post-inundație acoperite de FEMA cresc.",
+      "„Asigurarea de inundații e presupusă obligatorie în zonele cele mai riscante, dar nimeni nu prea verifică după ce se semnează ipoteca”, spune Solomon. „Deci, când prețul crește, oamenii lasă pur și simplu polița să expire. Am constatat că o creștere de 10% a primelor înseamnă circa 3% mai puține polițe.”",
+      "În schimb, Gruber și Solomon constată că pentru fiecare 1% în plus de case asigurate într-un comitat mediu, cheltuielile FEMA post-inundație per casă din acel comitat scad cu 173-216 dolari — o diferență substanțială. În cele din urmă, dacă prețurile mai mari îi îndepărtează pe oameni de asigurare, FEMA ajunge să facă plăți mai mari decât ar fi făcut altfel.",
+      "„Nu spun că politica anterioară a fost perfectă, dar cifrele noastre sugerează că era mult mai aproape de ce ar trebui să facem, decât pur și simplu să scapi de ea”, spune Gruber. „Întrebarea nu e dacă guvernul plătește pentru inundații. E dacă plătește înainte, prin subvenții la asigurare, sau după, prin FEMA”, spune Solomon. „Să plătești înainte e mai ieftin.”",
+      "Cercetătorii au cuantificat și efectul pe care prețurile mai mari ale asigurării îl au asupra deciziei oamenilor de a pleca din zonele riscante. Concluzia lor a fost că primele mai mari determină circa 0,77% dintre proprietarii din zonele cu risc mare să se mute — un procent nu neglijabil, asemănător cu impactul observat al creșterilor de chirie asupra mutării, dar nu suficient ca să producă economii mari pentru FEMA.",
+      "„Oamenii pur și simplu nu se mută mult”, spune Gruber, remarcând că, chiar și după unele inundații majore provocate de uragane din ultimele decenii, procente mici, cu o singură cifră, din populația locală ajung să se mute. „Deci ideea că pentru 100 sau 200 de dolari pe an la prima de asigurare de inundații, oamenii se vor muta, e pur și simplu greșită.”",
+      "În mod similar, cercetătorii constată că proprietarii expuși la o creștere mai mare a primei de asigurare de inundații au șanse cu 7-11% mai mari să-și înalțe locuința sau să facă un alt proiect care reduce riscul de inundație. Și aici costul asigurării mișcă acul, dar nu enorm. La un nivel, remarcă Solomon, „Reforma a făcut ce era menită să facă. Oamenii din locurile mai riscante chiar s-au mutat puțin și chiar și-au înălțat puțin mai mult casele. Doar că beneficiile astea sunt de circa 10 ori mai mici decât costurile.”",
+      "ÎNTOARCEREA VALULUI. Dincolo de a descoperi dinamica generală a adoptării asigurării de inundații, cercetătorii aduc încă o contribuție originală în această lucrare — recunoscând că noua politică nu e potrivită pentru problema „riscului de reclasificare” a proprietarilor. Adică, costurile asigurării de inundații ale proprietarilor se bazează pe cât de riscantă e zona în care se află locuința. Această evaluare a riscului se poate schimba în timp, pe măsură ce clima și condițiile locale se schimbă. Asta înseamnă că proprietarii pot vedea primele crescând chiar dacă rămân pe loc.",
+      "După ce au evaluat mai multe scenarii climatice între prezent și 2070, dezvoltate de oameni de știință, Gruber și Solomon au ajuns la concluzia că reclasificarea riscului, de una singură, ar justifica o subvenție NFIP de circa 15%.",
+      "„Dacă locuiești într-un loc care devine brusc foarte expus la inundații, iar prețurile asigurării de inundații reflectă riscul de inundație, atunci brusc vei avea o factură mare”, spune Gruber. „Și da, te poți muta ca s-o eviți, dar majoritatea oamenilor nu se mută. Deci ăsta e încă un dezavantaj al faptului că prețurile asigurării de inundații reflectă riscul de bază.”",
+      "Ambii co-autori au o preocupare profesională puternică pentru piețele de asigurări. Solomon a studiat o gamă largă de probleme legate de asigurări, iar o parte din cercetarea lui s-a concentrat pe riscuri climatice și dezastre naturale; Gruber a fost de multă vreme un expert de top în dinamica asigurărilor de sănătate, ale cărui studii și modelări au ajutat factorii de decizie să creeze modalități viabile de extindere a asigurării de sănătate în SUA.",
+      "Cercetătorii și-au construit analiza, în parte, cu îndrumare despre prognozele climatice de la cercetători din Departamentul de Științe ale Pământului, Atmosferei și Planetare al MIT, inclusiv Kerry Emanuel, profesor emerit de științe atmosferice, și Ali Sarhadi, fost postdoctorand la MIT, acum profesor asistent la School of Earth and Atmospheric Sciences a Georgia Tech.",
+      "„Cred că am învățat mai mult din lucrarea asta decât din orice altă lucrare pe care am scris-o”, spune Gruber, remarcând cât de mult par dinamica asigurării de inundații să sfideze așteptările. „Deci asta am găsit interesant. Poți avea lucrări care chiar îți schimbă toată perspectiva asupra unui lucru.”",
+      "Cu siguranță subiectul în sine va merita examinare continuă. Din 2015 până în 2024, au fost 1.400 de miliarde de dolari în pagube materiale provocate de dezastre naturale de tot felul, conform datelor guvernului federal. Pe măsură ce schimbările climatice avansează, problemele legate de protecția împotriva inundațiilor, reziliența zonelor de coastă și asigurarea de inundații vor deveni probabil tot mai importante.",
+      "„Cred că, în general, să ne gândim ce vom face în privința asigurării de proprietăți, atât asigurarea de inundații, cât și alte asigurări de proprietate, e cu adevărat interesant și un set important de probleme”, observă Gruber."
+    ]
+  }
+}
