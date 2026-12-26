@@ -1,0 +1,85 @@
+{
+  "slug": "vrancea-prognoza-cutremure-pi-ri-infp-colorado-kyoto",
+  "title": "Pot fi prezise cutremurele din Vrancea? O cercetătoare de la Universitatea Colorado Boulder și un seismolog de la Universitatea Kyoto și de la Institutul Național de Fizica Pământului au testat retrospectiv, pe catalogul seismic românesc din 1940-2023, două metode statistice — niciuna nu a ratat locul marilor cutremure din 1977, 1986, 1990 și 2024, dar cu multe alarme false la fiecare",
+  "seoTitle": "E adevărat că cutremurele se pot prezice? Ce arată un studiu",
+  "category": "Minți luminate",
+  "tara": "România",
+  "date": "2026-12-26",
+  "source": "Frontiers in Earth Science · Universitatea Colorado Boulder / Universitatea Kyoto / INFP",
+  "url": "https://doi.org/10.3389/feart.2026.1952640",
+  "dek": "Chiar în zilele de Crăciun 2026, presa română a relatat o nouă serie de cutremure resimțite în Vrancea, de peste 4 grade. Pe 22 decembrie 2026, cu câteva zile înainte, a apărut în Frontiers in Earth Science o lucrare semnată de Kristy F. Tiampo (CIRES, Universitatea Colorado Boulder) și Bogdan Enescu (Universitatea Kyoto și Institutul Național de Fizica Pământului, INFP), care testează exact întrebarea care revine după fiecare asemenea serie: se pot prezice cutremurele din Vrancea? Autorii au aplicat retrospectiv, pe catalogul seismic românesc din 1940 până în 2023, două metode statistice — indicele Pattern Informatics (PI) și metoda Relative Intensity (RI) — pe cele trei mari cutremure Vrancea din secolul trecut și pe cutremurul de 5,2 din 2024. Rezultatul e nuanțat: funcționează bine, dar cu multe alarme false, și nu e deloc genul de „prognoză” pe care îl asociem cu buletinul meteo.",
+  "mainVerdict": "Probat ce arată lucrarea: pentru cutremurele adânci din Vrancea (60-180 km), ambele metode au «nimerit» zona exactă a tuturor celor trei mari cutremure istorice (1977, 1986, 1990) și a cutremurului de 5,2 din 2024, cu scoruri statistice (PSS) foarte mari. Contestat: testul se bazează pe doar patru evenimente din toată istoria seismică a Romaniei, fiecare «lovitură» corectă vine la pachet cu alte 3 până la 20 de zone fals semnalate, scorurile mari sunt umflate de miile de zone unde, oricum, nu se întâmplă nimic, iar autorii spun explicit că nu e o predicție de tip zi-și-loc, ci o estimare a riscului pe mai mulți ani",
+  "probat": [
+    {
+      "text": "Lucrarea „Evaluation and optimization of seismicity-based earthquake forecasting methods in Romania” a apărut pe 22 decembrie 2026 în Frontiers in Earth Science (secțiunea Geohazards and Georisks), cu acces liber (CC BY 4.0). Autoare corespondentă: Kristy F. Tiampo, de la CIRES și Departamentul de Științe ale Pământului al Universității Colorado Boulder (SUA). Al doilea autor: Bogdan Enescu, de la Departamentul de Geofizică al Universității Kyoto (Japonia) și de la Institutul Național de Cercetare-Dezvoltare pentru Fizica Pământului (INFP), Măgurele-București. Finanțare: un acord de cooperare NOAA pentru Tiampo și o bursă JSPS KAKENHI (programul japonez MEXT pentru cercetarea hazardului seismic) plus proiectele românești NUCLEU-SOL4RISC (MCID) și AFROS (UEFISCDI) pentru Enescu. Autorii declară că nu au niciun conflict de interese; catalogul seismic folosit (ROMPLUS) e public, la infp.ro.",
+      "sources": [
+        {
+          "name": "Frontiers in Earth Science — lucrarea, acces liber",
+          "url": "https://doi.org/10.3389/feart.2026.1952640"
+        },
+        {
+          "name": "INFP — catalogul seismic românesc ROMPLUS (sursa de date)",
+          "url": "https://www.infp.ro/data/romplus.txt"
+        }
+      ]
+    },
+    {
+      "text": "Ce au testat: indicele Pattern Informatics (PI), introdus la începutul anilor 2000 și folosit mai întâi în California, apoi în Taiwan și la cutremurul din Kobe, Japonia, care măsoară cât de mult s-a schimbat local ritmul cutremurelor mici față de media istorică a zonei; și metoda Relative Intensity (RI), care se bazează pur pe cât de des s-au produs cutremure într-o zonă, în trecut, indiferent dacă ritmul s-a schimbat recent. Ambele au fost aplicate pe catalogul seismic românesc din 1940 până în 2023 și testate retrospectiv pe cele trei mari cutremure Vrancea din secolul trecut — 7,4 în 1977, 7,1 în 1986 și 6,9 în 1990 — cu «prognoze pe 5 ani» construite doar din date dinainte de fiecare cutremur. La final, autorii au făcut o prognoză «pseudo-prospectivă» pentru 2024-2029, folosind date doar până în 2023, verificată apoi cu singurul cutremur mai mare de magnitudine 5 produs de atunci: cel de 5,2, din 2024, la 133 de kilometri adâncime.",
+      "sources": [
+        {
+          "name": "Frontiers in Earth Science — secțiunile 3 (Methodology) și 4 (Results and discussion)",
+          "url": "https://doi.org/10.3389/feart.2026.1952640"
+        }
+      ]
+    },
+    {
+      "text": "Rezultatul principal, în cifre: pentru adâncimea 60-180 km — «țeava» aproape verticală unde se concentrează marile cutremure Vrancea — metodele au identificat (recall de 1,00, zero rateuri) exact zona fiecăruia dintre cele trei cutremure istorice, cu scoruri Peirce Skill Score (PSS, de la -1 la +1, unde 0 înseamnă «nu mai bun decât aruncatul banului») între 0,988 și 0,998, fără niciun fel de ajustare ulterioară. Pentru adâncimea de suprafață (0-100 km), unde se amestecă toate cutremurele crustale, scorurile au fost mult mai slabe — 0,39-0,58. Cutremurul de 5,2 din 2024 a căzut exact în zona pe care ambele metode o marcaseră cu risc ridicat pentru intervalul 2024-2029, deși autorii avertizează că un singur eveniment «nu validează» nimic.",
+      "sources": [
+        {
+          "name": "Frontiers in Earth Science — Tabelele 3 și 4 (Forecast statistics / Threshold optimization)",
+          "url": "https://doi.org/10.3389/feart.2026.1952640"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Scorurile mari ascund o rată de alarmă falsă mare. La adâncimea 60-180 km, pentru cutremurul din 1977, metoda PI a semnalat corect zona cutremurului (1 zonă adevărată, din circa 6.140 de zone evaluate pe harta Vranceii), dar a mai semnalat fals încă 21 de zone fără niciun cutremur mare; metoda RI, 36. Precizia (din câte zone semnalate chiar s-a produs un cutremur) a fost de 0,25 pentru PI și 0,16 pentru RI — adică, din patru zone «de risc» marcate, în medie doar una a avut dreptate. La suprafață (0-100 km), precizia a fost și mai mică: 0,04 pentru PI, 0,02 pentru RI.",
+      "sources": [
+        {
+          "name": "Frontiers in Earth Science — Tabelul 3, rândurile 60-180 km (1977) și 0-100 km",
+          "url": "https://doi.org/10.3389/feart.2026.1952640"
+        }
+      ]
+    },
+    {
+      "text": "Scorurile foarte mari de acuratețe și PSS sunt umflate de numărul uriaș de zone fără cutremur — lucru pe care autorii îl recunosc chiar în text: „valorile mari de acuratețe sunt puternic influențate de numărul mare de negative adevărate”. Cu alte cuvinte, din cele peste 6.100 de zone evaluate la fiecare test, doar 1-7 au avut un cutremur mare, iar metoda de a declara «nu va fi cutremur mare aici» pentru restul e, statistic, aproape mereu corectă — nu pentru că metoda e genială, ci pentru că marile cutremure sunt rare peste tot, inclusiv în Vrancea.",
+      "sources": [
+        {
+          "name": "Frontiers in Earth Science — secțiunea 4, discuția despre acuratețe și negative adevărate",
+          "url": "https://doi.org/10.3389/feart.2026.1952640"
+        }
+      ]
+    },
+    {
+      "text": "Eșantion de patru evenimente, iar «pragul optim» a fost ales știind deja unde a fost cutremurul. Testul retrospectiv acoperă doar trei cutremure istorice (1977, 1986, 1990) plus un singur test pseudo-prospectiv (2024) — autorii înșiși spun că «un singur eveniment nu validează prognoza» și că diferențele mici dintre metode «trebuie interpretate cu prudență». Scorurile aproape perfecte din Tabelul 4 apar după ce pragul de decizie a fost optimizat ca să maximizeze exact scorul pentru cutremurul deja cunoscut — o practică declarată explicit de autori, utilă ca exercițiu, dar circulară ca «dovadă» că metoda ar fi prezis evenimentul. Mai important, lucrarea nu face o predicție de tip zi-și-loc: distincția dintre «predicție» (ziua, locul și magnitudinea exactă) și «prognoză pe termen intermediar» (o hartă de risc pe 5 ani) există tocmai pentru că, din anii 1990, experimentul american Parkfield de predicție a eșuat, iar comunitatea seismologică a conchis că o predicție exactă ar putea fi, pur și simplu, imposibilă — de atunci, cercetarea s-a mutat pe estimarea probabilistică a riscului.",
+      "sources": [
+        {
+          "name": "Frontiers in Earth Science — secțiunea 1 (Introduction) și secțiunea 5 (Conclusion)",
+          "url": "https://doi.org/10.3389/feart.2026.1952640"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "De câte ori se zguduie Vrancea — iar de Crăciunul 2026 s-a zguduit din nou — apar două reacții la fel de greșite: ori „oamenii de știință puteau să ne spună dinainte, dar n-au vrut”, ori „nu se poate ști absolut nimic, e la mâna sorții”. Lucrarea asta arată a treia variantă, mai puțin spectaculoasă: se poate spune ceva, dar nu „cutremurul X va fi marți”, ci „în următorii cinci ani, zona asta de pe hartă are un risc mai mare decât restul” — și chiar și atunci, la fiecare zonă unde chiar se întâmplă ceva, mai apar alte câteva unde nu se întâmplă nimic. E diferența dintre un seismolog serios și un „profet” de pe rețele care anunță ziua exactă a următorului cutremur mare: primul își pune cifrele pe masă, cu tot cu alarmele false; al doilea, niciodată."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare științifică, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: lucrarea are acces liber (CC BY 4.0), dar e un articol tehnic de statistică seismologică, cu ecuații, tabele și curbe ROC — am tradus rezumatul, concluziile și cifrele din tabele, și am explicat termenii (PSS, precizie, recall) pentru cititorul care nu e seismolog. Regula secțiunii se respectă: link la original, limitele autorilor puse în față.\n\nContext editorial: lucrarea a fost aleasă azi pentru că Vrancea s-a zguduit din nou chiar în zilele de Crăciun 2026 (relatat de presa română), iar căutarea „cutremure românia” a urcat brusc pe Google Trends — exact genul de moment în care circulă, necontrolat, fie „se putea ști dinainte”, fie „nu se poate ști nimic”.\n\nCe s-a verificat: pagina lucrării din Frontiers in Earth Science (titlul, autorii, afilierile, data de 22 decembrie 2026, licența CC BY 4.0, finanțarea NOAA/JSPS-MEXT/NUCLEU-SOL4RISC/AFROS, declarația de lipsă a conflictului de interese), plus toate cifrele din Tabelele 3 și 4 (TP/FP/TN/FN, precizie, recall, PSS, prag optimizat) și din secțiunile Introducere și Concluzii. Ce am adăugat noi: distincția dintre „predicție” și „prognoză pe termen intermediar”, calculul ratei de alarmă falsă din cifrele brute ale tabelelor, și observația despre circularitatea pragului „optimizat”, toate explicite în textul lucrării, dar nu în titlurile care ar putea circula despre ea.",
+  "persoane": [
+    "Kristy F. Tiampo",
+    "Bogdan Enescu"
+  ],
+  "math": null
+}
