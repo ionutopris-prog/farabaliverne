@@ -1,0 +1,85 @@
+{
+  "slug": "cornell-toronto-ai-convingeri-false-expert-fact-checking",
+  "title": "Cornell, Toronto, Montreal, Western, Helsinki și Bar-Ilan: 1.730 de americani au discutat 5 minute cu ChatGPT-4o despre o convingere falsă pe care o aveau (fraudă electorală, pericolul nuclear etc.) — 29% s-au răzgândit, dar mult mai mulți atunci când credeau că vorbesc cu un expert uman, nu cu AI-ul",
+  "seoTitle": "AI schimbă convingeri false, dar mai bine ca „expert uman”",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-27",
+  "source": "PNAS Nexus",
+  "url": "https://doi.org/10.1093/pnasnexus/pgag399",
+  "dek": "Un consorțiu de cercetători de la Cornell, Universitatea din Toronto, Universitatea din Montreal, Western University, Universitatea Helsinki/CNRS și Universitatea Bar-Ilan a pus la test puterea de convingere a inteligenței artificiale: 1.730 de americani, fiecare cu cel puțin o convingere politică falsă sau nesusținută (de la frauda electorală din 2020 la ideea că energia nucleară e periculoasă), au purtat o conversație de câteva runde cu același model, GPT-4o. Diferența a fost doar o etichetă: unii credeau că vorbesc cu ChatGPT, alții cu un expert uman, alții cu un alt participant la sondaj care nu era de acord cu ei. La final, certitudinea a scăzut în toate cazurile, iar 29% dintre participanți și-au schimbat complet părerea — dar eticheta de „expert uman” a convins semnificativ mai mult decât eticheta „AI” sau „alt participant”, deși, în realitate, toată lumea vorbea cu același chatbot. Studiul a apărut în PNAS Nexus pe 25 noiembrie 2026, cu acces liber.",
+  "mainVerdict": "Probat ce arată studiul: conversația cu AI-ul a redus certitudinea convingerilor false la toți cei 1.730 de participanți, iar 29% au trecut complet de partea corectă — dar eticheta „expert uman” a funcționat mai bine decât eticheta „AI”, deși chatbotul era identic. Contestat/de reținut: eșantionul e din SUA, participanții știau că sunt într-un experiment, iar autorii spun explicit că nu știu CE anume din eticheta „AI” scade încrederea — doar că o scade",
+  "probat": [
+    {
+      "text": "Lucrarea „Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs” a apărut în PNAS Nexus pe 25 noiembrie 2026, cu acces liber (Creative Commons BY 4.0). Autori: Natasha Goel (Cornell University, autor principal), Thomas Bergeron (Université de Montréal), Blake Lee-Whiting (Western University), Thomas Galipeau și Danielle Bohonos (Universitatea din Toronto), M. T. Islam (Cornell University), Sonja Savolainen (CNRS și Universitatea Helsinki), Clareta Treger (Universitatea Bar-Ilan) și Eric D. Merkley (Universitatea din Toronto, autor senior).",
+      "sources": [
+        {
+          "name": "PNAS Nexus — lucrarea, cu acces liber",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    },
+    {
+      "text": "Metoda: 1.730 de cetățeni americani, fiecare identificat în prealabil ca având cel puțin o convingere politică falsă sau nesusținută (de la frauda electorală din 2020 la ideea că energia nucleară e un pericol major), au purtat o conversație pe mai multe runde cu un chatbot. Participanții au fost împărțiți aleatoriu în trei grupuri, fiecăruia spunându-i-se că vorbește cu: (1) ChatGPT-4o, (2) un expert uman în subiect, sau (3) un alt participant la sondaj care nu era de acord cu convingerea lor. În realitate, toate cele trei grupuri vorbeau cu ACELAȘI model AI, GPT-4o, instruit să-i convingă pe participanți să renunțe la convingerea falsă.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — rezumatul lucrării (abstract)",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        },
+        {
+          "name": "ScienceDaily — „Just 5 minutes with AI changed nearly 1 in 3 people's minds” (preluare a comunicatului, nu sursă primară)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+        }
+      ]
+    },
+    {
+      "text": "Rezultatul principal: certitudinea convingerii false a scăzut semnificativ în toate cele trei condiții, iar 29% dintre participanți au trecut complet de partea opusă, mai corectă. Dar mărimea efectului a depins de etichetă: conversațiile în care participantul credea că vorbește cu un expert uman au produs o scădere semnificativ mai mare a certitudinii decât cele etichetate „ChatGPT-4o” sau „alt participant”. Autorii nu au găsit dovezi că percepția cunoștințelor sau a obiectivității AI-ului ar explica diferența — adică nu e clar DE CE eticheta „uman” convinge mai mult, doar că o face.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — rezumatul lucrării, concluziile",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Nu am citit textul integral al lucrării (blocat la accesul direct în timpul documentării); ne bazăm pe rezumatul oficial publicat de PNAS Nexus, pe lista de autori și afilieri, și pe explicațiile din presa de popularizare științifică. Detaliile metodologice fine — exact cum au fost formulate convingerile false, câte runde a avut fiecare conversație, cum s-a măsurat „certitudinea” — nu apar în rezumat.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — pagina lucrării (acces liber, dar text integral neconsultat direct)",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    },
+    {
+      "text": "Participanții știau că sunt într-un experiment de cercetare, nu într-o conversație obișnuită de pe internet — ceea ce poate schimba cât de mult contează pentru ei eticheta „AI” față de o situație reală, în care cineva dă peste un chatbot din întâmplare, pe un site sau în mesagerie. Eșantionul e exclusiv american; nu știm dacă efectul „expert uman > AI” se repetă la fel în alte culturi sau sisteme politice.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — rezumatul lucrării, descrierea eșantionului (N=1.730 de americani)",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    },
+    {
+      "text": "Autorii înșiși spun că nu au găsit ce anume explică neîncrederea în AI — nu e nici cunoștința percepută, nici obiectivitatea percepută. Asta înseamnă că nu știm dacă rezultatul ține de o neîncredere specifică în AI ca atare, sau de altceva (de exemplu, suspiciunea că un AI etichetat ca atare are un „agendă” de corectare, pe care un „expert uman” anonim n-ar părea s-o aibă).",
+      "sources": [
+        {
+          "name": "PNAS Nexus — rezumatul lucrării, ultima frază",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Rezultatul ăsta ne privește direct, ca redacție de verificare a informației: dacă aceeași explicație, cuvânt cu cuvânt, convinge mai mult când pare să vină de la un „expert” decât când e etichetată clar „AI”, atunci eticheta contează la fel de mult ca argumentul — uneori mai mult. E un motiv în plus să spunem mereu clar, ca și până acum, cine sau ce a scris un text, nu doar ce scrie el. Dar și un motiv de prudență: un „expert” de pe internet poate fi la fel de fabricat ca un chatbot declarat; eticheta „uman” nu e, prin ea însăși, o garanție de adevăr, e doar un semnal la care creierul nostru răspunde mai bine."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la cercetarea mai multor universități, rezumată în română, cu link către lucrarea originală.\n\nDe ce e REZUMAT, nu traducere integrală: lucrarea are acces liber (CC BY), dar e un articol tehnic de psihologie politică, cu metodologie experimentală detaliată; am tradus rezumatul oficial și contextul din presa de popularizare, fără să reproducem corpul lucrării. Nu am putut deschide textul integral în timpul documentării (blocaj de acces), așa că ne-am limitat la ce se poate verifica din rezumat și din afilierile autorilor — o limită pe care o spunem explicit, nu o ascundem.\n\nCe s-a verificat: că lucrarea există în PNAS Nexus, cu titlul, cei nouă autori și afilierile lor (Cornell, Toronto, Montreal, Western, Helsinki/CNRS, Bar-Ilan), data publicării (25 noiembrie 2026) și licența CC BY 4.0. Ce am adăugat noi: observația că rezultatul e relevant direct pentru munca de verificare a informației, și limita legată de eșantionul exclusiv american și de contextul experimental declarat.",
+  "persoane": [
+    "Natasha Goel",
+    "Eric D. Merkley"
+  ],
+  "math": null
+}
