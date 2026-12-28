@@ -1,86 +1,103 @@
 {
-  "saptamana_de": "2026-09-28",
-  "nota": "Rulare cu acces de rețea restricționat (fără OpenAlex, fără fluxuri RSS universitare directe — doar căutare web). Plasa a fost mai îngustă decât cele 15-25 de candidați ceruți; sunt 10 candidați reali, verificați prin cel puțin două surse independente, nu 15-25. De semnalat fondatorului separat de acest top.",
+  "saptamana_incepand": "2026-12-28",
+  "generat": "2026-12-28T04:08:00Z",
+  "nota": "Top 10 candidați din plasa largă a zilei de luni (OpenAlex RO + nordice + universități mari, RSS MIT/Cambridge/Caltech/Wisconsin/Washington/Michigan/EPFL/KU Leuven, ScienceDaily). Ordonați după scorul de potrivire cu cererea (0-3); la egalitate, România > nordice > restul, și rezultat clar cu cifre > rezultat vag. #1 a fost scris azi.",
   "candidati": [
     {
-      "nr": 1,
-      "universitate": "World Weather Attribution (Imperial College London + Universitatea Utrecht)",
-      "rezultat": "Dezastrul din Nepal (Langtang Lirung, 26 aug. 2026, peste 1.451 morți): +5°C față de normal iulie-august, din care ~1,5°C atribuit încălzirii; ghețarul s-a retras cu 1-2,3%/an în ultimii 16 ani, față de 0,5%/an în ultimele 2 secole",
-      "licenta": "CC BY-NC-ND — rezumat",
-      "leaga_de": "climă + cutremur/dezastre naturale — cerere permanentă",
-      "status": "SCRIS AZI — pending/minti-nepal-himalaya-wwa"
-    },
-    {
-      "nr": 2,
-      "universitate": "Universitatea „Ștefan cel Mare” din Suceava",
-      "rezultat": "804 ani de inele de stejar (554 mostre): cel mai secetos an din România din ultimii 800 de ani a fost 1660, cel mai ploios 1315",
-      "licenta": "date pe Zenodo CC BY, articol AMS incert — rezumat",
-      "leaga_de": "secetă/climă România — prioritate România",
-      "status": "SCRIS AZI — pending/minti-suceava-stejari-800-ani"
-    },
-    {
-      "nr": 3,
-      "universitate": "University of Southern Denmark + Universitatea din Copenhaga + Queen Mary University of London",
-      "rezultat": "Meta-analiză pe 8 studii randomizate: rata de supradiagnosticare la mamografie e sub 5%, nu 30-50% cum se credea (JNCI, 14 sept. 2026)",
-      "licenta": "necunoscută — rezumat",
-      "leaga_de": "sănătate/cancer — cerere permanentă",
-      "status": "candidat pentru zilele următoare"
-    },
-    {
-      "nr": 4,
+      "rang": 1,
       "universitate": "MIT",
-      "rezultat": "Chatboții AI generează ușor răspunsuri, imagini și video înșelătoare despre alegeri, arată un studiu MIT (19 sept. 2026)",
-      "licenta": "MIT News — posibil integral (verifică nota de copyright a articolului)",
-      "leaga_de": "AI + dezinformare/alegeri",
-      "status": "candidat"
+      "rezultat": "Un sistem de AI (rețea neuronală + învățare prin recompensă) reduce uzura electrolizoarelor de hidrogen verde cu circa 60%, în teste de 200 de ore, ajustând pornirea/oprirea după prețul curentului",
+      "licenta": "integral (MIT News)",
+      "scor": 3,
+      "cautarea": "energie și prețuri / AI — PUBLICAT azi (mit-ai-electrolizor-hidrogen-verde-degradare-curent)",
+      "sursa": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
     },
     {
-      "nr": 5,
-      "universitate": "MIT (echipa prof. David Autor)",
-      "rezultat": "Avocați juniori de brevete care au folosit AI n-au arătat nicio îmbunătățire netă a competențelor (22 sept. 2026)",
-      "licenta": "MIT News — posibil integral",
-      "leaga_de": "AI + muncă/joburi",
-      "status": "candidat"
+      "rang": 2,
+      "universitate": "MIT",
+      "rezultat": "O formă rapidă de plasticitate (BTSP), văzută până acum doar în hipocamp, apare și în neocortex — ar explica de ce creierul adult poate învăța din una-două experiențe, nu din sute de repetiții",
+      "licenta": "integral (MIT News)",
+      "scor": 2,
+      "cautarea": "sănătate / creier, cum învățăm",
+      "sursa": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
     },
     {
-      "nr": 6,
-      "universitate": "universitate neconfirmată (raportat de presa științifică, ~sept. 2026)",
-      "rezultat": "Substanțele de curățenie parfumate reacționează cu ozonul din interior și formează miliarde-trilioane de nanoparticule ce pătrund adânc în plămâni",
+      "rang": 3,
+      "universitate": "Cambridge",
+      "rezultat": "Un implant pe nervi redă controlul vezicii și intestinului la animale cu leziune a măduvei spinării — pe animale, nu pe oameni",
+      "licenta": "rezumat (CC BY-NC-SA)",
+      "scor": 2,
+      "cautarea": "sănătate / paralizie, leziuni ale măduvei",
+      "sursa": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury"
+    },
+    {
+      "rang": 4,
+      "universitate": "MIT",
+      "rezultat": "Un studiu arată că majorarea subvențiilor la asigurarea de inundații pentru proprietari ar economisi bani statului american pe termen lung",
+      "licenta": "integral (MIT News)",
+      "scor": 2,
+      "cautarea": "bani / climă — specific SUA, de verificat relevanța pentru România",
+      "sursa": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+    },
+    {
+      "rang": 5,
+      "universitate": "MIT",
+      "rezultat": "O rută nouă de sinteză face producția de amoniac (bază pentru îngrășăminte) mai puțin dependentă de combustibili fosili",
+      "licenta": "integral (MIT News)",
+      "scor": 2,
+      "cautarea": "energie / agricultură",
+      "sursa": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221"
+    },
+    {
+      "rang": 6,
+      "universitate": "Caltech",
+      "rezultat": "LIGO, Virgo și KAGRA au detectat, cumulat, aproape 500 de semnale de unde gravitaționale de la începutul observațiilor",
       "licenta": "rezumat",
-      "leaga_de": "sănătate + calitatea aerului din casă",
-      "status": "candidat, necesită identificarea universității și a lucrării exacte"
+      "scor": 2,
+      "cautarea": "spațiu",
+      "sursa": "https://www.caltech.edu/about/news/ligo-virgo-and-kagra-detect-nearly-500-gravitational-wave-signals"
     },
     {
-      "nr": 7,
-      "universitate": "Copenhagen University Hospital (registru danez)",
-      "rezultat": "132.585 de pacienți cu diabet tip 2: statinele începute în primul an de la diagnostic reduc riscul de demență cu 15% (față de 10% la începere tardivă) — Lancet Regional Health Europe",
-      "licenta": "rezumat",
-      "leaga_de": "sănătate + Nordice",
-      "status": "candidat, dar publicat 27 aug. 2026 — mai vechi de 10 zile, de verificat dacă mai e „proaspăt” editorial"
+      "rang": 7,
+      "universitate": "Cambridge",
+      "rezultat": "Cercetătorii adună dovezi despre câteva dintre primele stele ale universului",
+      "licenta": "rezumat (CC BY-NC-SA)",
+      "scor": 2,
+      "cautarea": "spațiu",
+      "sursa": "https://www.cam.ac.uk/research/news/evidence-stacks-up-researchers-detail-some-of-the-universes-first-stars"
     },
     {
-      "nr": 8,
-      "universitate": "Stanford Medicine",
-      "rezultat": "Creierul uman s-ar fi dezvoltat din două sisteme celulare distincte, fuzionate evolutiv (21 sept. 2026)",
-      "licenta": "rezumat",
-      "leaga_de": "știință generală, cerere redusă",
-      "status": "candidat de nișă"
+      "rang": 8,
+      "universitate": "Universitatea din Oradea (Analele UO, Seria Geografie)",
+      "rezultat": "Indice compozit al vulnerabilității demografice a României între 1992 și 2025, pe mai multe dimensiuni (îmbătrânire, migrație, dependență)",
+      "licenta": "rezumat (acces liber diamond, dar jurnal regional de nișă)",
+      "scor": 2,
+      "cautarea": "pensii / demografie — bonus România",
+      "sursa": "https://doi.org/10.30892/auog.36203-945"
     },
     {
-      "nr": 9,
-      "universitate": "RIKEN (Japonia) + coautori internaționali",
-      "rezultat": "Obiectul interstelar 3I/ATLAS ar fi vechi de până la 12 miliarde de ani, format într-un mediu sărac în metale — Nature",
+      "rang": 9,
+      "universitate": "University of Washington",
+      "rezultat": "Copacii fac mai multă fotosinteză pe măsură ce crește nivelul de CO2 din atmosferă, pe date de teren, nu doar de laborator",
       "licenta": "rezumat",
-      "leaga_de": "spațiu — subiect viral tot anul, bun pentru combaterea teoriilor „e navă extraterestră”",
-      "status": "candidat, dar lucrarea a apărut în iunie 2026 — vechi pentru „săptămâna asta”, rămâne valabil ca subiect de fond"
+      "scor": 1,
+      "cautarea": "climă",
+      "sursa": "https://www.washington.edu/news/2026/12/18/trees-ramp-up-photosynthesis-in-response-to-rising-co2-levels/"
     },
     {
-      "nr": 10,
-      "universitate": "universități islandeze/nordice (context: pășunat sub-arctic)",
-      "rezultat": "Abandonarea pășunatului a redus carbonul din sol, față de pășunatul continuu, în pajiști sub-arctice din Islanda",
-      "licenta": "rezumat",
-      "leaga_de": "climă/agricultură, cerere redusă",
-      "status": "candidat de nișă, nordic — de aprofundat dacă fondatorul vrea neapărat un subiect nordic pe energie/climă"
+      "rang": 10,
+      "universitate": "MIT",
+      "rezultat": "Bacterii inginerite transformă compuși derivați din deșeuri de plastic în riboflavină, beta-caroten și proteină bovină — ingrediente alimentare, nu plastic reciclat clasic",
+      "licenta": "integral (MIT News)",
+      "scor": 1,
+      "cautarea": "alimentație / mediu",
+      "sursa": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
     }
+  ],
+  "respinse_scor_0_1_nu_in_top": [
+    "EPFL — materiale mai valoroase din lemn (niciun demand direct)",
+    "MIT — nanoparticule pentru distrofie musculară (boală rară, de nișă)",
+    "MIT — arhitectura sinapselor (neuroștiință generală, fără demand direct)",
+    "Cambridge — brațul robotic „Third Thumb” (curiozitate, fără demand)"
   ]
 }
