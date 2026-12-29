@@ -1,0 +1,89 @@
+{
+  "slug": "sua-retea-electrica-criza-liniilor-transmisie-carnegie-mellon-ucsd-science",
+  "title": "SUA construiește doar a zecea parte din liniile electrice de înaltă tensiune de care are nevoie, arată trei cercetători de la Carnegie Mellon și UC San Diego: aproximativ 500 de mile pe an, față de cele 5.000 estimate ca necesare, iar blocajul principal e politic, nu tehnologic",
+  "seoTitle": "Rețeaua electrică din SUA: de ce nu ține pasul cu cererea",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-29",
+  "source": "Science (Policy Forum) · Carnegie Mellon University · UC San Diego",
+  "url": "https://doi.org/10.1126/science.aeh4460",
+  "dek": "Mașinile electrice, centrele de date pentru inteligența artificială și electrificarea industriei cresc cererea de curent în SUA mai repede decât poate rețeaua s-o ducă. Într-un text de tip „Policy Forum”, publicat în revista Science pe 12 noiembrie 2026, Madeline Yozwiak și M. Granger Morgan (Carnegie Mellon) și David G. Victor (UC San Diego) arată că SUA continentală a adăugat, în ultimii cinci ani, în medie doar circa 500 de mile de linii de înaltă tensiune pe an, față de cele aproximativ 5.000 de mile anual pe care studiile le consideră necesare ca să tripleze rețeaua interregională până în 2050. Concluzia lor: problema nu e că nu există tehnologia, ci că aprobarea unei linii noi trece prin agenții federale, guverne de stat, autorități locale și companii private, fiecare cu interesele ei, iar asta blochează proiectele.",
+  "mainVerdict": "Probat ce susțin autorii și ce confirmă comunicatele celor două universități: ritmul de construcție (circa 500 mile/an), estimarea de nevoie (circa 5.000 mile/an), sursele cererii în creștere și blocajele instituționale enumerate. Contestat/incomplet: textul e un eseu de opinie și politică publică („Policy Forum”), nu o măsurătoare originală; cifra de „5.000 de mile anual” vine din alte studii citate, nu dintr-un calcul propriu al autorilor; lucrarea nu dă cifre despre cât ar crește facturile românilor sau europenilor — e despre rețeaua americană, nu despre România",
+  "probat": [
+    {
+      "text": "Textul „Fixing the power transmission crisis” a apărut în secțiunea Policy Forum a revistei Science pe 12 noiembrie 2026 (Science, vol. 394, nr. 6825, p. 722), semnat de Madeline Yozwiak și M. Granger Morgan, de la Departamentul de Inginerie și Politici Publice al Carnegie Mellon University, și David G. Victor, profesor la Școala de Politici și Strategie Globală a University of California San Diego (afiliat și la Carnegie Mellon și la Brookings Institution). Revista e cu abonament; redacția a citit rezumatul lucrării și comunicatele oficiale ale celor două universități, nu textul integral.",
+      "sources": [
+        {
+          "name": "Science — pagina lucrării (abonament)",
+          "url": "https://doi.org/10.1126/science.aeh4460"
+        },
+        {
+          "name": "UC San Diego Today — comunicatul oficial, cu citate de la David Victor",
+          "url": "https://today.ucsd.edu/story/why-isnt-the-u.s-building-the-power-lines-it-needs"
+        }
+      ]
+    },
+    {
+      "text": "Cifrele centrale: în ultimii cinci ani, SUA continentală a adăugat în medie circa 500 de mile (cca 800 km) de linii de transport de înaltă tensiune pe an. Studiile citate de autori arată că, pentru a tripla rețeaua de transport interregională până în 2050 și a face față cererii viitoare, ar fi nevoie de circa 5.000 de mile (cca 8.000 km) pe an — adică SUA construiește azi cam a zecea parte din ritmul necesar. Liniile de înaltă tensiune sunt „autostrăzile” sistemului electric: cu cât rețelele regionale sunt mai bine conectate, cu atât energia poate circula mai ușor dintr-o zonă în alta când apare un deficit local, ceea ce reduce riscul de pene majore și, arată studiile citate, poate reduce costurile pentru consumatori.",
+      "sources": [
+        {
+          "name": "UC San Diego Today — cifrele de 500 vs. 5.000 de mile anual",
+          "url": "https://today.ucsd.edu/story/why-isnt-the-u.s-building-the-power-lines-it-needs"
+        },
+        {
+          "name": "ScienceDaily — reluarea comunicatului, cu aceleași cifre",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005339.htm"
+        }
+      ]
+    },
+    {
+      "text": "Ce crește cererea: mai multe mașini electrice, pompe de căldură, electrificarea industriei grele și, mai ales, creșterea rapidă a centrelor de date pentru inteligența artificială. Autorii spun că blocajul nu e tehnologic — există tehnologii ca liniile de curent continuu de înaltă tensiune, îngropate de-a lungul autostrăzilor și căilor ferate, sau conductoare „low-sag” care măresc capacitatea liniilor existente —, ci instituțional: nu există o strategie națională, deciziile sunt împărțite între companii de utilități, operatori regionali de rețea și guverne de stat și federale, fiecare nivel putând bloca sau întârzia un proiect, iar companiile de utilități existente au uneori un interes financiar să limiteze conexiunile cu alte regiuni, care le-ar aduce concurență. David Victor, citat de UC San Diego: „nu există o strategie națională”; „tehnologia poate atenua o parte din politică […], dar tehnologia singură nu va crea o strategie națională”. Autorii propun o comisie prezidențial-congresională pentru transmisie, nu un plan-cadru federal unic.",
+      "sources": [
+        {
+          "name": "UC San Diego Today — citatele lui David Victor și lista de bariere",
+          "url": "https://today.ucsd.edu/story/why-isnt-the-u.s-building-the-power-lines-it-needs"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 E un text de opinie și politică publică („Policy Forum”), nu un studiu cu măsurători noi. Autorii sintetizează și argumentează pe baza unor studii și date deja publicate de alții (inclusiv estimări ale Departamentului Energiei al SUA), nu prezintă un experiment sau un model propriu. Cifra „5.000 de mile pe an” e o estimare de nevoie viitoare, nu o măsurătoare; alte studii ar putea da alt număr, în funcție de ipotezele despre cât va crește cererea de curent.",
+      "sources": [
+        {
+          "name": "UC San Diego Today — formularea „studies suggest”",
+          "url": "https://today.ucsd.edu/story/why-isnt-the-u.s-building-the-power-lines-it-needs"
+        }
+      ]
+    },
+    {
+      "text": "Lucrarea e despre SUA, nu despre România sau Europa. Structura instituțională descrisă (agenții federale, guverne de stat, operatori regionali, companii private) e specifică sistemului american; România și UE au propriile blocaje la liniile de transport (de exemplu interconectări transfrontaliere), dar mecanismele nu sunt identice și lucrarea nu le discută.",
+      "sources": [
+        {
+          "name": "Science — rezumatul lucrării",
+          "url": "https://doi.org/10.1126/science.aeh4460"
+        }
+      ]
+    },
+    {
+      "text": "Niciuna dintre sursele citate nu dă o cifră în dolari sau euro pentru cât ar crește sau scădea factura unui consumator obișnuit dacă se construiesc liniile propuse. Comunicatul Carnegie Mellon spune doar că liniile noi „vor fi scumpe” și că facturile ar putea crește pentru unii consumatori, fără sumă.",
+      "sources": [
+        {
+          "name": "Carnegie Mellon University — pagina despre inițiativa de transmisie",
+          "url": "https://www.cmu.edu/work-that-matters/energy-innovation/building-robust-transmission-capacity-necessary-power"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "E un articol despre America, dar mecanismul descris e universal: o rețea electrică se construiește pe linii care trec, fizic, prin curțile, județele și intereselele mai multor oameni deodată, și fiecare dintre ei poate spune nu. Când auzim că „prețul la curent crește” sau că „nu avem destulă energie regenerabilă conectată la rețea”, răspunsul tehnic există deseori de ani de zile; ce lipsește e cine să decidă, și cine să plătească, între atâția care au, fiecare, un motiv să întârzie. Trei cercetători americani au scris zece rânduri dense ca să spună exact asta despre propria lor țară — și cititorul român poate să se întrebe singur unde seamănă rețeaua noastră cu asta, și unde nu."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare (Policy Forum) din revista Science, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: Science e o revistă cu abonament, iar comunicatele celor două universități (UC San Diego, Carnegie Mellon) nu sunt nici ele texte cu permisiune de traducere integrală (politica lor nu e ca a MIT News). Am citit rezumatul lucrării de pe pagina Science și comunicatele oficiale ale ambelor universități, am tradus și am explicat termenii, cu citate scurte, nu text integral.\n\nCe s-a verificat: că lucrarea există în Science cu titlul, autorii și afilierile citate, data (12 noiembrie 2026), cifrele de 500 și 5.000 de mile pe an, și citatele lui David Victor din comunicatul UC San Diego. Ce am adăugat noi: punctul că textul e opinie/politică publică, nu o măsurătoare nouă, și că nu se referă la România sau Europa — distincții care nu apar explicit în titlurile presei care a reluat comunicatul.",
+  "persoane": [
+    "David G. Victor",
+    "M. Granger Morgan"
+  ],
+  "math": null
+}
