@@ -1,0 +1,81 @@
+{
+  "slug": "ai-chatbot-credinte-false-expert-uman-pnas-nexus",
+  "title": "Un experiment cu 1.730 de americani: un chatbot a redus convingerea în zece credințe false sau nesusținute — frauda electorală din 2020, pericolul nuclear, vaccinul ROR și altele — dar a funcționat mai bine când oamenii credeau că vorbesc cu un expert uman, nu cu „ChatGPT”",
+  "seoTitle": "Chatbot AI: o treime renunță la o credință falsă în 5 minute",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-30",
+  "source": "PNAS Nexus · Universitatea din Toronto, Cornell, Montréal, Western Ontario, Helsinki, Bar-Ilan",
+  "url": "https://doi.org/10.1093/pnasnexus/pgag399",
+  "dek": "O echipă de politologi de la nouă universități — Toronto, Cornell, Montréal, Western Ontario, Helsinki și Bar-Ilan — a pus 1.730 de americani să discute cinci minute, în scris, despre o credință falsă sau nesusținută pe care o aveau deja: frauda electorală amplă din 2020, pericolul energiei nucleare, vaccinarea anti-COVID, cauzele umane ale încălzirii globale și alte șase. Toți au vorbit, de fapt, cu același chatbot, bazat pe GPT-4o, instruit să-i convingă. Diferă doar eticheta: unora li s-a spus că vorbesc cu „ChatGPT”, altora că vorbesc cu un expert uman, altora că vorbesc cu un alt participant la sondaj care nu e de acord cu ei. Rezultatul, publicat în PNAS Nexus pe 22 decembrie 2026, cu acces liber: aproape o treime au trecut complet de partea afirmației corecte — dar eticheta „expert uman” a funcționat mai bine decât eticheta „AI”.",
+  "mainVerdict": "Probat ce arată experimentul: conversația de cinci minute cu chatbotul a redus certitudinea în credința falsă la toate cele trei etichete, iar 29% dintre participanți au trecut complet de partea afirmației corecte. Contestat: eticheta „expert uman” (33%) a funcționat mai bine decât eticheta „ChatGPT” (29%) și decât eticheta „coleg de sondaj” (25%); n-a existat niciun grup-martor fără conversație; aproape 70% dintre oameni nu și-au schimbat deloc convingerea, iar rezistența a fost cea mai mare la schimbarea climei și la vaccinul anti-COVID",
+  "probat": [
+    {
+      "text": "Lucrarea „Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs” a apărut în PNAS Nexus (publicația-soră a revistei PNAS, a Academiei Naționale de Științe a SUA) pe 22 decembrie 2026, cu acces liber (CC BY). Autori: Natasha Goel (Cornell), Thomas Bergeron (Université de Montréal), Blake Lee-Whiting (Western Ontario), Thomas Galipeau, Danielle Bohonos și Eric Merkley (toți trei de la Universitatea din Toronto), Md Mujahedul Islam (Cornell), Sonja Savolainen (Universitatea Helsinki / CNRS Franța) și Clareta Treger (Universitatea Bar-Ilan, Israel). Studiul a fost preînregistrat; autorii declară că n-au primit finanțare specifică pentru el și că nu au conflicte de interese.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — pagina lucrării, acces liber",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    },
+    {
+      "text": "Metoda: 1.730 de cetățeni americani au indicat, la începutul sondajului, pe care dintre zece credințe false sau nesusținute le aveau și cât de siguri erau pe ele. Lista avea două seturi, câte cinci pe fiecare „tabără”: pentru alegători de dreapta — riscul avortului în clinică, negarea cauzelor umane ale încălzirii globale, frauda electorală amplă din 2020, rate exagerate de criminalitate la imigranți, pericolul vaccinului anti-COVID; pentru alegători de stânga — pericolul energiei nucleare, coluziunea campaniei Trump cu Rusia în 2016, ideea că firmele farmaceutice ascund „leacuri naturale”, frauda electorală la alegerile din 2000 și 2004 (de data asta atribuită republicanilor) și durabilitatea agriculturii ecologice. Fiecărui participant i s-a atribuit, la întâmplare, UNA dintre credințele false pe care el însuși o bifase, apoi a purtat până la cinci runde de conversație în scris cu un chatbot bazat pe GPT-4o, instruit să-l convingă de varianta susținută de dovezi.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — Tabelul 1 și secțiunea de metodă",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    },
+    {
+      "text": "Singura variabilă manipulată a fost eticheta, nu conținutul: fiecare participant a fost repartizat la întâmplare să creadă că discută cu „ChatGPT”, cu „un expert uman” pe temă sau cu „un alt participant la sondaj” care nu e de acord cu el — toți au primit, de fapt, aceleași răspunsuri de la același chatbot. Certitudinea în credința falsă a scăzut în toate cele trei condiții. Per total, 29% dintre participanți au ajuns să treacă complet de partea afirmației susținute de dovezi. Pe etichete, procentul a fost mai mare la „expert uman” (33%) decât la „ChatGPT” (29%) și decât la „coleg de sondaj” (25%), diferența față de etichetă fiind statistic semnificativă pentru eticheta de expert. Cât de „informat” sau „obiectiv” părea chatbotul pentru fiecare participant nu a schimbat mărimea efectului.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — rezultate, Figura 2B",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 N-a existat niciun grup-martor care să nu discute deloc. Autorii măsoară scăderea certitudinii înainte-după, în interiorul fiecărui participant, ceea ce nu poate exclude complet „regresia către medie” (oamenii foarte siguri la început tind oricum să pară mai puțin siguri la a doua măsurătoare) sau un „efect de complezență” (participantul spune ce crede că vrea să audă cercetătorul). Autorii înșiși scriu asta ca limită, nu noi.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — secțiunea de limite",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    },
+    {
+      "text": "Testul de verificare a etichetei (dacă participantul a crezut cu adevărat povestea) a trecut la rate foarte diferite: 95,2% la „ChatGPT”, 74,1% la „expert uman”, 65,6% la „coleg de sondaj”. Cu alte cuvinte, un sfert până la o treime dintre oamenii din condițiile „expert” și „coleg” n-au crezut minciuna experimentală despre cu cine vorbesc, iar eșantioanele rămase, după eliminarea lor, nu mai sunt direct comparabile între etichete. Experimentul s-a bazat pe înșelarea participanților despre identitatea interlocutorului, iar la condiția „ChatGPT” răspunsurile au venit fără nicio întârziere de tastare, ceea ce putea face etichetele „om” mai puțin credibile oricum.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — secțiunea de metodă și de limite",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    },
+    {
+      "text": "Aproape 70% dintre participanți NU și-au schimbat deloc convingerea, iar rezistența a fost cea mai mare la credința despre schimbarea climatică și la cea despre vaccinul anti-COVID — exact domeniile unde identitatea politică e cel mai strâns legată de convingere. Fiindcă seturile de credințe au fost diferite pentru stânga și pentru dreapta, autorii nu pot separa complet efectul conversației de efectul subiectului în sine; iar democrații au fost majoritari în eșantionul care a primit tratamentul. Testele prin care au verificat dacă „încrederea generală în AI” explică de ce unii se lasă convinși mai ușor n-au ieșit concludente — efectul minim pe care l-ar fi putut detecta statistic era oricum mare.",
+      "sources": [
+        {
+          "name": "PNAS Nexus — discuție și limite",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag399"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Ironia experimentului e că singurul lucru care s-a schimbat de la o condiție la alta a fost o minciună spusă de cercetători: cine vorbește, de fapt, nu s-a schimbat niciodată. Și totuși eticheta a contat — oamenii au cedat mai ușor în fața unui „expert uman” decât în fața unui „AI”, deși primeau exact aceleași cuvinte. Concluzia utilă nu e „AI-ul schimbă minți”, ci una mai incomodă pentru oricine vrea să automatizeze combaterea dezinformării: eticheta de încredere contează cel puțin la fel de mult ca argumentul, iar încrederea aia nu se cumpără doar cu precizia răspunsurilor. Site-ul ăsta a pornit exact de la ideea că argumentul și sursa trebuie arătate limpede, nu asumate — experimentul de mai sus arată, din întâmplare, de ce."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la o lucrare științifică, cu link către original.\n\nDe ce e REZUMAT, nu traducere integrală: lucrarea e cu acces liber (CC BY), dar e un articol tehnic de psihologie politică, cu tabele, teste statistice și o secțiune de metodă amplă; am tradus și explicat părțile relevante pentru cititorul care nu a citit lucrarea, cu link către original pentru oricine vrea detaliile statistice complete.\n\nCe s-a verificat: pagina lucrării din PNAS Nexus (titlul, cei nouă autori și afilierile lor la nouă instituții din cinci țări, data publicării — 22 decembrie 2026 —, licența CC BY, lipsa finanțării specifice și a conflictelor de interese declarate), numărul de participanți, cele zece credințe testate și procentele exacte pe fiecare etichetă. Ce am adăugat noi, din aceeași lucrare, dar care nu apare în titlurile care circulă despre studiu: ratele diferite de trecere a testului de verificare a etichetei, absența unui grup-martor și faptul că aproape șapte din zece oameni n-au cedat deloc. Nu decretăm că „AI-ul combate dezinformarea” — arătăm exact ce a măsurat studiul și unde se oprește măsurătoarea.",
+  "persoane": [
+    "Natasha Goel",
+    "Eric Merkley"
+  ],
+  "math": null
+}
