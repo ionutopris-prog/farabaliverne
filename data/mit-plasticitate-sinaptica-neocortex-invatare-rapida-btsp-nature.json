@@ -1,0 +1,127 @@
+{
+  "slug": "mit-plasticitate-sinaptica-neocortex-invatare-rapida-btsp-nature",
+  "title": "MIT: neuronii din neocortexul șoarecilor își schimbă legăturile după o singură expunere, prin „potențiale de platou” care durează până la 1,5 secunde — un mecanism văzut până acum doar în hipocamp, nu în scoarța unde gândim",
+  "seoTitle": "Creierul adult învață repede: ce arată un studiu MIT",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2026-12-23",
+  "source": "MIT News · Nature",
+  "url": "https://www.nature.com/articles/s41586-026-11327-4",
+  "dek": "Teoria dominantă despre cum învață creierul, plasticitatea dependentă de sincronizarea impulsurilor (STDP), cere ca doi neuroni conectați să se activeze la o distanță de 10-20 de milisecunde, repetat de circa o sută de ori — ceea ce nu explică de ce un adult poate reține ceva din una sau două experiențe. O echipă de la MIT, condusă de Mark Harnett, a înregistrat neuroni din cortexul vizual al șoarecilor în timp ce urmăreau filmulețe scurte și a găsit un alt mecanism, „plasticitatea sinaptică pe scara de timp comportamentală” (BTSP), bazat pe semnale electrice lungi, de la zeci de milisecunde la 1,5 secunde. Până acum, BTSP fusese văzut doar în hipocamp. Publicat în Nature pe 23 decembrie 2026.",
+  "mainVerdict": "Probat ce arată studiul: la șoareci, în cortexul vizual, neuronii din stratul 5 își schimbă conexiunile imediat după un singur „potențial de platou”, iar blocarea acestor semnale oprește învățarea unei asocieri noi. Contestat/limitat: doar șoareci, doar cortex vizual, doar un strat de neuroni din cele șase ale scoarței, fără mecanism molecular explicat și fără nicio cifră publică despre câți șoareci sau câte sesiuni au intrat în calcul",
+  "probat": [
+    {
+      "text": "Lucrarea „Dendritic plateau potentials drive rapid plasticity and learning in the neocortex” a apărut în Nature pe 23 decembrie 2026. Autor senior: Mark Harnett, profesor asociat la Departamentul de Creier și Științe Cognitive al MIT, membru al Institutului McGovern pentru Cercetarea Creierului. Autori principali: Courtney Yaeger, cercetătoare științifică la Institutul McGovern, și Raúl Mojica Soto-Albors, doctorat MIT din 2025, acum cercetător postdoctoral. Finanțare: o bursă a Fundației de Cercetare în Științe ale Vieții, o bursă „Emilio Bizzi”, o bursă MathWorks, o bursă „Friends of the McGovern Institute”, un premiu al Fundației Vallee și Institutele Naționale de Sănătate (NIH) din SUA.",
+      "sources": [
+        {
+          "name": "MIT News — articolul din 23 decembrie 2026 (tradus integral mai jos)",
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+        },
+        {
+          "name": "Nature — pagina lucrării",
+          "url": "https://www.nature.com/articles/s41586-026-11327-4"
+        }
+      ]
+    },
+    {
+      "text": "Ce se credea până acum: teoria dominantă, „plasticitatea dependentă de sincronizarea impulsurilor” (STDP), cere ca impulsurile electrice din doi neuroni conectați să cadă la 10-20 de milisecunde distanță, repetat de aproximativ o sută de ori, ca să se întărească sau să se slăbească legătura dintre ei. Harnett spune că acest tipar de precizie nu se vede la animale adulte treze, iar STDP nu poate explica învățarea dintr-o singură experiență sau din câteva.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunea „Behavioral timescales”",
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+        }
+      ]
+    },
+    {
+      "text": "Ce au găsit: înregistrând electric neuroni din cortexul vizual al șoarecilor care urmăreau filmulețe scurte, echipa a observat „potențiale de platou” — semnale electrice lungi, de la zeci de milisecunde până la 1,5 secunde, mult mai lungi decât impulsurile obișnuite — mult mai des decât se aștepta. Când apărea un platou, acordajul neuronului se schimba imediat, iar conexiunile sinaptice active în acel moment se întăreau: plasticitate „dintr-o singură lovitură”, fenomen văzut până acum doar în hipocamp (unde ajută la învățarea rapidă a hărților spațiale).",
+      "sources": [
+        {
+          "name": "MIT News — secțiunea cu experimentul pe cortexul vizual",
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+        }
+      ]
+    },
+    {
+      "text": "Testul de învățare: șoarecii au fost antrenați să asocieze un filmuleț cu o recompensă; când cercetătorii au schimbat recompensa pe un filmuleț nou, nevăzut, platourile au devenit mult mai frecvente în neuronii implicați, exact în perioada în care animalul învăța noua asociere. Când echipa a blocat platourile cu optogenetică (o tehnică ce oprește selectiv semnalul cu lumină), șoarecii nu au mai putut învăța noua asociere — semn că platourile, deci BTSP, sunt necesare pentru învățare, nu doar însoțesc procesul.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunea „Necessary for learning”",
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Doar șoareci, doar cortexul vizual. Scoarța cerebrală are șase straturi de neuroni la toate mamiferele, iar platourile au apărut exclusiv în stratul 5 — stratul care de obicei adună informație din celelalte straturi și o trimite mai departe în creier. Cercetătorii înșiși spun că urmează să vadă dacă același mecanism apare și în alte zone ale neocortexului și în celelalte straturi; deocamdată nu știu.",
+      "sources": [
+        {
+          "name": "MIT News — ultimele paragrafe, planurile echipei",
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+        }
+      ]
+    },
+    {
+      "text": "Lipsesc cifrele de bază. Textul MIT spune că platourile au fost „surprinzător de frecvente” și că au „crescut” după schimbarea recompensei, dar nu dă niciun număr: câți șoareci, câți neuroni, câte sesiuni de înregistrare. Nu s-a explicat nici mecanismul molecular din spatele plasticității — doar efectul electric și comportamental.",
+      "sources": [
+        {
+          "name": "MIT News — formulările fără cifre din tot articolul",
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+        }
+      ]
+    },
+    {
+      "text": "Nu e un studiu pe oameni și nu spune nimic direct despre boli ale memoriei. Autorii speră ca descoperirea să ajute la înțelegerea tulburărilor cognitive și la construirea unor rețele neuronale artificiale „mai asemănătoare creierului” — dar astea sunt direcții viitoare de cercetare, nu rezultate din acest studiu.",
+      "sources": [
+        {
+          "name": "MIT News — ultimul paragraf înainte de finanțare",
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "Ideea că adultul „nu mai învață ca un copil” are un sâmbure adevărat (creierul copiilor e mai plastic în multe privințe) și un sâmbure exagerat: aici cinci neurologi de la MIT arată că, măcar într-un strat de neuroni din cortexul vizual al șoarecelui, creierul adult poate rescrie o conexiune dintr-o singură experiență, cu un semnal electric care durează până la o secundă și jumătate — nu diferit de felul în care hipocampul învață o hartă nouă în câteva secunde. Nu înseamnă că poți învăța chineză într-o seară; înseamnă că mecanismul biologic al învățării rapide există și în scoarța unde gândim, nu doar în zona memoriei. Restul — cât de des, în ce condiții, la oameni sau nu — rămâne de arătat."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la cercetarea unei universități, tradusă integral în română, cu link către original.\n\nDe unde vine: MIT News, redacția Institutului de Tehnologie din Massachusetts, articol semnat de Anne Trafton, publicat pe 23 decembrie 2026. Republicat conform politicii lor de reutilizare pentru text (titlu, subtitlu, semnătura autorului și citarea „MIT News” cu link la original), cu mențiunea „Reprinted with permission of MIT News” la final. Fotografiile lor NU sunt preluate.\n\n🔴 Ce trebuie știut: e textul instituției despre propria cercetare, nu lucrarea din Nature, care e cu abonament. Cifrele care lipsesc din textul MIT (numărul de șoareci, de neuroni, de sesiuni) lipsesc și aici.\n\nCe s-a verificat: că lucrarea există în Nature cu titlul citat, autorii, afilierile și data. Ce am adăugat noi: că efectul s-a văzut doar într-un strat de neuroni, doar în cortexul vizual, doar la șoareci, și că nu există încă niciun mecanism molecular explicat — lucruri care sunt în textul MIT, dar nu ies în evidență la o citire rapidă.",
+  "persoane": [
+    "Mark Harnett",
+    "Courtney Yaeger"
+  ],
+  "math": null,
+  "traducere": {
+    "titlu": "Study may explain how the adult brain can learn new information quickly",
+    "publicatie": "MIT News",
+    "autor": "Anne Trafton, MIT News",
+    "data": "23 decembrie 2026",
+    "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+    "nota_sus": "Titlul în română: „Un studiu ar putea explica de ce creierul adult poate învăța repede informații noi”. Subtitlul original: „Oamenii de știință de la MIT au găsit o formă rapidă de plasticitate sinaptică în neocortexul creierului adult.”",
+    "nota_jos": "Reprinted with permission of MIT News (http://news.mit.edu/). Traducerea în limba română aparține redacției Fără Baliverne.",
+    "paragrafe": [
+      "De peste 50 de ani, neurologii știu că neuronii își pot întări sau slăbi conexiunile cu alți neuroni. Acest fenomen, numit plasticitate sinaptică, este ceea ce permite creierului să învețe și să stocheze informații noi.",
+      "Un studiu nou de la MIT a descoperit o formă puternică și rapidă de plasticitate în neocortex, stratul cel mai exterior al creierului, unde au loc procesele cognitive de ordin superior. Rezultatele, publicate astăzi în Nature, oferă o explicație pentru modul în care creierul adult poate învăța rapid informații noi.",
+      "„Cortexul se poate schimba foarte repede, asemănător hipocampului, lucru pe care cred că nu l-am apreciat pe deplin până acum”, spune Courtney Yaeger, cercetătoare științifică la Institutul McGovern pentru Cercetarea Creierului al MIT. „Acest tip de învățare este incredibil de rapid în comparație cu felul în care ne gândeam până acum la ce face cortexul pentru a învăța și a consolida amintirile.”",
+      "Mark Harnett, profesor asociat la Departamentul de Creier și Științe Cognitive al MIT și membru al Institutului McGovern, este autorul senior al lucrării. Cercetătoarea științifică Courtney Yaeger și cercetătorul postdoctoral Raúl Mojica Soto-Albors, doctorat MIT din 2025, sunt autorii principali.",
+      "SCĂRI DE TIMP COMPORTAMENTALE. Mecanismele prin care conexiunile dintre neuroni, numite sinapse, își schimbă puterea în timpul învățării rămân slab înțelese. Teoria dominantă în domeniu este cunoscută ca plasticitate dependentă de sincronizarea impulsurilor (STDP). STDP depinde de sincronizarea precisă a impulsurilor — scurte vârfuri în voltajul electric al unui neuron, care reprezintă „moneda” comunicării neuronale.",
+      "Când impulsurile din neuronii conectați apar la o distanță de 10 până la 20 de milisecunde unul de altul, repetat (de circa o sută de ori), ele pot declanșa mecanisme intracelulare care întăresc sau slăbesc conexiunile sinaptice dintre celule.",
+      "Acest proces bazat pe sincronizarea impulsurilor stă la baza majorității modelelor biologice ale învățării. Este probabil și un factor-cheie în dezvoltarea neuronală, pe măsură ce creierele în creștere se „cablează” prin experiență. Totuși, STDP poate produce schimbări sinaptice doar după multe repetiții, ceea ce e incompatibil cu modul în care creierul adult poate învăța informații noi dintr-o singură experiență sau din câteva, spune Harnett. În plus, tiparele exacte de sincronizare cerute de STDP nu au fost observate în creierul adult.",
+      "„Dacă te uiți la cum emit impulsuri neuronii într-un animal treaz, aflat în comportament, nu au nici pe departe nivelul de precizie de care ai nevoie pentru STDP”, spune el. „Nu am simțit niciodată că STDP ar fi o explicație foarte convingătoare pentru modul în care sunt ajustate efectiv ponderile sinaptice pentru învățare.”",
+      "Ca alternativă, Harnett și colegii săi s-au întrebat dacă plasticitatea sinaptică pe scara de timp comportamentală (BTSP), un tip de plasticitate văzut anterior doar în hipocamp, ar putea să apară și în neocortexul creierului.",
+      "BTSP nu depinde de sincronizarea impulsurilor, ci de un semnal electric numit potențial de platou. Aceste platouri apar atunci când un anumit tip de semnal de intrare către un neuron declanșează o schimbare de lungă durată a voltajului membranei celulare. Aceste platouri durează de la zeci de milisecunde până la 1,5 secunde, mult mai mult decât lungimea de o milisecundă a unui impuls electric.",
+      "Până acum, aceste platouri au fost văzute doar în hipocampul șoarecilor, unde ajută la învățarea rapidă a hărților spațiale.",
+      "Echipa de la MIT a decis să vadă dacă aceste platouri ar putea apărea și în neuronii cortexului vizual, folosind o paradigmă simplă în care au măsurat activitatea electrică a unui singur neuron în timp ce șoarecii urmăreau filmulețe scurte. Cercetătorii au constatat că potențialele de platou nu doar că apăreau, ci erau surprinzător de frecvente.",
+      "Când apăreau platouri lungi, acordajul neuronului se schimba imediat. Conexiunile sinaptice active în jurul momentului platoului se întăreau, demonstrând că neocortexul este capabil de plasticitate sinaptică rapidă, „dintr-o singură lovitură”.",
+      "Pentru a testa cum ar putea fi implicată această formă de plasticitate în învățare, cercetătorii au dezvoltat o sarcină în care un filmuleț era asociat cu o recompensă. Odată ce șoarecii au învățat sarcina, cercetătorii au schimbat regulile în mijlocul unei sesiuni, oferind recompensa în timpul unui filmuleț diferit, pe care șoarecii nu îl mai văzuseră. Pe măsură ce șoarecii învățau această nouă regulă, au apărut mult mai multe platouri în acei neuroni. Aceste platouri par să apară sporadic, dar sunt declanșate mai frecvent atunci când în creier ajung cantități mari de informație nouă.",
+      "„Introducem un film complet nou, pe care animalul nu l-a mai văzut niciodată, și apoi îl urmărim cum își dă seama, în timp, că recompensa e asociată cu acest film”, spune Yaeger. „Ceea ce am descoperit în cele din urmă este că există o creștere a platourilor după acea schimbare de regulă.”",
+      "Cercetătorii au arătat că, atunci când apare un platou, acesta întărește orice sinapsă de intrare care este activă în același timp cu platoul. Asta le permite șoarecilor să învețe asocierea dintre un anumit filmuleț și o recompensă.",
+      "„Întărirea acestor semnale de intrare în jurul platoului pare să fie necesară pentru a reorganiza cortexul vizual, astfel încât șoarecele să poată să-și dea seama cu acuratețe unde în spațiul vizual trebuie să acționeze”, spune Harnett.",
+      "„NECESARE PENTRU ÎNVĂȚARE”. Cercetătorii au mai arătat că, dacă au folosit optogenetica pentru a bloca platourile, șoarecii nu mai puteau învăța asocieri noi.",
+      "„Pentru că platoul este un semnal special, separat de impulsurile obișnuite, și am găsit o modalitate de a-l manipula, am putut să-l oprim și apoi să vedem: animalul învață sau nu? Și s-a dovedit că acele platouri, deci BTSP, sunt necesare pentru învățare”, spune Harnett.",
+      "La toate speciile de mamifere, cortexul creierului conține șase straturi de neuroni, fiecare conectat la intrări și ieșiri diferite. În acest studiu, cercetătorii au găsit platouri exclusiv în neuronii din stratul 5. În tot cortexul, acest strat este de obicei responsabil cu combinarea semnalelor din celelalte straturi și trimiterea rezultatului către alte părți ale creierului.",
+      "Cercetătorii plănuiesc acum să studieze dacă neuronii din stratul 5 din alte zone ale neocortexului prezintă BTSP și să investigheze ce mecanisme de plasticitate sinaptică funcționează în celelalte straturi. Ei anticipează că descoperirea lor va contribui la înțelegerea modului în care plasticitatea funcționează greșit în tulburările cognitive și la construirea unor rețele neuronale artificiale noi, mai asemănătoare creierului.",
+      "Cercetarea a fost finanțată printr-o bursă a Fundației de Cercetare în Științe ale Vieții, o bursă „Emilio Bizzi”, o bursă MathWorks, o bursă „Friends of the McGovern Institute”, un premiu al Fundației Vallee pentru Cercetători și Institutele Naționale de Sănătate."
+    ]
+  }
+}
