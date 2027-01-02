@@ -1,0 +1,127 @@
+{
+  "slug": "mit-ai-magneti-supraconductori-fuziune-nucleara-newton",
+  "title": "MIT: un algoritm de inteligență artificială a găsit, doar în simulare, aranjamente de defecte microscopice care fac magneții supraconductori de 15 ori mai rezistenți la curent — cheie pentru reactoare de fuziune mai mici și mai ieftine",
+  "seoTitle": "Magneți mai puternici pentru fuziune, găsiți de AI la MIT",
+  "category": "Minți luminate",
+  "tara": "SUA",
+  "date": "2027-01-02",
+  "source": "MIT News · Newton (Cell Press)",
+  "url": "https://doi.org/10.1016/j.newton.2026.100788",
+  "dek": "Magneții supraconductori sunt motivul pentru care reactoarele de fuziune nucleară de azi pot fi mai mici decât o stadion, nu mai mari. Cât curent pot duce acești magneți depinde de niște defecte microscopice din material, iar găsirea aranjamentului optim prin experimente durează decenii. O echipă de la MIT a antrenat un model de învățare prin întărire (același tip folosit la programele care joacă șah) să exploreze, în simulare, mii de aranjamente posibile de defecte. Rezultatul, publicat pe 31 decembrie 2026 în Newton (Cell Press): o densitate maximă de curent de 15 ori mai mare decât la aranjamente aleatorii de defecte, iar materialul rămâne supraconductor la circa 60% din limita teoretică absolută, față de cei circa 10% la care ajung de obicei materialele din cauza mișcării vârtejurilor magnetice. Autorii spun clar: e un rezultat de calcul, nu un material testat în laborator.",
+  "mainVerdict": "Probat ce arată lucrarea: metoda (simulări Ginzburg-Landau dependente de timp, combinate cu învățare prin întărire), cifrele de îmbunătățire a densității de curent și autorii/afilierile. Contestat, chiar din gura autorilor: totul e simulare, nu experiment; nu se știe exact la ce nivel de radiație un magnet își pierde supraconductivitatea; și niciun reactor de fuziune complet nu a fost construit încă",
+  "probat": [
+    {
+      "text": "Lucrarea „Reinforcement learning-guided optimization of critical current in high-temperature superconductors” a apărut în Newton (revistă a Cell Press/Elsevier) pe 31 decembrie 2026, cu licență Creative Commons Attribution (CC BY) — acces liber și reutilizare permisă cu citarea sursei. Autor senior: Mingda Li, profesor asociat de inginerie nucleară la MIT. Autori principali (coautori egali): Mouyang Cheng, doctorand în știința materialelor, și Qiwei Wan, masterand în același domeniu, alături de Bowen Yu, cercetător la nivel de licență. Alți autori: Eunbi Rha, doctorandă, și Michael Landry, cercetător la Departamentul de Inginerie Nucleară. Finanțare: Departamentul American al Energiei, Fundația Națională de Știință (NSF) și Centrul de Sisteme Energetice al MIT Energy Initiative.",
+      "sources": [
+        {
+          "name": "MIT News — articolul din 31 decembrie 2026 (tradus integral mai jos)",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        },
+        {
+          "name": "Newton (Cell Press) — pagina lucrării, acces liber CC BY",
+          "url": "https://doi.org/10.1016/j.newton.2026.100788"
+        }
+      ]
+    },
+    {
+      "text": "De ce contează magneții: reactoarele de fuziune confiscă plasma combustibilului cu câmpuri magnetice create de magneți supraconductori. Cu cât magnetul duce mai mult curent, cu atât câmpul e mai puternic și reactorul poate fi mai mic și mai ieftin. Cât curent poate duce un magnet înainte să-și piardă proprietatea de supraconductor depinde de niște defecte microscopice din materialul superconductor: unele defecte „prind” vârtejurile magnetice pe loc, împiedicându-le să se miște și să risipească energie; altele strică supraconductivitatea. Găsirea aranjamentului bun, până acum, s-a făcut prin experimente fizice, scumpe și lente, care acoperă doar o fracțiune minusculă din toate combinațiile posibile.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunea „AI for materials science”",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ]
+    },
+    {
+      "text": "Ce a făcut echipa: a combinat un model fizic consacrat (simulări Ginzburg-Landau dependente de timp) cu un algoritm de învățare prin întărire, care mută virtual defectele pe o peliculă subțire de supraconductor, adaugă sau elimină defecte, și primește o „recompensă” proporțională cu densitatea de curent obținută — exact ca un program care învață să joace șah. După câteva sute de runde de încercare, algoritmul a găsit densități și distribuții spațiale de defecte care cresc densitatea maximă de curent cu aproape 50% față de un material fără defecte deloc, și de 15 ori față de aranjamente alese la întâmplare. Mai mult: materialul a rămas supraconductor la circa 60% din limita teoretică absolută (numită „limita de depairing”), față de cei circa 10% la care ajung de obicei materialele reale, limitate de mișcarea vârtejurilor magnetice.",
+      "sources": [
+        {
+          "name": "MIT News — secțiunea „Better magnets” și citatul lui Mingda Li",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ]
+    }
+  ],
+  "contestat": [
+    {
+      "text": "🔴 Totul e simulare. Cercetătorii nu au fabricat și nu au testat în laborator niciun material cu aranjamentele de defecte găsite de algoritm — spun explicit că „și-ar dori să facă experimente” pe materialele proiectate, ca să arate că metoda chiar funcționează. Mingda Li: „Calculul nu poate înlocui niciodată experimentele, dar poate ajuta foarte mult”. Distanța dintre „algoritmul a găsit o combinație bună în simulare” și „avem un magnet mai bun” e exact distanța experimentului care lipsește.",
+      "sources": [
+        {
+          "name": "MIT News — ultimele paragrafe, secțiunea „Better magnets”",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ]
+    },
+    {
+      "text": "Nu se știe exact unde e limita. Mouyang Cheng, coautor principal, spune direct: „dacă densitatea de curent devine prea mare, materialul pierde proprietatea de supraconductor, dar nu știm exact când se întâmplă asta sub radiație”. Iar materialele dintr-un reactor de fuziune sunt expuse, spune Li, la de zece ori mai multă radiație decât cele dintr-un reactor de fisiune — un mediu despre care cercetătorii recunosc că „istoric, au existat lecții grele, în care oamenii au crezut că au rezolvat o problemă de materiale pentru fuziune, timp de decenii, înainte ca experimentele să arate că materialul era de fapt vulnerabil”.",
+      "sources": [
+        {
+          "name": "MIT News — citatele lui Mouyang Cheng și Mingda Li",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ]
+    },
+    {
+      "text": "Niciun reactor de fuziune complet nu există încă. MIT News spune asta explicit, în a doua propoziție a articolului: testele arată doar că magneții supraconductori ating rezistența necesară pentru reactoare mai mici, ceea ce „ridică speranțe” de energie curată din fuziune „în anii 2030” — o speranță, nu un fapt împlinit. Iar aplicarea practică a metodei (adăugarea defectelor direct în procesul de fabricație al magneților) e descrisă ca ceva ce cercetătorii „cred că ar putea fi folosit într-o zi”, nu ca ceva demonstrat.",
+      "sources": [
+        {
+          "name": "MIT News — primul paragraf și ultimul paragraf al articolului",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ]
+    }
+  ],
+  "opinie": [
+    {
+      "text": "E genul de progres care nu face o poză frumoasă: nu apare niciun reactor nou, nicio scânteie de plasmă, doar un algoritm care a explorat în cap un spațiu de combinații „astronomic de mare”, spun chiar cercetătorii, și a găsit ceva ce intuiția omenească n-a găsit în decenii de experimente. Dar pasul următor — a face materialul chiar așa cum a spus calculatorul și a-l pune sub radiație reală — e cel mai greu și tocmai el lipsește. Fuziunea are, de mult, un obicei prost: promisiuni la 10-15 ani distanță. Varianta sănătoasă de citit vestea asta e „un instrument mai bun de căutare”, nu „magnetul problemei rezolvate”."
+    }
+  ],
+  "aiNote": "🎓 Articol din secțiunea „Minți luminate”: pleacă de la cercetarea unei universități, tradusă integral în română, cu link către original.\n\nDe unde vine: MIT News, redacția Institutului de Tehnologie din Massachusetts, articol semnat de Zach Winn, publicat pe 31 decembrie 2026. Republicat conform politicii lor oficiale de reutilizare, care cere titlul, subtitlul, semnătura autorului și mențiunea „MIT News” cu link la original în capul textului. Lucrarea științifică din spate (Newton, Cell Press) are licență CC BY, deci e reutilizabilă integral cu citare — am verificat acest lucru separat, la sursă. Fotografia de la MIT (Getty Images) NU este preluată.\n\nCe s-a verificat: că lucrarea există în Newton cu titlul citat, autorii și afilierile, data de 31 decembrie 2026 și licența CC BY. Ce am adăugat noi, din articolul MIT: că tot rezultatul e din simulare, nu din experiment fizic, și că autorii înșiși nu știu exact pragul de radiație la care materialul cedează. Asta nu apare în titlurile scurte de tipul „AI rezolvă energia din fuziune”.",
+  "persoane": [
+    "Mingda Li",
+    "Mouyang Cheng"
+  ],
+  "math": null,
+  "traducere": {
+    "titlu": "AI-powered approach could unlock more powerful magnets for fusion energy",
+    "publicatie": "MIT News",
+    "autor": "Zach Winn, MIT News",
+    "data": "31 decembrie 2026",
+    "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+    "nota_sus": "Titlul în română: „O metodă bazată pe inteligență artificială ar putea debloca magneți mai puternici pentru energia din fuziune”. Subtitlul original: „Cercetătorii de la MIT au dezvoltat o metodă de a simula efectul defectelor microstructurale din magneții supraconductori care fac posibile reactoare de fuziune mai mici.”",
+    "nota_jos": "Reprinted with permission of MIT News (http://news.mit.edu/). Traducerea în limba română aparține redacției Fără Baliverne.",
+    "paragrafe": [
+      "Timp de decenii, construirea unor centrale de fuziune a presupus ridicarea unor structuri de mărimea unui stadion. Dar apariția unor magneți supraconductori mai buni, care confiscă plasma combustibilului reactorului, reduce dramatic costul și dimensiunea proiectelor de reactoare de fuziune. Deși nimeni nu a construit încă o centrală de fuziune completă, testele au arătat că magneții supraconductori ating rezistența necesară pentru reactoare mai mici, ceea ce ridică speranța de a livra energie curată și abundentă din centrale de fuziune în anii 2030.",
+      "Creșterea cantității de curent electric pe care acești magneți o pot duce ar putea reduce și mai mult dimensiunea și costul nu doar al reactoarelor de fuziune, ci și al acceleratoarelor de particule, al aparatelor avansate de imagistică medicală și al altor tehnologii.",
+      "Acum, cercetătorii de la MIT au dezvoltat o metodă bazată pe inteligență artificială care simulează rapid rezultatul a mii de experimente, ca să îmbunătățească densitatea de curent a magneților supraconductori. Metoda, care folosește o tehnică de AI numită învățare prin întărire, simulează efectele diferitelor aranjamente de defecte microstructurale minuscule din magneți, defecte care influențează curentul.",
+      "Folosind o tehnică consacrată pentru modelarea supraconductorilor, cercetătorii au arătat că metoda lor crește densitatea maximă de curent a unor pelicule subțiri supraconductoare de 15 ori, față de aranjamente întâmplătoare de defecte.",
+      "Cercetătorii spun că metoda ar putea fi folosită pentru a accelera proiectarea materialelor pentru o gamă largă de dispozitive din energie, medicină și tehnologie cuantică.",
+      "„Proiectarea defectelor dă materialelor noastre proprietăți mai bune, dar asta presupune explorarea unui spațiu chimic enorm”, explică Mingda Li, profesor asociat de inginerie și știință nucleară la MIT. „În această lucrare propunem o metodă nouă, care completează experimentele. Atât timp cât ai un obiectiv bine definit, cum e densitatea de curent, poți folosi învățarea prin întărire ca să explorezi spații de proiectare cu foarte multe dimensiuni. E, practic, un mod foarte eficient de a face proiectare inversă pentru materiale reale.”",
+      "Lucrarea apare astăzi în revista Newton. Autori principali, cu contribuție egală, sunt Mouyang Cheng, masterat MIT ’26, doctorand la MIT în știința materialelor și ingineria materialelor, și Qiwei Wan, masterand în același domeniu, alături de Bowen Yu, cercetător la nivel de licență. Ceilalți autori ai lucrării sunt Li; Eunbi Rha, masterat MIT ’26, doctorandă în știința materialelor; și Michael Landry, cercetător la Departamentul de Știință și Inginerie Nucleară.",
+      "INTELIGENȚĂ ARTIFICIALĂ PENTRU ȘTIINȚA MATERIALELOR. Aproape fiecare material din jurul nostru conține defecte minuscule, rezultat normal al fabricării și al folosirii. La multe materiale, defectele nu schimbă performanța destul cât să conteze. Dar la unele produse, cum sunt cele electronice, defectele sunt folosite special pentru a da materialelor o performanță mai bună.",
+      "În magneții supraconductori propuși pentru reactoare de fuziune mai mici, anumite defecte pot „fixa” vârtejurile magnetice pe loc, împiedicând mișcarea lor să risipească energie și limitând cantitatea de curent pe care materialele o pot duce.",
+      "„Defectele au un rol foarte complex în supraconductivitate”, spune Cheng. „Pot ajuta, de exemplu crescând curentul critic și temperatura critică, sau pot fi dăunătoare. Întrebarea-cheie e: ce tip de defect se creează? Care e densitatea lui? Și ce trebuie să facem ca să obținem acele îmbunătățiri?”",
+      "Ca să determine ce aranjamente de defecte îmbunătățesc curentul și, în același timp, păstrează supraconductivitatea, cercetătorii au rulat multe experimente, de-a lungul mai multor decenii. Pe lângă faptul că e scumpă și consumatoare de timp, abordarea asta dezvăluie puțin din proiectarea optimă a defectelor.",
+      "„Cercetătorii construiesc platforme de sinteză a materialelor cu randament mare, dar peisajul defectelor posibile e astronomic de mare”, spune Li. „Chiar dacă și-ar crește testarea de 100 de ori, tot ar acoperi doar o fracțiune minusculă din spațiul posibil de proiectare. Fiecare experiment e ca o picătură în ocean. Ajută, dar s-ar putea să nu rezolve până la urmă problema, fără îndrumare.”",
+      "Pentru noul studiu, cercetătorii și-au dorit să dezvolte o metodă de a proiecta defecte în materiale, care să completeze experimentele. Ca să facă asta, s-au concentrat pe îmbunătățirea densității de curent critic a magneților supraconductori, adică densitatea maximă de curent pe care magnetul o poate duce rămânând supraconductor.",
+      "„Densitatea de curent e cel mai important lucru pentru reactoare de fuziune mai bune”, spune Cheng. „Cu o densitate de curent mai mare, poți genera un câmp magnetic mai puternic, ceea ce înseamnă că poți confisca plasma de fuziune mai bine. Dacă densitatea de curent devine prea mare, materialul pierde proprietatea de supraconductor, dar nu știm exact când se întâmplă asta sub radiație.”",
+      "Pentru noua lor metodă, cercetătorii au pornit de la un model pentru densitatea de curent critic, cunoscut ca simulări Ginzburg-Landau dependente de timp (numite după fizicienii care l-au dezvoltat). Au combinat acele simulări cu un model de AI care folosește învățare prin întărire, în care un agent interacționează cu un mediu și își schimbă strategia ca răspuns la feedback.",
+      "„Un exemplu de învățare prin întărire sunt modelele care învață singure să joace șah”, explică Cheng. „Modelele fac mutări și își actualizează deciziile, iterativ, ca să optimizeze recompensa sau obiectivul. În cazul nostru, recompensa e densitatea de curent. Am definit mediul și mutările lui — în cazul ăsta, plasarea defectelor în poziții diferite și în concentrații diferite, pe o peliculă subțire supraconductoare. Algoritmul mută defectele, adaugă sau elimină defecte, până converge la o densitate de curent critic foarte mare.”",
+      "De-a lungul câtorva sute de runde de propunere și evaluare a aranjamentelor de defecte, modelul antrenat de învățare prin întărire a identificat densități de defecte și corelații spațiale care au îmbunătățit densitatea de curent a unui material fără defecte cu aproape 50 la sută.",
+      "Cercetătorii au antrenat și un model de învățare automată care să prezică rezultatele acelor simulări, accelerând dramatic procesul de antrenare.",
+      "„Ce-mi place la AI nu e doar cât de precis poate fi, ci și cum depășește intuiția sau așteptările”, spune Li. „Există o densitate maximă teoretică a curentului critic [după care magnetul își pierde supraconductivitatea], numită limita de depairing. În practică, mișcarea vârtejurilor limitează adesea densitatea de curent critic la circa 10 la sută din acel maxim teoretic. Cumva, AI-ul și-a dat seama că poți menține supraconductivitatea la 60 la sută din maximul teoretic.”",
+      "MAGNEȚI MAI BUNI. Căutarea unor materiale supraconductoare mai bune și mai durabile a devenit urgentă pe măsură ce un val de start-up-uri se grăbesc să construiască primele centrale de fuziune energetic-pozitive din lume. Laboratorul lui Li a colaborat, în trecut, cu un start-up de fuziune, Commonwealth Fusion Systems, el însuși desprins din MIT.",
+      "Li crede că noua metodă poate orienta proiectarea materialelor și poate ajuta la reducerea riscurilor tehnice pe măsură ce centralele de fuziune sunt dezvoltate.",
+      "„Materialele dintr-un reactor de fuziune nucleară sunt expuse la de zece ori mai multă radiație decât în reactoarele de fisiune nucleară”, spune Li. „În unele cazuri, nu există niciun material cunoscut care să reziste în acele condiții pe termen lung. Istoric, au existat lecții grele, în care oamenii au crezut că au rezolvat o problemă de materiale pentru fuziune, timp de decenii, înainte ca experimentele să arate că materialul era de fapt vulnerabil. Oamenii trebuie să ia în serios cercetarea materialelor pentru fuziune. Calculul nu poate înlocui niciodată experimentele, dar poate ajuta foarte mult.”",
+      "Cercetătorii și-ar dori să ruleze experimente pe materialele nou proiectate, ca să arate cum metoda lor poate completa munca altor cercetători. Mai cred și că metoda ar putea fi folosită, într-o zi, pentru a încorpora defecte în magneții supraconductori chiar în timpul fabricării lor, ca să le îmbunătățească performanța.",
+      "Lucrarea a fost susținută, parțial, de Departamentul American al Energiei, de Fundația Națională de Știință și de Centrul de Sisteme Energetice al MIT Energy Initiative."
+    ]
+  },
+  "poza": {
+    "img_html": "<img src=\"../img/articole/mit-ai-magneti-supraconductori-fuziune-nucleara-newton.jpg\" alt=\"superconducting magnet\" loading=\"eager\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1\">",
+    "figcaption_html": "<figcaption class=\"foto-credit\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/></svg><span class=\"txt\"><span class=\"lead\"><b>Foto ilustrativă</b> — superconducting magnet. Nu este o imagine de la evenimentul relatat.</span><span class=\"attrib\">„<a href=\"https://commons.wikimedia.org/wiki/File:LHC_NbTi_superconducting_wire.jpg\" rel=\"nofollow noopener\" target=\"_blank\">LHC NbTi superconducting wire</a>\" de Murielvd, who is both the Flickr user and the Commons user, via Wikimedia Commons · <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" rel=\"license nofollow noopener\" target=\"_blank\">CC BY-SA 3.0</a> · decupată</span></span></figcaption>",
+    "fisier": "img/articole/mit-ai-magneti-supraconductori-fuziune-nucleara-newton.jpg",
+    "licenta": "CC BY-SA 3.0",
+    "autor": "Murielvd, who is both the Flickr user and the Commons user"
+  }
+}
